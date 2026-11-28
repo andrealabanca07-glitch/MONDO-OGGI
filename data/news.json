@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T10:13:27.448Z",
+ "updated": "2026-11-28T18:51:26.116Z",
  "items": [
   {
    "topic": "Storia",
@@ -10,7 +10,7 @@
    "summary": "La Norvegia, con un referendum, rifiuta l'adesione all'Unione europea.",
    "detail": "La Norvegia, con un referendum, rifiuta l'adesione all'Unione europea. — La Norvegia, ufficialmente Regno di Norvegia, è uno Stato dell'Europa settentrionale, situato nella parte occidentale e settentrionale della penisola scandinava. È una monarchia parlamentare con capitale Oslo e confina a est con la Svezia, a nord-est con la Finlandia e la Russia, mentre a sud lo Skagerrak la separa dalla Danimarca.",
    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Norway.svg/langit-960px-Flag_of_Norway.svg.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "date": "2026-11-28T10:13:26.287Z"
+   "date": "2026-11-28T18:51:26.115Z"
   },
   {
    "topic": "Storia",
@@ -21,128 +21,601 @@
    "summary": "L'Albania dichiara l'indipendenza dall'Impero ottomano.",
    "detail": "L'Albania dichiara l'indipendenza dall'Impero ottomano. — L'Albania, ufficialmente Repubblica d'Albania, è uno Stato dell'Europa meridionale e orientale, situato nella penisola balcanica. Confina a nord-ovest con il Montenegro, a nord-est con il Kosovo, a est con la Macedonia del Nord e a sud con la Grecia. Le sue coste si affacciano sul Mar Adriatico e sullo Ionio. Il paese, con i suoi confini, ha una superficie di 28748 km² e una popolazione di circa 2 milioni e 750 mila abitanti. La capitale è Tirana.",
    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Flag_of_Albania.svg/langit-960px-Flag_of_Albania.svg.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "date": "2026-11-28T10:13:26.287Z"
+   "date": "2026-11-28T18:51:26.115Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/11/28/calcio-fabregas-la-miglior-difesa-e-quella-della-juve_c0eb7be6-9357-4813-a843-f18c5998abfc.html",
+   "title": "Calcio: Fabregas, la miglior difesa è quella della Juve",
+   "summary": "Il tecnico del Como elogia Spalletti: 'Gli ruberei un po' di esperienza'",
+   "detail": "Il tecnico del Como elogia Spalletti: 'Gli ruberei un po' di esperienza'",
+   "image": "",
+   "date": "2026-11-28T18:47:31.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/11/28/tennis-figlia-lacoste-papa-invento-racchetta-in-metallo-vale-piu-della_58d4e796-91af-44e2-b5b7-dd4365f813b0.html",
+   "title": "Tennis: figlia Lacoste, 'papà inventò racchetta in metallo, vale più della polo'",
+   "summary": "\"Mio fratello tra i primi a battersi contro le contraffazioni cinesi\"",
+   "detail": "\"Mio fratello tra i primi a battersi contro le contraffazioni cinesi\"",
+   "image": "",
+   "date": "2026-11-28T18:46:55.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/11/28/la-neozelandese-robinson-vince-il-gigante-di-killington-sesta-lazzurra-mathiou_444deeb3-dce0-4794-985e-e3ae63d2960a.html",
+   "title": "La neozelandese Robinson vince il gigante di Killington, sesta l'azzurra Mathiou",
+   "summary": "Sofia Goggia solo 22esima",
+   "detail": "Sofia Goggia solo 22esima",
+   "image": "",
+   "date": "2026-11-28T18:45:57.000Z"
   },
   {
    "topic": "Arte e cultura",
    "type": "notizia",
    "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/11/28/anohni-a-roma-allauditorium-parco-della-musica-lunico-live-italiano_ca426cab-54f3-46f4-a06b-b4124e82310a.html",
-   "title": "Anohni a Roma, all'Auditorium Parco della Musica l'unico live italiano",
-   "summary": "Il 29 novembre voce, suoni e video dell'artista britannica",
-   "detail": "Il 29 novembre voce, suoni e video dell'artista britannica",
+   "url": "https://www.ansa.it/sito/notizie/cultura/moda/2026/11/28/david-koma-lascia-la-direzione-creativa-di-blumarine_0ae3dba5-3368-478f-bb26-917416397fa9.html",
+   "title": "David Koma lascia la direzione creativa di Blumarine",
+   "summary": "Decisione presa con l'azienda per dedicarsi al marchio omonimo",
+   "detail": "Decisione presa con l'azienda per dedicarsi al marchio omonimo",
    "image": "",
-   "date": "2026-11-28T10:07:29.000Z"
+   "date": "2026-11-28T18:44:20.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/2026/11/28/la-mamma-di-brignone-oggi-federica-e-a-sciare_28d88fdf-b543-44ea-bf8f-93185c3f9535.html",
+   "title": "La mamma di Brignone: 'Oggi Federica è a sciare'",
+   "summary": "\"Non avrà ripensamenti, ma metabolizzerà piano, travolti da messaggio di affetto\"",
+   "detail": "\"Non avrà ripensamenti, ma metabolizzerà piano, travolti da messaggio di affetto\"",
+   "image": "",
+   "date": "2026-11-28T18:36:39.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/11/28/serie-a-torino-lazio-1-2-diretta-e-foto_b5289f94-1071-4294-a94c-b723ed437f6a.html",
+   "title": "Serie A: Torino-Lazio 1-2 DIRETTA e FOTO",
+   "summary": "Gattuso cerca l'11/esima vittoria in campionato",
+   "detail": "Gattuso cerca l'11/esima vittoria in campionato",
+   "image": "",
+   "date": "2026-11-28T18:25:14.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/trovato-il-cadavere-di-una-giovane-donna-in-strada-a-roma_848127ac-94e0-4218-9465-68a358640aa2.html",
+   "title": "Trovato il cadavere di una giovane donna in strada a Roma",
+   "summary": "Si trovava in un'area rurale, senza vestiti e in posizione fetale",
+   "detail": "Si trovava in un'area rurale, senza vestiti e in posizione fetale",
+   "image": "",
+   "date": "2026-11-28T18:25:02.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/11/28/a-roberto-colonnelli-il-premio-letterario-melina-doti_630db95f-0b05-4336-ba62-926df0d4d5b1.html",
+   "title": "A Roberto Colonnelli il premio letterario Melina Doti",
+   "summary": "Racconti brevi di over 50, a Potenza la cerimonia finale della settima edizione",
+   "detail": "Racconti brevi di over 50, a Potenza la cerimonia finale della settima edizione",
+   "image": "",
+   "date": "2026-11-28T18:11:46.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/libri/2026/11/28/a-roberto-colonnelli-il-premio-letterario-melina-doti_7beda5dc-6a3e-4dbb-93f2-a04881c1a42c.html",
+   "title": "A Roberto Colonnelli il premio letterario Melina Doti",
+   "summary": "Racconti brevi di over 50, a Potenza la cerimonia finale della settima edizione",
+   "detail": "Racconti brevi di over 50, a Potenza la cerimonia finale della settima edizione",
+   "image": "",
+   "date": "2026-11-28T18:11:28.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+   "title": "Argentina's bid to stop Falklands oil drilling rejected",
+   "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+   "detail": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg",
+   "date": "2026-11-28T18:01:05.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/11/28/solid-state-thruster-has-high-hopes-and-no-moving-parts/",
+   "title": "Solid-State Thruster has High Hopes and No Moving Parts",
+   "summary": "Ionic thrusters use high voltage to move air, creating thrust without any moving parts. [Plasma Channel] has been on a mission to make an ionic thruster effective enough to enable …read more",
+   "detail": "Ionic thrusters use high voltage to move air, creating thrust without any moving parts. [Plasma Channel] has been on a mission to make an ionic thruster effective enough to enable …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/11/I-Built-A-Bladeless-Turbine-For-Silent-Flight-15-43-screenshot-banner.png",
+   "date": "2026-11-28T18:00:32.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/11/28/asia-argento-oggi-film-troppo-perfetti-ma-e-dallerrore-che-nasce-qualcosa_6b04dbe2-8b2d-4ea5-82a6-4c3b158f0dba.html",
+   "title": "Asia Argento, 'oggi film troppo perfetti ma è dall'errore che nasce qualcosa di nuovo'",
+   "summary": "Attrice al Tff protagonista di \"La muerte no tiene dueño\"",
+   "detail": "Attrice al Tff protagonista di \"La muerte no tiene dueño\"",
+   "image": "",
+   "date": "2026-11-28T17:48:53.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/11/28/la-cub-proclama-sciopero-alla-scala-il-4-e-7-dicembre-a-rischio-la-prima_e02a2547-f30f-461f-b254-18c0b39163a0.html",
+   "title": "La Cub proclama sciopero alla Scala il 4 e 7 dicembre, a rischio la Prima",
+   "summary": "Per il rinnovo del contratto, lunedì gli altri sindacati incontrano il sovrintendente",
+   "detail": "Per il rinnovo del contratto, lunedì gli altri sindacati incontrano il sovrintendente",
+   "image": "",
+   "date": "2026-11-28T17:47:00.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/11/28/sindacati-base-proclamano-sciopero-generale-il-4-dicembre_50c79259-b7c8-4e3f-a828-e138f8c72af4.html",
+   "title": "Sindacati base proclamano sciopero generale il 4 dicembre",
+   "summary": "Cortei a Milano Bergamo Torino Genova Bologna Trento Firenze Roma Napoli Catania Palermo",
+   "detail": "Cortei a Milano Bergamo Torino Genova Bologna Trento Firenze Roma Napoli Catania Palermo",
+   "image": "",
+   "date": "2026-11-28T17:35:57.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/sport/moto/2026/11/28/motogp-a-valencia-ultimo-giro-per-marc-marquez-la-sua-ducati-brucia_74c694ac-121b-40a7-b269-12bb02aebc21.html",
+   "title": "MotoGP: a Valencia ultimo giro per Marc Marquez, la sua Ducati brucia al via della Sprint",
+   "summary": "All'indomani dell'annuncio del ritiro 2/o tempo in qualifica, poi è penalizzato per la gara breve",
+   "detail": "All'indomani dell'annuncio del ritiro 2/o tempo in qualifica, poi è penalizzato per la gara breve",
+   "image": "",
+   "date": "2026-11-28T17:35:41.000Z"
+  },
+  {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "Space.com",
+   "url": "https://www.space.com/stargazing/skywatching-kit/skip-black-friday-shopping-win-a-dwarf-mini-telescope",
+   "title": "Tired of spending all your money on Black Friday deals? Our free giveaway gives you the chance to win a Dwarf Mini smart telescope",
+   "summary": "Space+ has launched its first members-only contest with two Dwarflab Dwarf Mini smart telescopes up for grabs. Get amazing photos of the night sky wherever you go!",
+   "detail": "Space+ has launched its first members-only contest with two Dwarflab Dwarf Mini smart telescopes up for grabs. Get amazing photos of the night sky wherever you go!",
+   "image": "https://cdn.mos.cms.futurecdn.net/jYg73A8cgtnFKDQM8fX2D9-1920-80.jpg",
+   "date": "2026-11-28T17:35:14.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/11/28/serie-a-inter-genoa-diretta-e-foto_9366552e-ff93-459a-87c5-a2b5199cff8c.html",
+   "title": "Serie A: Inter-Genoa DIRETTA e FOTO",
+   "summary": "Dopo il rocambolesco pari con l'Atalanta, Chivu cerca i tre punti a San Siro contro De Rossi",
+   "detail": "Dopo il rocambolesco pari con l'Atalanta, Chivu cerca i tre punti a San Siro contro De Rossi",
+   "image": "",
+   "date": "2026-11-28T17:34:24.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/11/28/chowra-makaremi-a-napoli-chiude-le-dimenticate_f41b0ec4-f415-4e48-a88b-c370d8533ef2.html",
+   "title": "Chowra Makaremi a Napoli, chiude 'Le Dimenticate'",
+   "summary": "Autrice franco-iraniana di 'Femme ! Vie ! Liberté !' alla rassegna ideata da Laura Valente",
+   "detail": "Autrice franco-iraniana di 'Femme ! Vie ! Liberté !' alla rassegna ideata da Laura Valente",
+   "image": "",
+   "date": "2026-11-28T17:33:17.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/libri/2026/11/28/chowra-makaremi-a-napoli-chiude-le-dimenticate_b3900cfa-66d4-4b91-bdbc-4ad6349c3917.html",
+   "title": "Chowra Makaremi a Napoli, chiude 'Le Dimenticate'",
+   "summary": "Autrice franco-iraniana di 'Femme ! Vie ! Liberté !' alla rassegna ideata da Laura Valente",
+   "detail": "Autrice franco-iraniana di 'Femme ! Vie ! Liberté !' alla rassegna ideata da Laura Valente",
+   "image": "",
+   "date": "2026-11-28T17:33:12.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/11/28/tripletta-di-bobcek-il-frosinone-affonda-il-parma_4a0eabea-176e-44b6-bfae-6eb8fa854d81.html",
+   "title": "Tripletta di Bobcek, il Frosinone affonda il Parma",
+   "summary": "Allo Stirpe finisce 3-0, gli emiliani sempre piu' giu'",
+   "detail": "Allo Stirpe finisce 3-0, gli emiliani sempre piu' giu'",
+   "image": "",
+   "date": "2026-11-28T17:32:46.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/11/28/fiorentina-a-udine-per-ripartire-vanoli-chi-allena-e-sempre-in-discussione_b1db569f-411d-4ca0-963e-a94cb956ea6d.html",
+   "title": "Fiorentina a Udine per ripartire, Vanoli \"chi allena è sempre in discussione\"",
+   "summary": "Dopo il ko a Monza la classifica è tornata preoccupante per i viola dal ritiro anticipato",
+   "detail": "Dopo il ko a Monza la classifica è tornata preoccupante per i viola dal ritiro anticipato",
+   "image": "",
+   "date": "2026-11-28T17:32:37.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/11/28/il-premio-europa-cinemas-come-imprenditore-dellanno-a-valerio-carocci_b10952d9-9fb4-45e4-a34b-30d20c6475ba.html",
+   "title": "Il Premio Europa Cinemas come Imprenditore dell'anno a Valerio Carocci",
+   "summary": "\"Il Cinema in Piazza modello di sviluppo del pubblico e impegno per l'accessibilità\"",
+   "detail": "\"Il Cinema in Piazza modello di sviluppo del pubblico e impegno per l'accessibilità\"",
+   "image": "",
+   "date": "2026-11-28T17:25:31.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+   "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+   "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+   "detail": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/567f/live/7b882a50-eb48-11f1-867f-2ba50c8646d5.jpg",
+   "date": "2026-11-28T16:53:20.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/torna-in-piazza-non-una-di-meno-rivendichiamo-il-futuro_545a55d2-603f-4aa4-bef5-baed169341da.html",
+   "title": "Torna in piazza Non una di meno: 'Dal governo Meloni solo dichiarazioni di propaganda'",
+   "summary": "È partito il corteo nazionale a Roma. Dall'inizio dell'anno 76 donne vittime di femimnicidio",
+   "detail": "È partito il corteo nazionale a Roma. Dall'inizio dell'anno 76 donne vittime di femimnicidio",
+   "image": "",
+   "date": "2026-11-28T16:42:43.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/11/28/costellazioni-il-festival-si-chiude-allaquila-con-mannoia-consoli-e-santamaria_49ddbc20-81e9-4e1f-8bc6-25b109097e37.html",
+   "title": "CostellAzioni, il festival si chiude all'Aquila con Mannoia, Consoli e Santamaria",
+   "summary": "Due serate gratuite al Teatro comunale tra musica, danza, recitazione e magia",
+   "detail": "Due serate gratuite al Teatro comunale tra musica, danza, recitazione e magia",
+   "image": "",
+   "date": "2026-11-28T16:35:07.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/11/28/serie-a-tripletta-di-bobcek-il-frosinone-affonda-il-parma_2ff2482a-cad7-47ec-9b14-47e7e5038095.html",
+   "title": "Serie A: Tripletta di Bobcek, il Frosinone affonda il Parma",
+   "summary": "Allo Stirpe finisce 3-0: la squadra di Alvini sesta, aspettando Como-Juve",
+   "detail": "Allo Stirpe finisce 3-0: la squadra di Alvini sesta, aspettando Como-Juve",
+   "image": "",
+   "date": "2026-11-28T16:17:10.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/arte/2026/11/28/dipinti-che-brillano-al-buio-larte-si-confronta-con-lia-chiaranzelli-allaquila_c9ffea2a-e245-4898-8f75-633db58b8122.html",
+   "title": "Dipinti che brillano al buio, l'arte si confronta con l'IA, Chiaranzelli all'Aquila",
+   "summary": "'Vera Lux. Dialoghi con la macchina', in mostra dal 5 al 13 dicembre a Palazzo Benedetti",
+   "detail": "'Vera Lux. Dialoghi con la macchina', in mostra dal 5 al 13 dicembre a Palazzo Benedetti",
+   "image": "",
+   "date": "2026-11-28T15:56:33.000Z"
+  },
+  {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "Space.com",
+   "url": "https://www.space.com/technology/drones/a-serious-drone-shortage-is-brewing-these-are-the-six-black-friday-drone-deals-youll-want-to-grab-now",
+   "title": "A serious drone shortage is brewing. These are the six Black Friday drone deals you'll want to grab now",
+   "summary": "Black Friday may be over but you can still snap up major drone savings before Cyber Monday hits. And with the U.S. drone import ban impacting stock levels, you'll want to grab these drone deals…",
+   "detail": "Black Friday may be over but you can still snap up major drone savings before Cyber Monday hits. And with the U.S. drone import ban impacting stock levels, you'll want to grab these drone deals before they're gone.",
+   "image": "https://cdn.mos.cms.futurecdn.net/xr568D4eUtv25E3xkR4JPH-1920-80.jpg",
+   "date": "2026-11-28T15:52:43.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/11/28/da-monorchio-a-tardelli-al-via-celebrazioni-per-25-anni-di-passaggio-alleuro_4197b7e2-c457-4397-8462-671f89aae8df.html",
+   "title": "Da Monorchio a Tardelli, al via celebrazioni per 25 anni di passaggio all'euro",
+   "summary": "Domani a Montecitorio il programma e il racconto di una trasformazione epocale",
+   "detail": "Domani a Montecitorio il programma e il racconto di una trasformazione epocale",
+   "image": "",
+   "date": "2026-11-28T15:39:43.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/11/28/alcaraz-italia-in-finale-non-sara-facile-ma-felici-della-sfida_3e25cebf-f597-4a9e-8f97-39cc8768b645.html",
+   "title": "Alcaraz, 'Italia in finale non sarà facile, ma felici della sfida'",
+   "summary": "'Domani spero in tanto tifo, diciamo 50 e 50...'",
+   "detail": "'Domani spero in tanto tifo, diciamo 50 e 50...'",
+   "image": "",
+   "date": "2026-11-28T15:07:13.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/11/28/happy-hacksgiving/",
+   "title": "Happy Hacksgiving!*",
+   "summary": "It’s that time of year again where we count our blessings, and it’s absolutely the case that the global Hackaday community is one of them for me. How amazing is …read more",
+   "detail": "It’s that time of year again where we count our blessings, and it’s absolutely the case that the global Hackaday community is one of them for me. How amazing is …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2025/09/CRT.jpg",
+   "date": "2026-11-28T15:00:52.000Z"
+  },
+  {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "Space.com",
+   "url": "https://www.space.com/astronomy/moon/how-moon-dust-and-recycled-cardboard-could-help-nasa-build-its-lunar-base",
+   "title": "How moon dust and recycled cardboard could help NASA build its lunar base",
+   "summary": "The high cost of building on the moon has led to wide-ranging research on how to make use of the moon's most plentiful resource: the dusty regolith that covers its surface.",
+   "detail": "The high cost of building on the moon has led to wide-ranging research on how to make use of the moon's most plentiful resource: the dusty regolith that covers its surface.",
+   "image": "https://cdn.mos.cms.futurecdn.net/QqobdB5e8LcM5ERUWc2mqV-1920-80.jpg",
+   "date": "2026-11-28T15:00:00.000Z"
+  },
+  {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "Space.com",
+   "url": "https://www.space.com/stargazing/skywatching-kit/looking-for-your-first-drone-this-dji-mini-3-bundle-has-everything-you-need-for-420-dollars-this-black-friday-weekend",
+   "title": "Looking for your first drone? This DJI Mini 3 bundle has everything you need for $420 this Thanksgiving weekend",
+   "summary": "This DJI drone has 4K video, automatic flying features, landing gear and spare propellers — what more do you need to get flying? And now you can save $64 this weekend.",
+   "detail": "This DJI drone has 4K video, automatic flying features, landing gear and spare propellers — what more do you need to get flying? And now you can save $64 this weekend.",
+   "image": "https://cdn.mos.cms.futurecdn.net/6bfowbmzsVru9t4VcottmS-1920-80.jpg",
+   "date": "2026-11-28T14:45:00.000Z"
   },
   {
    "topic": "Mondo",
    "type": "notizia",
    "source": "ANSA",
    "url": "https://www.ansa.it/sito/notizie/politica/2026/11/28/nordio-allanm-stiamo-superando-i-dissidi-lavoriamo-insieme_af50b19d-d167-46af-aa7b-f48854eaa83f.html",
-   "title": "Nordio ai magistrati: 'Stiamo superando i dissidi, lavoriamo insieme'",
+   "title": "Nordio: 'Stiamo superando i dissidi, completa sintonia con Meloni. I magistrati accettino di rateizzare gli stipendi arretrati'",
    "summary": "Il ministro della Giustizia al congresso dell'Anm: 'Preso atto dei risultati del referendum, vanno eseguiti'",
    "detail": "Il ministro della Giustizia al congresso dell'Anm: 'Preso atto dei risultati del referendum, vanno eseguiti'",
    "image": "",
-   "date": "2026-11-28T10:01:29.000Z"
+   "date": "2026-11-28T14:44:35.000Z"
+  },
+  {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "Space.com",
+   "url": "https://www.space.com/space-exploration/on-this-day-in-space-november-28-2026",
+   "title": "On this day in space! Nov. 28, 1967: Astronomers Jocelyn Bell and Antony Hewish disover the 1st pulsar with Little Green Men 1 signal",
+   "summary": "On November 28, 1967, astronomers found the first pulsar and they called the signal Little Green Men 1. Here's why it mattered.",
+   "detail": "On November 28, 1967, astronomers found the first pulsar and they called the signal Little Green Men 1. Here's why it mattered.",
+   "image": "https://cdn.mos.cms.futurecdn.net/bXYyJ7KyHaJVTmEhvm4Din-1920-80.jpg",
+   "date": "2026-11-28T14:33:34.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/11/28/pirelli-e-abet-hts-dallaccordo-sulle-tecnologie-allipotesi-quota-di-minoranza_8dad0a92-9125-4701-9ca3-3d4cc63d6531.html",
+   "title": "Pirelli e Abet Hts, dall'accordo sulle tecnologie all'ipotesi quota di minoranza",
+   "summary": "Sole 24 Ore, 'investimento senza impatto sui conti ma ingresso formale nella Difesa'",
+   "detail": "Sole 24 Ore, 'investimento senza impatto sui conti ma ingresso formale nella Difesa'",
+   "image": "",
+   "date": "2026-11-28T14:24:02.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+   "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+   "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
+   "detail": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2bd9/live/19b5f490-eb1d-11f1-8743-3f686b14075c.jpg",
+   "date": "2026-11-28T14:10:01.000Z"
   },
   {
    "topic": "Mondo",
    "type": "notizia",
    "source": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/aperta-la-camera-ardente-per-de-gennaro_4976f56b-4782-4af8-8c5e-af5a1d4bc036.html",
-   "title": "Aperta la camera ardente per De Gennaro",
-   "summary": "Tra i primi a rendergli omaggio il capo della Polizia Pisani",
-   "detail": "Tra i primi a rendergli omaggio il capo della Polizia Pisani",
+   "url": "https://www.ansa.it/sito/videogallery/spettacolo/2026/11/28/torino-film-festival-a-chiwetel-ejiofor-la-stella-della-mole_4e86b926-1a22-42c8-9ee9-71ba77c70f7a.html",
+   "title": "Torino Film Festival, a Chiwetel Ejiofor la Stella della Mole",
+   "summary": "Il protagonista di \"12 anni schiavo\" premiato alla 44esima edizione",
+   "detail": "Il protagonista di \"12 anni schiavo\" premiato alla 44esima edizione",
    "image": "",
-   "date": "2026-11-28T09:54:25.000Z"
+   "date": "2026-11-28T13:59:00.000Z"
   },
   {
-   "topic": "Arte e cultura",
+   "topic": "Scienza",
    "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/11/28/pierino-e-il-lupo-a-santa-cecilia-la-fiaba-musicale-con-la-voce-di-danilo-bertazzi_069b4beb-64f3-4930-a78e-72d28362e914.html",
-   "title": "Pierino e il lupo, a Santa Cecilia la fiaba musicale con la voce di Danilo Bertazzi",
-   "summary": "Il 30 novembre appuntamento per i bambini all'Auditorium con la JuniOrchestra",
-   "detail": "Il 30 novembre appuntamento per i bambini all'Auditorium con la JuniOrchestra",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128014255.htm",
+   "title": "Scientists may have discovered the hidden root cause of allergies",
+   "summary": "Scientists are challenging decades of medical thinking with a surprising hypothesis that allergies may begin with an energy failure inside the body's protective barrier cells rather than an…",
+   "detail": "Scientists are challenging decades of medical thinking with a surprising hypothesis that allergies may begin with an energy failure inside the body's protective barrier cells rather than an overactive immune system. When these cells cannot cope with environmental stresses, they may trigger the immune reactions associated with eczema, food allergies, and other allergic conditions.",
    "image": "",
-   "date": "2026-11-28T09:53:54.000Z"
+   "date": "2026-11-28T13:58:25.000Z"
   },
   {
-   "topic": "Arte e cultura",
+   "topic": "Scienza",
    "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/arte/2026/11/28/roma-in-mostra-a-londra-attraverso-gli-acquerelli-di-roesler-franz_b26e83f8-49ff-40bc-bfd6-233663c5f979.html",
-   "title": "Roma in mostra a Londra, attraverso gli acquerelli di Roesler Franz",
-   "summary": "Trenta opere del pittore romano di fine '800 all'Istituto Italiano di Cultura",
-   "detail": "Trenta opere del pittore romano di fine '800 all'Istituto Italiano di Cultura",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
+   "title": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
+   "summary": "Yale researchers have discovered that moderate calorie restriction reduces an immune protein linked to aging and chronic inflammation, apparently independently of weight loss. Blocking this protein…",
+   "detail": "Yale researchers have discovered that moderate calorie restriction reduces an immune protein linked to aging and chronic inflammation, apparently independently of weight loss. Blocking this protein could potentially mimic some of the benefits of eating less and help people stay healthier for longer.",
    "image": "",
-   "date": "2026-11-28T09:42:14.000Z"
+   "date": "2026-11-28T13:44:12.000Z"
   },
   {
-   "topic": "Arte e cultura",
+   "topic": "Scienza",
    "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/arte/2026/11/28/tensioni-a-reggio-emilia-un-viaggio-fra-rivoluzioni-e-linguaggi-della-scultura_f87edc89-47f2-486f-beb9-e7b3a6a5357e.html",
-   "title": "'Tensioni', a Reggio Emilia un viaggio fra rivoluzioni e linguaggi della scultura",
-   "summary": "Tra gli artisti in mostra Salvator Dalì, Man Ray, Antonio Ligabue e Giò Pomodoro",
-   "detail": "Tra gli artisti in mostra Salvator Dalì, Man Ray, Antonio Ligabue e Giò Pomodoro",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261127203630.htm",
+   "title": "Scientists create stunning, non-fading paint without a single pigment",
+   "summary": "Researchers have developed a pigment-free coating that delivers the rich, glossy appearance of automotive paint without the problem of fading. Inspired by nature, the technology uses microscopic…",
+   "detail": "Researchers have developed a pigment-free coating that delivers the rich, glossy appearance of automotive paint without the problem of fading. Inspired by nature, the technology uses microscopic silicon spheres to produce durable colors that remain consistent from different viewing angles. The coating is so lightweight that the color layer for an entire passenger airliner could theoretically weigh less than a carton of milk.",
    "image": "",
-   "date": "2026-11-28T09:37:47.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/11/28/che-tempo-che-fa-tra-gli-ospiti-nanni-moretti-jasmine-trinca_46fdf72b-9df6-41a2-a437-5cedf9c43e67.html",
-   "title": "Che Tempo Che Fa, tra gli ospiti Nanni Moretti, Jasmine Trinca e Stefano De Martino",
-   "summary": "Nel salotto di Fabio Fazio anche Ambra Angiolini e Max Pezzali",
-   "detail": "Nel salotto di Fabio Fazio anche Ambra Angiolini e Max Pezzali",
-   "image": "",
-   "date": "2026-11-28T09:35:02.000Z"
+   "date": "2026-11-28T13:34:17.000Z"
   },
   {
    "topic": "Mondo",
    "type": "notizia",
    "source": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/11/28/sondaggio-ipsos-fdi-scende-al-26-balzo-del-m5s-che-sfiora-il-16_444a3a0b-7836-4973-9bad-1f78d6f16488.html",
-   "title": "Sondaggio Ipsos: 'FdI scende al 26%, balzo del M5S che sfiora il 16%'",
-   "summary": "'In calo la Lega al 5%. Il Campo largo avanti con il 45,2%. Vannacci ha l'8%'",
-   "detail": "'In calo la Lega al 5%. Il Campo largo avanti con il 45,2%. Vannacci ha l'8%'",
+   "url": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/11/28/i-ricordi-evocati-dalle-canzoni-sono-molto-simili-per-ogni-persona_07827595-96e8-4fb1-b8a2-a6832fdf2d90.html",
+   "title": "I ricordi evocati dalle canzoni sono simili in ogni persona",
+   "summary": "Dipendono più dal genere musicale e dal decennio di appartenenza",
+   "detail": "Dipendono più dal genere musicale e dal decennio di appartenenza",
    "image": "",
-   "date": "2026-11-28T09:31:01.000Z"
+   "date": "2026-11-28T13:21:40.000Z"
   },
   {
-   "topic": "Arte e cultura",
+   "topic": "Scienza",
    "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/moda/2026/11/28/imprese-cosmesi-79-energia-da-fonti-rinnovabili-e-95-punta-sul-packaging-green_da168b84-c5c1-4b92-99c9-79698772ef5e.html",
-   "title": "Imprese cosmesi, 79% energia da fonti rinnovabili e 95% punta sul packaging green",
-   "summary": "Osservatorio di Cosmetica Italia: la sostenibilità entra nelle strategie e nella filiera",
-   "detail": "Osservatorio di Cosmetica Italia: la sostenibilità entra nelle strategie e nella filiera",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261126063326.htm",
+   "title": "MIT scientists discover a hidden switch that helps colon cancer spread",
+   "summary": "Scientists have discovered a hidden biological pathway that allows colon cancer to spread and found that a high-fat diet can amplify its activity in mice. Blocking this pathway could offer a powerful…",
+   "detail": "Scientists have discovered a hidden biological pathway that allows colon cancer to spread and found that a high-fat diet can amplify its activity in mice. Blocking this pathway could offer a powerful new strategy for preventing potentially deadly metastasis.",
    "image": "",
-   "date": "2026-11-28T09:20:29.000Z"
+   "date": "2026-11-28T13:20:15.000Z"
   },
   {
-   "topic": "Sport",
+   "topic": "Spazio",
    "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/11/28/davis-italia-in-finale-volandri-frutto-di-un-lavoro-gigante-di-tante-persone_135df6ff-c7b0-4153-ba8a-97fba1d8e00c.html",
-   "title": "Davis: Italia in finale; Volandri 'frutto di un lavoro gigante di tante persone'",
-   "summary": "L'appuntamento è fissato per domenica contro Spagna o Gran Bretagna",
-   "detail": "L'appuntamento è fissato per domenica contro Spagna o Gran Bretagna",
-   "image": "",
-   "date": "2026-11-28T09:09:51.000Z"
+   "source": "Space.com",
+   "url": "https://www.space.com/entertainment/100-macys-thanksgiving-day-parades-a-look-at-the-big-events-space-ties-from-the-giant-spaceman-to-astronaut-snoopy",
+   "title": "Space in Macy’s 100 Thanksgiving Day parades",
+   "summary": "The 100th Macy's Thanksgiving Day Parade is sure to be a blast, but it's a bit light on \"space.\" Here's a look back at the nods to NASA, astronauts and spaceflight in the annual New York City event.",
+   "detail": "The 100th Macy's Thanksgiving Day Parade is sure to be a blast, but it's a bit light on \"space.\" Here's a look back at the nods to NASA, astronauts and spaceflight in the annual New York City event.",
+   "image": "https://cdn.mos.cms.futurecdn.net/d5KbZcZce3MaDQq837PyEm-1920-80.jpg",
+   "date": "2026-11-28T13:00:00.000Z"
   },
   {
-   "topic": "Sport",
+   "topic": "Mondo",
    "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/11/28/serie-a-frosinone-parma-in-campo-alle-15-diretta_2ff2482a-cad7-47ec-9b14-47e7e5038095.html",
-   "title": "Serie A: Frosinone-Parma in campo alle 15 DIRETTA",
-   "summary": "Frosinone: Bracaglia e Bobceck pronti per il Parma. Gilardino cerca la svolta Torna Ndiaye in difesa, in attacco manca Romero",
-   "detail": "Frosinone: Bracaglia e Bobceck pronti per il Parma. Gilardino cerca la svolta Torna Ndiaye in difesa, in attacco manca Romero",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/ansacom/notizie/ansa2030/sorgenia/2026/11/24/sorgenia-due-anni-di-rigeneraboschi-per-una-gestione-forestale-su-misura_dcd8a851-a19b-4757-8a5f-0b4dddf00da1.html",
+   "title": "Sorgenia, due anni di #RigeneraBoschi per una gestione forestale su misura",
+   "summary": "Oltre 15mila ore di monitoraggio, non esiste una ricetta unica per affrontare siccità",
+   "detail": "Oltre 15mila ore di monitoraggio, non esiste una ricetta unica per affrontare siccità",
    "image": "",
-   "date": "2026-11-28T09:04:57.000Z"
+   "date": "2026-11-28T12:37:25.000Z"
+  },
+  {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "Space.com",
+   "url": "https://www.space.com/stargazing/skywatching-kit/your-last-chance-ever-to-buy-one-of-the-best-dslrs-the-nikon-d850-is-600-dollars-off-this-black-friday",
+   "title": "Your last chance ever to buy one of the best DSLRs? The Nikon D850 is $600 off this Black Friday",
+   "summary": "Nikon recently announced that the Nikon D850 is now discontinued — it's a powerhouse DSLR, which we dubbed an \"astro master\" during our testing. This might be your last chance to grab it for only…",
+   "detail": "Nikon recently announced that the Nikon D850 is now discontinued — it's a powerhouse DSLR, which we dubbed an \"astro master\" during our testing. This might be your last chance to grab it for only $1997 on Amazon.",
+   "image": "https://cdn.mos.cms.futurecdn.net/Qgaw5Nn2MzP8pPnjBEU69X-1920-80.jpg",
+   "date": "2026-11-28T12:29:07.000Z"
+  },
+  {
+   "topic": "Scienza",
+   "type": "notizia",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261127203617.htm",
+   "title": "Sleeping 9 hours a night after 50 may be a surprising warning sign",
+   "summary": "A large Finnish study suggests that how well and how long you sleep after age 50 may influence the length of your working career. Both severely disrupted sleep and sleeping nine or more hours a night…",
+   "detail": "A large Finnish study suggests that how well and how long you sleep after age 50 may influence the length of your working career. Both severely disrupted sleep and sleeping nine or more hours a night were associated with spending less time in the workforce.",
+   "image": "",
+   "date": "2026-11-28T12:04:21.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/11/28/robot-jellyfish-swims-on-solar-power/",
+   "title": "Robot Jellyfish Swims On Solar Power",
+   "summary": "Jellyfish are fun, gloopy creatures that have a unique swimming style very much of their own. [Robert Skinner] has managed to emulate the vibes of these unique creatures with a …read more",
+   "detail": "Jellyfish are fun, gloopy creatures that have a unique swimming style very much of their own. [Robert Skinner] has managed to emulate the vibes of these unique creatures with a …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/11/I-Built-a-Robotic-Jellyfish-26-40-screenshot-1.png",
+   "date": "2026-11-28T12:00:55.000Z"
+  },
+  {
+   "topic": "Tecnologia",
+   "type": "notizia",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
+   "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
+   "summary": "Kindles are getting costlier faster than they're getting better.",
+   "detail": "Kindles are getting costlier faster than they're getting better.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/IMG_9931-1152x648-1795408102.jpeg",
+   "date": "2026-11-28T12:00:20.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+   "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+   "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+   "detail": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg",
+   "date": "2026-11-28T11:35:34.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/11/28/premio-ey-giuseppe-lavazza-e-limprenditore-dellanno_1b9f82e5-00ba-4389-853b-91cabbaf97c1.html",
+   "title": "Premio EY, Giuseppe Lavazza è l'imprenditore dell'anno",
+   "summary": "'Per l'evoluzione di un'impresa familiare oggi leader globale nel caffè'",
+   "detail": "'Per l'evoluzione di un'impresa familiare oggi leader globale nel caffè'",
+   "image": "",
+   "date": "2026-11-28T11:27:11.000Z"
+  },
+  {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "Space.com",
+   "url": "https://www.space.com/astronomy/solar-system/12-grains-of-dust-found-high-in-earths-atmosphere-reveal-secrets-of-water-at-the-edge-of-the-solar-system",
+   "title": "12 grains of dust found high in Earth's atmosphere reveal secrets of water at the edge of the solar system",
+   "summary": "Grains of dust found floating in Earth's stratosphere hold the secrets of a special kind of 'heavy' water that seems to be abundant in the outer solar system.",
+   "detail": "Grains of dust found floating in Earth's stratosphere hold the secrets of a special kind of 'heavy' water that seems to be abundant in the outer solar system.",
+   "image": "https://cdn.mos.cms.futurecdn.net/8pmnnL2U3YkTzhcBLgdvTR-1920-80.jpg",
+   "date": "2026-11-28T11:00:00.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+   "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+   "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+   "detail": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9f48/live/c26c94a0-eb21-11f1-99a1-253766e7ad8b.jpg",
+   "date": "2026-11-28T10:34:58.000Z"
+  },
+  {
+   "topic": "Scienza",
+   "type": "notizia",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128014259.htm",
+   "title": "New once-daily pill slashes “bad” cholesterol by up to 65%",
+   "summary": "A newly approved once-daily pill can slash \"bad\" cholesterol by up to 65%, delivering the benefits of powerful injectable cholesterol-lowering drugs without the needles. With relatively few side…",
+   "detail": "A newly approved once-daily pill can slash \"bad\" cholesterol by up to 65%, delivering the benefits of powerful injectable cholesterol-lowering drugs without the needles. With relatively few side effects, enlicitide could open up new treatment possibilities for people struggling to control their cholesterol.",
+   "image": "",
+   "date": "2026-11-28T09:37:58.000Z"
   },
   {
    "topic": "Elettronica",
@@ -156,17 +629,6 @@
    "date": "2026-11-28T09:00:04.000Z"
   },
   {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/11/28/sci-stagione-al-via-a-obereggen-attesa-per-lo-slalom-di-coppa-europa_9806bd83-0988-4e23-942d-ab0f1198c2ba.html",
-   "title": "Sci: stagione al via a Obereggen, attesa per lo slalom di Coppa Europa",
-   "summary": "In occasione dei 10 anni del rifugio Oberholz la mostra di \"Andy Warhol\" a 2.096 metri",
-   "detail": "In occasione dei 10 anni del rifugio Oberholz la mostra di \"Andy Warhol\" a 2.096 metri",
-   "image": "",
-   "date": "2026-11-28T08:50:43.000Z"
-  },
-  {
    "topic": "Economia",
    "type": "notizia",
    "source": "ANSA Economia",
@@ -176,28 +638,6 @@
    "detail": "A settembre al 10,78%, attenzione al Bnpl e cessione quinto",
    "image": "",
    "date": "2026-11-28T08:46:25.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/sito/videogallery/short_video/2026/11/28/la-settimana-in-immagini_bb5358dd-6195-4553-b359-91ad7468445d.html",
-   "title": "La settimana in immagini",
-   "summary": "Dall'addio di Marquez al fallimento della Cop31",
-   "detail": "Dall'addio di Marquez al fallimento della Cop31",
-   "image": "",
-   "date": "2026-11-28T08:40:10.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/svolta-nel-giallo-dei-cacciatori-uccisi-nel-messinese-un-arresto-_3c7f37fd-7c54-41a9-94ee-23f1d3463981.html",
-   "title": "Svolta nel giallo dei cacciatori uccisi nel Messinese, un arresto",
-   "summary": "I carabinieri, su ordine della Procura di Patti, hanno arrestato Agostino Segreto, amico dell'82enne Antonio Gatani, la più anziana delle vittime. E' accusato di omicidio volontario",
-   "detail": "I carabinieri, su ordine della Procura di Patti, hanno arrestato Agostino Segreto, amico dell'82enne Antonio Gatani, la più anziana delle vittime. E' accusato di omicidio volontario",
-   "image": "",
-   "date": "2026-11-28T08:07:33.000Z"
   },
   {
    "topic": "Mondo",
@@ -222,17 +662,6 @@
    "date": "2026-11-28T07:18:11.000Z"
   },
   {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/arte/2026/11/28/mimmo-rotella-erotellique-corpo-femminile-e-rivoluzione-dei-costumi_3aa21972-b2bd-431f-aca6-29a9ae316141.html",
-   "title": "'Mimmo Rotella, Erotellique', corpo femminile e rivoluzione dei costumi",
-   "summary": "A Padova mostra con una settantina di opere a vent'anni dalla scomparsa",
-   "detail": "A Padova mostra con una settantina di opere a vent'anni dalla scomparsa",
-   "image": "",
-   "date": "2026-11-28T06:34:04.000Z"
-  },
-  {
    "topic": "Mondo",
    "type": "notizia",
    "source": "ANSA",
@@ -242,17 +671,6 @@
    "detail": "Il regista di Nikita e Leon riceve al Tff la Stella Mole",
    "image": "",
    "date": "2026-11-28T06:26:06.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/11/26/luca-barbarossa-canta-pepita-e-la-rivoluzione-con-fresu-e-rea_722ced27-b501-4cfc-a100-6fce63272f19.html",
-   "title": "Luca Barbarossa canta 'Pepita e la rivoluzione' con Fresu e Rea",
-   "summary": "Il cantautore: \"La genialità è riuscire a fare aprire gli occhi dentro un'emozione\"",
-   "detail": "Il cantautore: \"La genialità è riuscire a fare aprire gli occhi dentro un'emozione\"",
-   "image": "",
-   "date": "2026-11-28T06:12:20.000Z"
   },
   {
    "topic": "Elettronica",
@@ -275,6 +693,17 @@
    "detail": "If a medicine is out of stock, staff can offer the same drug in a different strength or form, like a capsule instead of a pill.",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1d4d/live/7569eb90-ea5d-11f1-89b9-f318b11567ea.jpg",
    "date": "2026-11-28T06:00:11.000Z"
+  },
+  {
+   "topic": "Scienza",
+   "type": "notizia",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261127203625.htm",
+   "title": "Two overlooked “forever chemicals” linked to up to 2.5 times the odds of liver cancer",
+   "summary": "Scientists have linked two lesser-known “forever chemicals” to up to 2.5 times the odds of developing liver cancer. The findings reveal a potentially dangerous interaction between chemical exposure…",
+   "detail": "Scientists have linked two lesser-known “forever chemicals” to up to 2.5 times the odds of developing liver cancer. The findings reveal a potentially dangerous interaction between chemical exposure and a genetic susceptibility to fatty liver disease.",
+   "image": "",
+   "date": "2026-11-28T05:32:52.000Z"
   },
   {
    "topic": "Spazio",
@@ -310,6 +739,17 @@
    "date": "2026-11-28T04:13:45.000Z"
   },
   {
+   "topic": "Scienza",
+   "type": "notizia",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
+   "title": "Facing extinction, the world’s largest sea turtle is making a surprising move",
+   "summary": "The world’s largest sea turtle may be adapting to climate change by establishing new nesting grounds along Ecuador’s cooler coastline, where researchers have recorded unprecedented nesting activity…",
+   "detail": "The world’s largest sea turtle may be adapting to climate change by establishing new nesting grounds along Ecuador’s cooler coastline, where researchers have recorded unprecedented nesting activity and promising hatching rates. The discovery offers a rare glimmer of hope for a critically endangered population that has declined by more than 90% since the 1980s.",
+   "image": "",
+   "date": "2026-11-28T04:03:17.000Z"
+  },
+  {
    "topic": "Elettronica",
    "type": "notizia",
    "source": "Hackaday",
@@ -319,6 +759,17 @@
    "detail": "Although the Texas grid operator managed to prevent a full-blown collapse of the electrical grid in February 2021, they only managed to do so after exhausting every measure at their …read more",
    "image": "https://hackaday.com/wp-content/uploads/2026/11/texas_2021_blackout_ercot_grid_the_electric_brit_youtube.jpg",
    "date": "2026-11-28T03:00:46.000Z"
+  },
+  {
+   "topic": "Scienza",
+   "type": "notizia",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261126063324.htm",
+   "title": "A single psychedelic dose may relieve depression in just 48 hours",
+   "summary": "A single dose of psilocybin, the psychedelic compound in magic mushrooms, significantly reduced depressive symptoms within days, with patients reporting benefits lasting more than three months. The…",
+   "detail": "A single dose of psilocybin, the psychedelic compound in magic mushrooms, significantly reduced depressive symptoms within days, with patients reporting benefits lasting more than three months. The findings suggest a promising fast-acting alternative to traditional antidepressants, although questions remain about its long-term effectiveness and safety.",
+   "image": "",
+   "date": "2026-11-28T02:12:41.000Z"
   },
   {
    "topic": "Salute",
@@ -365,17 +816,6 @@
    "date": "2026-11-27T21:55:53.000Z"
   },
   {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/11/27/how-to-make-a-nixie-tube/",
-   "title": "How to Make a Nixie Tube",
-   "summary": "Recently [polymatt] had a poke at one of the all-time favorites in the retro community, by making his own Nixie tube. Over the course of two weeks he tried to …read more",
-   "detail": "Recently [polymatt] had a poke at one of the all-time favorites in the retro community, by making his own Nixie tube. Over the course of two weeks he tried to …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2026/11/diy_nixie_tube_polymatt_youtube.jpg",
-   "date": "2026-11-27T21:00:20.000Z"
-  },
-  {
    "topic": "Spazio",
    "type": "notizia",
    "source": "Space.com",
@@ -385,28 +825,6 @@
    "detail": "Whether you're a fan of Star Wars, Ryan Gosling or both, you're spoilt for choice this Black Friday with serious savings on Lego's Star Wars sets and Project Hail Mary sets.",
    "image": "https://cdn.mos.cms.futurecdn.net/r6d3pEvV2XvhbrDqovrEe5-1920-80.jpg",
    "date": "2026-11-27T20:29:57.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo?at_medium=RSS&at_campaign=rss",
-   "title": "'We couldn't give up that easily': Marching bands scramble to cover costs after Thanksgiving parade rearranged",
-   "summary": "Stormy weather in New York City prompted organisers to push back the Macy's parade by two days - leaving some musicians stuck.",
-   "detail": "Stormy weather in New York City prompted organisers to push back the Macy's parade by two days - leaving some musicians stuck.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4438/live/a0415f90-ea78-11f1-a094-5fdc692f3e33.jpg",
-   "date": "2026-11-27T20:06:31.000Z"
-  },
-  {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/11/27/ps3-boomerang-controller-concept-flies-back-into-your-hands/",
-   "title": "PS3 Boomerang Controller Concept Flies Back Into Your Hands",
-   "summary": "Think back long ago, to the halcyon days of 2005 — those of you who were alive and cognizant in those days, that is — specifically to E3 that year. …read more",
-   "detail": "Think back long ago, to the halcyon days of 2005 — those of you who were alive and cognizant in those days, that is — specifically to E3 that year. …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2026/11/PS3-boomerang1.jpg",
-   "date": "2026-11-27T19:30:15.000Z"
   },
   {
    "topic": "Spazio",
@@ -420,61 +838,6 @@
    "date": "2026-11-27T19:30:00.000Z"
   },
   {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "Space.com",
-   "url": "https://www.space.com/technology/dropping-missiles-from-orbit-2-european-companies-sign-agreement-to-study-the-idea",
-   "title": "Dropping missiles from orbit? 2 European companies sign agreement to study the idea",
-   "summary": "Atmos Space Cargo will fly its first Phoenix cargo-return capsule on SpaceX's Bandwagon 3 rideshare mission, which is scheduled to launch this spring.",
-   "detail": "Atmos Space Cargo will fly its first Phoenix cargo-return capsule on SpaceX's Bandwagon 3 rideshare mission, which is scheduled to launch this spring.",
-   "image": "https://cdn.mos.cms.futurecdn.net/ihTDar3HRcfjgiC5bDXJbU-1920-80.jpg",
-   "date": "2026-11-27T19:00:00.000Z"
-  },
-  {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "Space.com",
-   "url": "https://www.space.com/stargazing/skywatching-kit/i-captured-images-of-my-first-ever-solar-eclipse-with-the-unistellar-equinox-2-now-20-percent-off-for-black-friday",
-   "title": "I captured images of my first-ever solar eclipse with the Unistellar Equinox 2 — now 20% off for Black Friday",
-   "summary": "Equipped with an eQuinox 2 and a solar filter, I managed to capture the moment of a lifetime. This versatile instrument is now on sale for Black Friday, along with the rest of the Unistellar smart…",
-   "detail": "Equipped with an eQuinox 2 and a solar filter, I managed to capture the moment of a lifetime. This versatile instrument is now on sale for Black Friday, along with the rest of the Unistellar smart telescope range.",
-   "image": "https://cdn.mos.cms.futurecdn.net/EzVDSBn7836zG7uwxhz4UU-1920-80.jpg",
-   "date": "2026-11-27T18:30:00.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-   "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-   "summary": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
-   "detail": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/fdee/live/21e805d0-ea60-11f1-99b6-a35a62fa4264.jpg",
-   "date": "2026-11-27T18:00:40.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&at_campaign=rss",
-   "title": "Kenyan doomsday cult leader convicted over further 123 deaths",
-   "summary": "Paul Mackenzie is found guilty of killing his followers, weeks after being jailed for the mass murder of children.",
-   "detail": "Paul Mackenzie is found guilty of killing his followers, weeks after being jailed for the mass murder of children.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/fd53/live/e165d810-ea74-11f1-a828-d384c0290f6b.jpg",
-   "date": "2026-11-27T17:19:31.000Z"
-  },
-  {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "Space.com",
-   "url": "https://www.space.com/entertainment/space-movies-shows/foundation-is-a-must-watch-and-this-black-friday-you-can-stream-it-and-other-apple-tv-sci-fi-shows-for-half-price",
-   "title": "Foundation is a must-watch and this Black Friday, you can stream it and other Apple TV sci-fi shows for half-price",
-   "summary": "Love sci-fi? Foundation is one of finest sci-fi shows out there and thanks to this Black Friday offer you can watch it and other Apple TV series for a ridiculous $6.99 a month for six months.",
-   "detail": "Love sci-fi? Foundation is one of finest sci-fi shows out there and thanks to this Black Friday offer you can watch it and other Apple TV series for a ridiculous $6.99 a month for six months.",
-   "image": "https://cdn.mos.cms.futurecdn.net/hfPAZVrcaF9AUrpXh62jA4-1920-80.jpg",
-   "date": "2026-11-27T17:10:49.000Z"
-  },
-  {
    "topic": "Tecnologia",
    "type": "notizia",
    "source": "Ars Technica",
@@ -484,39 +847,6 @@
    "detail": "Perhaps some commerce, to help all the Turkey Day leftovers go down easier?",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/black_friday_matrix-1152x648-1795796083.jpg",
    "date": "2026-11-27T17:05:37.000Z"
-  },
-  {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/11/27/hackaday-podcast-episode-396-robot-hands-the-inner-life-of-mechanical-watches-and-the-truth-about-3d-scanning/",
-   "title": "Hackaday Podcast Episode 396: Robot Hands, The Inner Life of Mechanical Watches, and the Truth about 3D Scanning",
-   "summary": "Hackaday Editors Elliot Williams and Al Williams met to review the week in Hackaday. It was a week for hands, in more ways than one, along with a voice assistant …read more",
-   "detail": "Hackaday Editors Elliot Williams and Al Williams met to review the week in Hackaday. It was a week for hands, in more ways than one, along with a voice assistant …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg",
-   "date": "2026-11-27T17:00:05.000Z"
-  },
-  {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "Space.com",
-   "url": "https://www.space.com/stargazing/who-turned-the-w-upside-down-why-cassiopeia-wont-sit-still",
-   "title": "Who turned the W upside down? Why Cassiopeia won't sit still",
-   "summary": "The queen in the northern night sky is supposedly one of the easiest constellations to recognize — you just look for a W. Or is that an M?",
-   "detail": "The queen in the northern night sky is supposedly one of the easiest constellations to recognize — you just look for a W. Or is that an M?",
-   "image": "https://cdn.mos.cms.futurecdn.net/9JG4GMLHuUC6fxKL9UuRnF-1920-80.jpg",
-   "date": "2026-11-27T17:00:00.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&at_campaign=rss",
-   "title": "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
-   "summary": "The law faced legal challenges from a range of groups, including female Muslim, Sikh and Catholic teachers, who argued it violated their fundamental rights.",
-   "detail": "The law faced legal challenges from a range of groups, including female Muslim, Sikh and Catholic teachers, who argued it violated their fundamental rights.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b5e9/live/7ddd01c0-ea82-11f1-a739-457c2295eaba.jpg",
-   "date": "2026-11-27T16:53:46.000Z"
   },
   {
    "topic": "Musica",
@@ -530,17 +860,6 @@
    "date": "2026-11-27T16:47:24.000Z"
   },
   {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "Space.com",
-   "url": "https://www.space.com/space-exploration/on-this-day-in-space-november-27-2026",
-   "title": "On this day in space! Nov. 27, 1885: Astronomer captures 1st known photo of a meteor during an Andromedid meteor storm",
-   "summary": "On Nov. 27, 1885, an astronomer made the first known photograph of a meteor. Here's why it mattered.",
-   "detail": "On Nov. 27, 1885, an astronomer made the first known photograph of a meteor. Here's why it mattered.",
-   "image": "https://cdn.mos.cms.futurecdn.net/xf3udo62TuvnPft8dfwVLL-1920-80.jpg",
-   "date": "2026-11-27T16:30:13.000Z"
-  },
-  {
    "topic": "Musica",
    "type": "notizia",
    "source": "Pitchfork",
@@ -550,28 +869,6 @@
    "detail": "The group’s co-founding guitarist says doctors gave him a “40% chance of survival”",
    "image": "https://media.pitchfork.com/photos/6b09a81b08af8f45c0997288/master/pass/killers-dave-keunig-stroke.jpg",
    "date": "2026-11-27T15:58:32.000Z"
-  },
-  {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "Space.com",
-   "url": "https://www.space.com/stargazing/skywatching-kit/dont-get-ripped-off-this-black-friday-shop-safely-online-with-our-scam-spotting-guide",
-   "title": "Don't get ripped off this Black Friday! Shop safely online with our scam-spotting guide",
-   "summary": "I've been Black Friday bargain hunting for a long time and I'm here to tell you how to avoid getting scammed. From fraudulent sites to fake goods, my guide will help you shop safely online.",
-   "detail": "I've been Black Friday bargain hunting for a long time and I'm here to tell you how to avoid getting scammed. From fraudulent sites to fake goods, my guide will help you shop safely online.",
-   "image": "https://cdn.mos.cms.futurecdn.net/TXS2EvyVSpnsLxQcssmgqD-1920-80.jpg",
-   "date": "2026-11-27T15:46:27.000Z"
-  },
-  {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "Space.com",
-   "url": "https://www.space.com/stargazing/skywatching-kit/make-the-most-of-the-new-moon-on-dec-8-and-get-closer-views-of-the-stars-with-the-celestron-inspire-100az",
-   "title": "Make the most of the new moon on Dec. 8 and get closer views of the stars with the Celestron Inspire 100AZ",
-   "summary": "The Celestron Inspire 100AZ is a great first telescope and will give you better views of the stars and Saturn in the moonless skies come Dec. 8. It is now 15% cheaper for Black Friday.",
-   "detail": "The Celestron Inspire 100AZ is a great first telescope and will give you better views of the stars and Saturn in the moonless skies come Dec. 8. It is now 15% cheaper for Black Friday.",
-   "image": "https://cdn.mos.cms.futurecdn.net/DSjDMSi5hZMEmkrKAsCb9G-1920-80.jpg",
-   "date": "2026-11-27T15:10:00.000Z"
   },
   {
    "topic": "Musica",
@@ -594,17 +891,6 @@
    "detail": "NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026. During Artemis III, four RS-25 engines will power the SLS (Space Launch System) rocket core stage to send the Orion […]",
    "image": "https://www.nasa.gov/wp-content/uploads/2026/11/ksc-20261117-ph-kls02-0020orig.jpg?w=2048",
    "date": "2026-11-27T15:01:00.000Z"
-  },
-  {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "Space.com",
-   "url": "https://www.space.com/space-exploration/artemis/artemis-iii-astronauts-meet-their-moonship-space-photo-of-the-day-for-nov-27-2026",
-   "title": "Artemis III astronauts meet their spacecraft | Space photo of the day for Nov. 27, 2026",
-   "summary": "3's up for Artemis!",
-   "detail": "3's up for Artemis!",
-   "image": "https://cdn.mos.cms.futurecdn.net/5kzoKptxXxBsrwhMS9JAeA-1920-80.jpg",
-   "date": "2026-11-27T15:00:00.000Z"
   },
   {
    "topic": "Spazio",
@@ -673,17 +959,6 @@
    "date": "2026-11-27T10:10:36.000Z"
   },
   {
-   "topic": "Scienza",
-   "type": "notizia",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm",
-   "title": "The narwhal’s legendary “unicorn horn” holds a remarkable engineering secret",
-   "summary": "The narwhal’s iconic spiral tusk, once prized in Europe as the horn of a mythical unicorn, conceals an extraordinary feat of natural engineering. Using advanced X-ray technology, an international…",
-   "detail": "The narwhal’s iconic spiral tusk, once prized in Europe as the horn of a mythical unicorn, conceals an extraordinary feat of natural engineering. Using advanced X-ray technology, an international team of scientists discovered that the tusk contains two intertwined microscopic spirals that twist in opposite directions.",
-   "image": "",
-   "date": "2026-11-27T10:01:39.000Z"
-  },
-  {
    "topic": "Salute",
    "type": "notizia",
    "source": "BBC Health",
@@ -693,28 +968,6 @@
    "detail": "Health officials are urging those at risk of getting flu to get vaccinated as soon as possible.",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/569b/live/83ef8790-ea37-11f1-a094-5fdc692f3e33.jpg",
    "date": "2026-11-27T09:57:37.000Z"
-  },
-  {
-   "topic": "Scienza",
-   "type": "notizia",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
-   "title": "Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil",
-   "summary": "Virginia Tech scientists have discovered how to transform one of the world's hardest-to-recycle plastics into a valuable ingredient for high-performance engine oil. Their innovative process converts…",
-   "detail": "Virginia Tech scientists have discovered how to transform one of the world's hardest-to-recycle plastics into a valuable ingredient for high-performance engine oil. Their innovative process converts discarded PVC into a useful lubricant material in just three hours. The breakthrough could turn a major source of plastic pollution into a valuable industrial resource while making lubricant production more sustainable.",
-   "image": "",
-   "date": "2026-11-27T09:52:24.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cw074p95ye5do?at_medium=RSS&at_campaign=rss",
-   "title": "Millions of wives in South Asia unprotected from marital rape - study",
-   "summary": "More than 100 countries have outlawed marital rape, but a large part of South Asia has not.",
-   "detail": "More than 100 countries have outlawed marital rape, but a large part of South Asia has not.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2b15/live/1e1b2100-8200-11ef-a56e-130bd491f2ab.jpg",
-   "date": "2026-11-27T08:13:43.000Z"
   },
   {
    "topic": "Tecnologia",
@@ -764,45 +1017,12 @@
    "topic": "Scienza",
    "type": "notizia",
    "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261126063315.htm",
-   "title": "A fat-burning molecule has an unexpected benefit for your muscles",
-   "summary": "Researchers have discovered that a naturally occurring molecule released during exercise helps muscles become stronger, resist fatigue, and withstand damage. The molecule, already available as a…",
-   "detail": "Researchers have discovered that a naturally occurring molecule released during exercise helps muscles become stronger, resist fatigue, and withstand damage. The molecule, already available as a dietary supplement, could open new avenues for treating muscle deterioration associated with type 2 diabetes.",
-   "image": "",
-   "date": "2026-11-27T04:42:17.000Z"
-  },
-  {
-   "topic": "Scienza",
-   "type": "notizia",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261126033220.htm",
-   "title": "Scientists identify two ages when children may be most vulnerable to screen time",
-   "summary": "Scientists have identified two potentially critical periods when screen time may be especially detrimental to children's learning and memory: infancy and the start of formal schooling. Greater screen…",
-   "detail": "Scientists have identified two potentially critical periods when screen time may be especially detrimental to children's learning and memory: infancy and the start of formal schooling. Greater screen exposure during these developmental windows was linked to poorer academic performance and weaker working memory years later.",
-   "image": "",
-   "date": "2026-11-27T03:56:06.000Z"
-  },
-  {
-   "topic": "Scienza",
-   "type": "notizia",
-   "source": "ScienceDaily",
    "url": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
    "title": "Harvard’s tiny UV light chip could help shrink quantum computers",
    "summary": "Harvard-led researchers have developed a microscopic device that generates 120 times more ultraviolet light than previous comparable approaches by efficiently converting red light into UV. The…",
    "detail": "Harvard-led researchers have developed a microscopic device that generates 120 times more ultraviolet light than previous comparable approaches by efficiently converting red light into UV. The breakthrough could unlock smaller quantum computers, ultra-precise atomic clocks, and compact environmental sensors.",
    "image": "",
    "date": "2026-11-27T03:22:20.000Z"
-  },
-  {
-   "topic": "Scienza",
-   "type": "notizia",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261125045310.htm",
-   "title": "These bizarre prehistoric mammals may have been misunderstood for 150 years",
-   "summary": "Giant horned mammals that emerged shortly after the extinction of the dinosaurs may have had far fewer physical differences between males and females than scientists once believed. The discovery…",
-   "detail": "Giant horned mammals that emerged shortly after the extinction of the dinosaurs may have had far fewer physical differences between males and females than scientists once believed. The discovery challenges a classic example of sexual dimorphism and raises questions about how historical biases have shaped our understanding of extinct animals.",
-   "image": "",
-   "date": "2026-11-27T01:05:56.000Z"
   },
   {
    "topic": "Economia",
@@ -825,17 +1045,6 @@
    "detail": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8c0e/live/0c8a5940-e7e0-11f1-99a1-253766e7ad8b.jpg",
    "date": "2026-11-27T00:02:19.000Z"
-  },
-  {
-   "topic": "Scienza",
-   "type": "notizia",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261125045311.htm",
-   "title": "This dietary supplement may have an unexpected benefit for the brain",
-   "summary": "A naturally derived dietary supplement called urolithin A may help the brain get more oxygen and nutrients when it needs them most. In a randomized clinical trial involving 50 middle-aged adults with…",
-   "detail": "A naturally derived dietary supplement called urolithin A may help the brain get more oxygen and nutrients when it needs them most. In a randomized clinical trial involving 50 middle-aged adults with obesity, researchers found that taking the supplement daily for four weeks increased blood flow to the brain during a challenging memory task, particularly in a region involved in working memory.",
-   "image": "",
-   "date": "2026-11-26T23:34:32.000Z"
   },
   {
    "topic": "Economia",
@@ -882,28 +1091,6 @@
    "date": "2026-11-26T19:55:58.000Z"
   },
   {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/teatro/2026/11/26/neri-marcore-alle-muse-di-ancona-con-gaber-mi-fa-male-il-mondo_307f34b5-e666-4f71-994d-1adbadf85ef0.html",
-   "title": "Neri Marcoré alle Muse di Ancona con 'Gaber - Mi fa male il Mondo'",
-   "summary": "Dal 26 al 29 novembre. Il 27 l'incontro in teatro con il pubblico",
-   "detail": "Dal 26 al 29 novembre. Il 27 l'incontro in teatro con il pubblico",
-   "image": "",
-   "date": "2026-11-26T19:32:42.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/11/26/david-fincher-ammette-luso-dellia-nel-film-su-cliff-booth_403cada8-e50b-4a32-9b59-5ee950a57c27.html",
-   "title": "David Fincher ammette l'uso dell'IA nel film su Cliff Booth",
-   "summary": "Il regista ne difende l'uso \"per valorizzare il lavoro di esseri umani in carne e ossa\"",
-   "detail": "Il regista ne difende l'uso \"per valorizzare il lavoro di esseri umani in carne e ossa\"",
-   "image": "",
-   "date": "2026-11-26T18:54:30.000Z"
-  },
-  {
    "topic": "Tecnologia",
    "type": "notizia",
    "source": "Ars Technica",
@@ -913,17 +1100,6 @@
    "detail": "Ford enters the World Endurance Championship in 2027 with the new prototype.",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Ford-GT41-and-GT40_06-1152x648.jpg",
    "date": "2026-11-26T18:00:29.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/11/26/il-cinema-piemontese-cresce-66-milioni-di-ricadute-sul-territorio_9d38d36a-01b2-4c0b-a8df-4bbd0a84d04d.html",
-   "title": "Il cinema piemontese cresce, 66 milioni di ricadute sul territorio",
-   "summary": "Torino Film Industry, Il Film TV Fund ha sostenuto 84 produzioni tra il 2018 e il 2025",
-   "detail": "Torino Film Industry, Il Film TV Fund ha sostenuto 84 produzioni tra il 2018 e il 2025",
-   "image": "",
-   "date": "2026-11-26T17:58:32.000Z"
   },
   {
    "topic": "Musica",
@@ -981,17 +1157,6 @@
    "date": "2026-11-26T14:00:02.000Z"
   },
   {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/26/fino-a-un-infarto-su-10-non-dipende-da-arterie-ostruite-terapie-mirate_0657827f-385f-4247-b337-0cd3b36cfd93.html",
-   "title": "Fino a un infarto su 10 non dipende da arterie ostruite, terapie mirate",
-   "summary": "Lancet, si punta a cardiologia di precisione basata su diagnosi delle cause caso per caso",
-   "detail": "Lancet, si punta a cardiologia di precisione basata su diagnosi delle cause caso per caso",
-   "image": "",
-   "date": "2026-11-26T13:59:27.000Z"
-  },
-  {
    "topic": "Economia",
    "type": "notizia",
    "source": "BBC Business",
@@ -1036,28 +1201,6 @@
    "date": "2026-11-26T12:00:14.000Z"
   },
   {
-   "topic": "Scienza",
-   "type": "notizia",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261126033031.htm",
-   "title": "Common supplements rival antibiotics in treating severe gum disease",
-   "summary": "A combination of omega-3 and low-dose aspirin produced results comparable to antibiotics when used alongside standard treatment for severe gum disease, with benefits persisting long after…",
-   "detail": "A combination of omega-3 and low-dose aspirin produced results comparable to antibiotics when used alongside standard treatment for severe gum disease, with benefits persisting long after supplementation ended. The surprising discovery could offer an alternative for some patients while reducing reliance on antibiotics.",
-   "image": "",
-   "date": "2026-11-26T11:43:30.000Z"
-  },
-  {
-   "topic": "Scienza",
-   "type": "notizia",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261125045306.htm",
-   "title": "The surprising reason women seem better at multitasking than men",
-   "summary": "Men and women appear to be similarly capable of multitasking, but men are more than twice as likely to ignore conversation while juggling multiple activities. Researchers believe this unexpected…",
-   "detail": "Men and women appear to be similarly capable of multitasking, but men are more than twice as likely to ignore conversation while juggling multiple activities. Researchers believe this unexpected difference may help explain why women are widely perceived as better multitaskers.",
-   "image": "",
-   "date": "2026-11-26T11:21:47.000Z"
-  },
-  {
    "topic": "Salute",
    "type": "notizia",
    "source": "BBC Health",
@@ -1067,17 +1210,6 @@
    "detail": "Lenacapavir, administered as an injection twice a year, is nearly 100% effective at preventing HIV infection.",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7ec2/live/6c97c050-e986-11f1-b64a-3bc3040b00fe.jpg",
    "date": "2026-11-26T11:00:39.000Z"
-  },
-  {
-   "topic": "Scienza",
-   "type": "notizia",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261125045307.htm",
-   "title": "This 345-million-year-old fossil had scientists fooled for decades",
-   "summary": "A famous 345-million-year-old fossil has turned out to be something entirely different from what scientists believed for decades. Advanced X-ray imaging revealed hidden gills and thousands of tiny…",
-   "detail": "A famous 345-million-year-old fossil has turned out to be something entirely different from what scientists believed for decades. Advanced X-ray imaging revealed hidden gills and thousands of tiny teeth, exposing a primitive aquatic or amphibious creature rather than an early reptile. The discovery suggests that several adaptations associated with life on land actually evolved in animals still dependent on water.",
-   "image": "",
-   "date": "2026-11-26T10:46:17.000Z"
   },
   {
    "topic": "Spazio",
@@ -1168,17 +1300,6 @@
    "date": "2026-11-25T19:06:56.000Z"
   },
   {
-   "topic": "Tecnologia",
-   "type": "notizia",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
-   "title": "Backblaze explains why it's sharing customer information with advertisers",
-   "summary": "Backblaze tells Ars it won't share users' backup, storage files with advertisers.",
-   "detail": "Backblaze tells Ars it won't share users' backup, storage files with advertisers.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-1219679299-1152x648.jpg",
-   "date": "2026-11-25T18:38:29.000Z"
-  },
-  {
    "topic": "Spazio",
    "type": "notizia",
    "source": "NASA",
@@ -1254,17 +1375,6 @@
    "detail": "Countries at this month’s United Nations Climate Change Conference could not reach consensus, after clashes over fossil fuel phase-out and climate finance derailed negotiations",
    "image": "https://th-thumbnailer.cdn-si-edu.com/olVsQmyH9FoiHqMgFzn25jmH5GI=/420x240/filters:focal(355x237:356x238)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/df/18/df187712-e67d-4a10-8629-782b11326887/gettyimages-2305334274.jpg",
    "date": "2026-11-24T17:35:08.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/ansacom/notizie/ansa2030/sorgenia/2026/11/24/sorgenia-due-anni-di-rigeneraboschi-per-una-gestione-forestale-su-misura_dcd8a851-a19b-4757-8a5f-0b4dddf00da1.html",
-   "title": "Sorgenia, due anni di #RigeneraBoschi per una gestione forestale su misura",
-   "summary": "Oltre 15mila ore di monitoraggio, non esiste una ricetta unica per affrontare siccità",
-   "detail": "Oltre 15mila ore di monitoraggio, non esiste una ricetta unica per affrontare siccità",
-   "image": "",
-   "date": "2026-11-24T12:52:28.000Z"
   },
   {
    "topic": "Storia",
