@@ -1,38 +1,555 @@
 {
- "updated": "2026-12-13T17:26:27.620Z",
+ "updated": "2026-12-14T07:42:39.533Z",
  "items": [
   {
    "topic": "Storia",
    "type": "curiosità",
    "source": "Wikipedia · Accadde oggi",
-   "url": "https://it.wikipedia.org/wiki/Presidenti_dell'Iraq",
-   "title": "2003: L'ex presidente iracheno Saddam Hussein viene catturato nei pressi di Tikrit.",
-   "summary": "L'ex presidente iracheno Saddam Hussein viene catturato nei pressi di Tikrit.",
-   "detail": "L'ex presidente iracheno Saddam Hussein viene catturato nei pressi di Tikrit. — I presidenti dell'Iraq dal 1958 ad oggi sono i seguenti.",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Coat_of_arms_of_Iraq.svg/langit-960px-Coat_of_arms_of_Iraq.svg.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "date": "2026-12-13T17:26:08.523Z"
+   "url": "https://it.wikipedia.org/wiki/Venezia",
+   "title": "2003: A Venezia riapre il Gran Teatro La Fenice.",
+   "summary": "A Venezia riapre il Gran Teatro La Fenice.",
+   "detail": "A Venezia riapre il Gran Teatro La Fenice. — Venezia è un comune italiano di 249 984 abitanti, capoluogo dell'omonima città metropolitana e della regione del Veneto. Per le peculiarità urbanistiche e per il suo patrimonio artistico è stata dichiarata, assieme alla sua laguna, patrimonio dell'umanità dall'UNESCO, il che ha contribuito a farne la seconda città italiana dopo Roma con il più alto flusso turistico.",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Venezia_aerial_view.jpg/3840px-Venezia_aerial_view.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "date": "2026-12-14T07:42:21.366Z"
   },
   {
    "topic": "Storia",
    "type": "curiosità",
    "source": "Wikipedia · Accadde oggi",
-   "url": "https://it.wikipedia.org/wiki/Battaglia_del_R%C3%ADo_de_la_Plata",
-   "title": "1939: Inizia la battaglia del Río de la Plata, il primo grande scontro navale della seconda…",
-   "summary": "Inizia la battaglia del Río de la Plata, il primo grande scontro navale della seconda guerra mondiale.",
-   "detail": "Inizia la battaglia del Río de la Plata, il primo grande scontro navale della seconda guerra mondiale. — La battaglia del Río de la Plata, avvenuta il 13 dicembre 1939, fu la prima grande battaglia navale della seconda guerra mondiale. La corazzata tascabile tedesca Admiral Graf Spee salpata il 21 agosto 1939 dal porto di Wilhelmshaven, intraprese la sua crociera nell'oceano Atlantico, dove in breve tempo affondò nove mercantili. Il 13 dicembre la corazzata venne avvistata da tre incrociatori della Royal Navy, i quali, dopo un breve scontro a fuoco nel quale tutte le unità coinvolte furono colpite e danneggiate, la costrinsero a rifugiarsi nel porto neutrale di Montevideo il 14 dicembre. Scaduto il termine di 72 ore per la permanenza concesso dal governo uruguaiano, fu obbligata a ripartire, autoaffondandosi la sera del 17 dicembre nell'estuario del Río de la Plata.",
-   "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Admiral_Graf_Spee_Flames.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "date": "2026-12-13T17:26:08.523Z"
+   "url": "https://it.wikipedia.org/wiki/Roald_Amundsen",
+   "title": "1911: Roald Amundsen è il primo uomo a raggiungere il Polo sud.",
+   "summary": "Roald Amundsen è il primo uomo a raggiungere il Polo sud.",
+   "detail": "Roald Amundsen è il primo uomo a raggiungere il Polo sud. — Roald Engelbregt Gravning Amundsen è stato un esploratore norvegese delle regioni polari. Condusse la prima spedizione capace di raggiungere il Polo sud nel 1911-1912.",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Amundsen_in_fur_skins.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "date": "2026-12-14T07:42:21.366Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/lo-spread-tra-btp-e-bund-in-avvio-e-poco-mosso-a-1016-punti-base_b3d8d430-1812-45a9-a735-c9708bfcfb39.html",
+   "title": "Lo spread tra Btp e Bund in avvio è poco mosso a 101,6 punti base",
+   "summary": "Il rendimento del decennale italiano è stabile al 4,13%",
+   "detail": "Il rendimento del decennale italiano è stabile al 4,13%",
+   "image": "",
+   "date": "2026-12-14T07:27:51.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/il-prezzo-delloro-scende-sui-mercati-a-3714-dollari-loncia_5a6351e8-db0d-4c22-b543-493f442eb8e8.html",
+   "title": "Il prezzo dell'oro scende sui mercati, a 3,714 dollari l'oncia",
+   "summary": "Ribasso dello 0,45% dopo recupero listini azionari",
+   "detail": "Ribasso dello 0,45% dopo recupero listini azionari",
+   "image": "",
+   "date": "2026-12-14T07:21:13.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/borsa-asia-in-recupero-con-i-tecnologici-la-lente-dei-mercati-e-sul-g20_451483a6-4dac-44c8-b075-26b608563a14.html",
+   "title": "Borsa: Asia in recupero con i tecnologici, la lente dei mercati è sul G20",
+   "summary": "Europa e Usa verso rialzo. Settimana con le banche centrali protagoniste",
+   "detail": "Europa e Usa verso rialzo. Settimana con le banche centrali protagoniste",
+   "image": "",
+   "date": "2026-12-14T07:17:55.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/borsa-di-tokyo-chiude-in-forte-aumento-194_a687854f-472f-4ab1-a611-ea928f11f63e.html",
+   "title": "Borsa di Tokyo chiude in forte aumento (+1,94%)",
+   "summary": "Rimbalzo dei titoli tecnologici e dai dati positivi del Tankan",
+   "detail": "Rimbalzo dei titoli tecnologici e dai dati positivi del Tankan",
+   "image": "",
+   "date": "2026-12-14T07:17:24.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/il-prezzo-del-gas-in-avvio-di-settimana-e-in-deciso-calo-a-72-euro_d7062ad4-24a4-4d37-b26e-2582d5a101b6.html",
+   "title": "Il prezzo del gas in avvio di settimana è in deciso calo a 72 euro",
+   "summary": "Ad Amsterdam i contratti Ttf cedono il 3,4%",
+   "detail": "Ad Amsterdam i contratti Ttf cedono il 3,4%",
+   "image": "",
+   "date": "2026-12-14T07:10:06.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/avvio-stabile-per-leuro-a-10783_55a19631-6676-4628-83b8-a5df1dde4cfd.html",
+   "title": "Avvio stabile per l'euro, a 1,0783",
+   "summary": "In Asia lo yen passa di mano a 161,5 +0,12%",
+   "detail": "In Asia lo yen passa di mano a 161,5 +0,12%",
+   "image": "",
+   "date": "2026-12-14T07:09:50.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/il-prezzo-del-petrolio-parte-in-recupero-wti-1-a-77-dollari_42220f46-71ee-4b29-a674-bb68062c2de8.html",
+   "title": "Il prezzo del petrolio parte in recupero, Wti +1% a 77 dollari",
+   "summary": "Brent sale dello 0,97%",
+   "detail": "Brent sale dello 0,97%",
+   "image": "",
+   "date": "2026-12-14T07:05:47.000Z"
   },
   {
    "topic": "Sport",
    "type": "notizia",
    "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/13/scherma-il-fioretto-donne-trionfa-in-coppa-del-mondo-a-shanghai_e5562730-3a8a-464e-94d8-864d9bcc4721.html",
-   "title": "Scherma: il fioretto donne trionfa in Coppa del Mondo a Shanghai",
-   "summary": "Per Errigo e compagne decima vittoria consecutiva. Argento per gli uomini",
-   "detail": "Per Errigo e compagne decima vittoria consecutiva. Argento per gli uomini",
+   "url": "https://www.ansa.it/sito/notizie/sport/2026/12/13/lazio-sempre-piu-in-fuga-scudetto-il-milan-fa-1-1-a-napoli-e-scavalca-la-roma_9cfdca1d-6060-4f62-93bc-48946481dd70.html",
+   "title": "Lazio sempre più in fuga scudetto, il Milan fa 1-1 a Napoli e scavalca la Roma",
+   "summary": "Giallorossi battuti e Gasp attacca l'arbitro; un super Toro blocca nerazzurri",
+   "detail": "Giallorossi battuti e Gasp attacca l'arbitro; un super Toro blocca nerazzurri",
    "image": "",
-   "date": "2026-12-13T17:16:24.000Z"
+   "date": "2026-12-14T06:58:05.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/flash/2026/12/14/kallas-oggi-nuove-sanzioni-alla-russia-e-le-estenderemo-per-tre-anni_fbe7e944-325a-472a-a06b-704ba62dcd19.html",
+   "title": "++ Kallas, 'oggi nuove sanzioni alla Russia e le estenderemo per tre anni' ++",
+   "summary": "++ Kallas, 'oggi nuove sanzioni alla Russia e le estenderemo per tre anni' ++",
+   "detail": "++ Kallas, 'oggi nuove sanzioni alla Russia e le estenderemo per tre anni' ++",
+   "image": "",
+   "date": "2026-12-14T06:54:19.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/14/al-via-il-vertice-trump-e-sicuro-che-i-leader-saranno-rispettosi-nei-confronti_e4734df5-4415-4ecc-a654-9fee093a1e32.html",
+   "title": "Al via il vertice, Trump è 'sicuro che i leader saranno rispettosi nei confronti di Putin'",
+   "summary": "Il presidente russo interverrà via Zoom, Lavrov in presenza",
+   "detail": "Il presidente russo interverrà via Zoom, Lavrov in presenza",
+   "image": "",
+   "date": "2026-12-14T06:37:41.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/13/esp32-helps-keep-ikea-air-quality-monitor-on-track/",
+   "title": "ESP32 Helps Keep IKEA Air Quality Monitor on Track",
+   "summary": "The IKEA ALPSTUGA is an affordable environmental monitor that can detect the current temperature, humidity, and carbon dioxide levels in the room. It can even count particles in the air, …read more",
+   "detail": "The IKEA ALPSTUGA is an affordable environmental monitor that can detect the current temperature, humidity, and carbon dioxide levels in the room. It can even count particles in the air, …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/alpstuga_feat.jpg",
+   "date": "2026-12-14T06:00:11.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+   "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+   "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+   "detail": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg",
+   "date": "2026-12-14T05:33:36.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+   "title": "Trump to host new Israeli PM in Florida next week",
+   "summary": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
+   "detail": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2853/live/989cc370-f779-11f1-ba1c-cb8c1304de57.jpg",
+   "date": "2026-12-14T05:17:58.000Z"
+  },
+  {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "NASA",
+   "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
+   "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
+   "summary": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a…",
+   "detail": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Wings of the […]",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Seagull_Wan_4718.jpg",
+   "date": "2026-12-14T05:05:00.000Z"
+  },
+  {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "NASA",
+   "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+   "title": "Record Heat in California’s Coastal Waters",
+   "summary": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
+   "detail": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/record-heat-in-california’s-coastal-waters/marineheatwave_mur_20261209.jpg?w=1439&h=1730&fit=clip",
+   "date": "2026-12-14T05:01:00.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "BBC Business",
+   "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+   "title": "Anthropic boss says 'we don't know how' AI models work",
+   "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+   "detail": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e107/live/14a09ba0-f76a-11f1-8ba1-7542c16ae33b.jpg",
+   "date": "2026-12-14T04:45:19.000Z"
+  },
+  {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "Space.com",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-classified-space-force-launch-ussf-321",
+   "title": "SpaceX launches classified Space Force mission from California (photos)",
+   "summary": "SpaceX launched the classified USSF-321 mission for the U.S. Space Force on Sunday (Dec. 13), perhaps lofting a set of satellites that will track missiles and other airborne threats.",
+   "detail": "SpaceX launched the classified USSF-321 mission for the U.S. Space Force on Sunday (Dec. 13), perhaps lofting a set of satellites that will track missiles and other airborne threats.",
+   "image": "https://cdn.mos.cms.futurecdn.net/xVZauqRA4BhzrqTyhsJMrL-1920-80.jpg",
+   "date": "2026-12-14T04:25:23.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "BBC Business",
+   "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+   "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+   "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+   "detail": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/40d6/live/30546d40-f75b-11f1-b627-5d0a472f14c5.jpg",
+   "date": "2026-12-14T03:42:45.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/13/a-close-approach-shines-light-on-nearby-asteroids/",
+   "title": "A Close Approach Shines Light on Nearby Asteroids",
+   "summary": "Astronomers are currently tracking tens of thousands of near-Earth objects (NEOs), and while none of them pose a threat to the planet so far as we know, it’s still a …read more",
+   "detail": "Astronomers are currently tracking tens of thousands of near-Earth objects (NEOs), and while none of them pose a threat to the planet so far as we know, it’s still a …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/approach_feat.jpg",
+   "date": "2026-12-14T03:00:11.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+   "title": "Burnham will call out Putin if he joins G20 via video",
+   "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+   "detail": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/44e5/live/e4bd47c0-f76a-11f1-a177-cdd300155b36.jpg",
+   "date": "2026-12-14T01:18:38.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
+   "title": "Canada's former Prime Minister Paul Martin dies aged 88",
+   "summary": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
+   "detail": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0443/live/49752f90-f75a-11f1-b627-5d0a472f14c5.jpg",
+   "date": "2026-12-14T01:08:02.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "BBC Business",
+   "url": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
+   "title": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
+   "summary": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
+   "detail": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a7a6/live/cfb1a900-f30c-11f1-88b9-059a8c8889e3.jpg",
+   "date": "2026-12-14T00:01:45.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/13/hackaday-links-december-13-2026/",
+   "title": "Hackaday Links: December 13, 2026",
+   "summary": "Good news for fans of being covertly recorded everywhere they go, rumors suggest that Motorola will be introducing a pair of earbuds with forward-looking cameras, potentially to be unveiled…",
+   "detail": "Good news for fans of being covertly recorded everywhere they go, rumors suggest that Motorola will be introducing a pair of earbuds with forward-looking cameras, potentially to be unveiled officially …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg",
+   "date": "2026-12-14T00:00:33.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "BBC Business",
+   "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+   "title": "Should India's bank customers be worried about their money?",
+   "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+   "detail": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1a26/live/1515cf40-f483-11f1-aca7-67635249aad1.jpg",
+   "date": "2026-12-13T23:34:11.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/allegri-nulla-da-rimproverare-ai-ragazzi-e-stata-una-buona-partita_64c39b13-b16b-4f3d-ac72-0abe488a62ca.html",
+   "title": "Allegri: \"Nulla da rimproverare ai ragazzi, è stata una buona partita\"",
+   "summary": "Il tecnico del Napoli: \"Lavoriamo per migliorare, le qualità ci sono\"",
+   "detail": "Il tecnico del Napoli: \"Lavoriamo per migliorare, le qualità ci sono\"",
+   "image": "",
+   "date": "2026-12-13T22:52:12.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/amorim-buon-punto-in-gara-equilibrata-non-siamo-da-scudetto_06f2a822-b94b-4486-bd6b-d57b2d3a55cc.html",
+   "title": "Amorim: \"Buon punto in gara equilibrata, non siamo da scudetto\"",
+   "summary": "Il tecnico del Milan: \"Stiamo migliorando tantissimo, siamo molto più maturi\"",
+   "detail": "Il tecnico del Milan: \"Stiamo migliorando tantissimo, siamo molto più maturi\"",
+   "image": "",
+   "date": "2026-12-13T22:29:54.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/napoli-milan-1-1-un-pari-che-scontenta-tutti_892dcd57-e33d-4bad-bdde-f4d3a319a326.html",
+   "title": "Napoli-Milan 1-1, un pari che scontenta tutti",
+   "summary": "I rossoneri scavalcano la Roma e sono terzi dietro Lazio e Inter",
+   "detail": "I rossoneri scavalcano la Roma e sono terzi dietro Lazio e Inter",
+   "image": "",
+   "date": "2026-12-13T21:58:05.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/13/restoring-a-philips-pm-4422-microcomputer-development-system/",
+   "title": "Restoring a Philips PM 4422 Microcomputer Development System",
+   "summary": "Recently [Rik] got another offer he could not refuse. Fortunately the only violence that was involved in this transaction entailed lugging a very bulky 68000-based Philips computer with built-in CRT…",
+   "detail": "Recently [Rik] got another offer he could not refuse. Fortunately the only violence that was involved in this transaction entailed lugging a very bulky 68000-based Philips computer with built-in CRT monitor …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/philips_pm_4422_microcomputer_development_system_rik.jpg",
+   "date": "2026-12-13T21:00:00.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+   "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+   "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+   "detail": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a046/live/463ab3f0-f72c-11f1-9e95-1bf3157f852a.jpg",
+   "date": "2026-12-13T20:59:41.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/mondiali-u17-ranieri-troppi-stranieri-nei-club-di-serie-a-il-governo-ci-aiuti_739b2c6b-2884-412a-878d-7777c9141ec6.html",
+   "title": "Mondiali U17: Ranieri, 'Troppi stranieri nei club di Serie A, il governo ci aiuti'",
+   "summary": "Dt delle Nazionali, \"Abbiamo talenti, togliamo l'imbuto che non li fa emergere\"",
+   "detail": "Dt delle Nazionali, \"Abbiamo talenti, togliamo l'imbuto che non li fa emergere\"",
+   "image": "",
+   "date": "2026-12-13T20:44:30.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/2026/12/13/sci-cdm-goggia-vince-il-superg-di-beaver-creek-con-bassino-2a-e-trionfo_feb8d835-67f4-4d98-bc82-1f58aed49c66.html",
+   "title": "Sci: trionfo azzurro a Beaver Creek con la vittoria di Goggia e Bassino seconda",
+   "summary": "In Val d'Isere é ancora dominio di Pinhero Brathen, ora l'Europa e la tappa dolomitica",
+   "detail": "In Val d'Isere é ancora dominio di Pinhero Brathen, ora l'Europa e la tappa dolomitica",
+   "image": "",
+   "date": "2026-12-13T20:43:15.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/2026/12/13/mondiali-u.17-da-croci-a-landi-la-meglio-gioventu-italiana_38fbb75e-1312-406d-9423-1b614af8a7b4.html",
+   "title": "Mondiali U.17: da Croci a Landi, la 'meglio gioventù' italiana",
+   "summary": "Poche apparizioni tra i professionisti, ma grandi speranze per il futuro",
+   "detail": "Poche apparizioni tra i professionisti, ma grandi speranze per il futuro",
+   "image": "",
+   "date": "2026-12-13T20:23:55.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
+   "title": "Journey drummer Deen Castronovo dies aged 62",
+   "summary": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.",
+   "detail": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e707/live/dd516b60-f724-11f1-8809-836296c609cb.jpg",
+   "date": "2026-12-13T20:10:42.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/mondiale-u17-cannavaro-grande-vittoria-ora-dobbiamo-tutelare-questi-ragazzi_148fd197-1247-4f9f-aa5a-4c3cc39d4318.html",
+   "title": "Mondiale U17: Cannavaro, 'grande vittoria, ora dobbiamo tutelare questi ragazzi'",
+   "summary": "Campione del mondo 2006, \"Dobbiamo farli crescere bene, prossimi anni sono decisivi\"",
+   "detail": "Campione del mondo 2006, \"Dobbiamo farli crescere bene, prossimi anni sono decisivi\"",
+   "image": "",
+   "date": "2026-12-13T19:58:39.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/abodi-giovane-italia-conquista-il-mondo-facciamola-crescere-bene-anche-in-serie_bcbc6f48-7269-4f45-a266-40b655af433b.html",
+   "title": "Abodi 'giovane Italia conquista il mondo, facciamola crescere bene anche in Serie A'",
+   "summary": "Ministro: \"Successo rappresenta riconoscimento del talento italiano\"",
+   "detail": "Ministro: \"Successo rappresenta riconoscimento del talento italiano\"",
+   "image": "",
+   "date": "2026-12-13T19:46:39.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/al-parma-la-sfida-salvezza-con-la-fiorentina_24f03ec6-aad6-4aea-ba71-f8d632976f9b.html",
+   "title": "Al Parma la sfida salvezza con la Fiorentina",
+   "summary": "La rete di Elphege interrompe la striscia di 4 ko consecutivi",
+   "detail": "La rete di Elphege interrompe la striscia di 4 ko consecutivi",
+   "image": "",
+   "date": "2026-12-13T19:29:04.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/13/morto-a-87-anni-lee-majors-star-de-luomo-da-sei-milioni-di-dollari_2ade9da0-5dbf-4647-bf9c-c9c308c0cddf.html",
+   "title": "Addio a Lee Majors, la star de 'L'uomo da sei milioni di dollari'",
+   "summary": "La moglie dell'attore: 'Si è spento serenamente sabato tra l'affetto dei suoi cari'",
+   "detail": "La moglie dell'attore: 'Si è spento serenamente sabato tra l'affetto dei suoi cari'",
+   "image": "",
+   "date": "2026-12-13T19:20:01.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/unlibroalgiorno/2026/12/13/israel-j.-singer-la-prima-guerra-mondiale-e-rivoluzione-russa-sul-mar-nero_69185335-0dd9-4d97-bd25-abee0669f549.html",
+   "title": "Israel J. Singer, la prima guerra mondiale e rivoluzione russa sul Mar Nero",
+   "summary": "Tra storia e vicende umane un bel racconto di guerra, persecuzioni raziali e rivolta",
+   "detail": "Tra storia e vicende umane un bel racconto di guerra, persecuzioni raziali e rivolta",
+   "image": "",
+   "date": "2026-12-13T19:09:21.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/13/castelli-magici-ville-sontuose-uffici-dismessi-il-fascino-dellitalia-abbandonata_91025107-a908-418c-84e8-18e074465fcc.html",
+   "title": "Castelli magici, ville sontuose, uffici dismessi, il fascino dell'Italia Abbandonata",
+   "summary": "Il viaggio di un esploratore urbano in luoghi dimenticati e in attesa di un nuovo futuro",
+   "detail": "Il viaggio di un esploratore urbano in luoghi dimenticati e in attesa di un nuovo futuro",
+   "image": "",
+   "date": "2026-12-13T19:08:57.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/13/la-venere-elettrica-tra-commedia-romantica-e-feuilleton_e68a0d56-7d0f-4551-9b31-dd39c75adfd5.html",
+   "title": "'La Venere elettrica' tra commedia romantica e feuilleton",
+   "summary": "Apertura a Cannes e ora in sala il film di Pierre Salvadori",
+   "detail": "Apertura a Cannes e ora in sala il film di Pierre Salvadori",
+   "image": "",
+   "date": "2026-12-13T19:06:39.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/13/fabrizio-vidale-ia-non-spazzera-via-i-doppiatori-dalla-crisi-usciremo-migliori_0584381c-625f-41f5-9127-a67bec33e8d9.html",
+   "title": "Fabrizio Vidale, IA non spazzerà via i doppiatori, dalla crisi usciremo migliori",
+   "summary": "La voce di Jack Black e Holly, \"per mio lavoro studiate recitazione, siamo doppi attori\"",
+   "detail": "La voce di Jack Black e Holly, \"per mio lavoro studiate recitazione, siamo doppi attori\"",
+   "image": "",
+   "date": "2026-12-13T19:06:29.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/13/claire-danes-ed-ewan-mcgregor-in-the-spot-coppia-di-star-per-una_96138576-7d0e-40cf-9c2e-63e8591220b7.html",
+   "title": "Claire Danes ed Ewan McGregor in The Spot, coppia di star per una serie thriller",
+   "summary": "Dal 13 gennaio su Disney+. Un misterioso incidente, dubbi e segreti",
+   "detail": "Dal 13 gennaio su Disney+. Un misterioso incidente, dubbi e segreti",
+   "image": "",
+   "date": "2026-12-13T19:05:46.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/13/addio-a-lee-majors-la-star-de-luomo-da-sei-milioni-di-dollari_c3bdbcd5-0a31-4aed-869d-0e881d344eff.html",
+   "title": "Addio a Lee Majors, la star de 'L'uomo da sei milioni di dollari'",
+   "summary": "La moglie dell'attore: 'Si è spento serenamente sabato tra l'affetto dei suoi cari'",
+   "detail": "La moglie dell'attore: 'Si è spento serenamente sabato tra l'affetto dei suoi cari'",
+   "image": "",
+   "date": "2026-12-13T19:05:22.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+   "title": "A year on from Bondi shooting, a divided Australia looks for hope",
+   "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
+   "detail": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b255/live/2ffc3a50-f78b-11f1-a177-cdd300155b36.jpg",
+   "date": "2026-12-13T19:02:42.000Z"
+  },
+  {
+   "topic": "Musica",
+   "type": "notizia",
+   "source": "Pitchfork",
+   "url": "https://pitchfork.com/story/gerry-roslie-the-sonics-dies-at-82/",
+   "title": "Gerry Roslie, Frontman of Trailblazing Garage Rock Band the Sonics, Dies at 82",
+   "summary": "The vocalist and keyboardist for the Tacoma-based group had admirers in Nirvana, the White Stripes, and LCD Soundsystem",
+   "detail": "The vocalist and keyboardist for the Tacoma-based group had admirers in Nirvana, the White Stripes, and LCD Soundsystem",
+   "image": "https://media.pitchfork.com/photos/6b1ee5bfdbd46872d70085ea/master/pass/GettyImages-1222967254.jpg",
+   "date": "2026-12-13T18:57:28.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/13/come-cambia-lemendamento-sul-condono_a4f1eb0a-9adc-47c0-8d89-aeb6650e1c0f.html",
+   "title": "Come cambia l'emendamento sul condono",
+   "summary": "Tempi 'effettivi' per le soprintendenze. Con il ritardo dei Comuni restituzione del contributo",
+   "detail": "Tempi 'effettivi' per le soprintendenze. Con il ritardo dei Comuni restituzione del contributo",
+   "image": "",
+   "date": "2026-12-13T18:50:19.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
+   "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+   "summary": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
+   "detail": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/20a8/live/b489eaa0-f714-11f1-a901-6b7ba727c513.jpg",
+   "date": "2026-12-13T18:45:13.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/13/openscad-generates-a-printable-pet-palace/",
+   "title": "OpenSCAD Generates a Printable Pet Palace",
+   "summary": "We know OpenSCAD isn’t for everyone. Expressing complex 3D designs with code is an acquired taste, to say the least. But if it clicks for you, OpenSCAD is an incredibly …read more",
+   "detail": "We know OpenSCAD isn’t for everyone. Expressing complex 3D designs with code is an acquired taste, to say the least. But if it clicks for you, OpenSCAD is an incredibly …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/scadcat_feat.jpg",
+   "date": "2026-12-13T18:00:37.000Z"
   },
   {
    "topic": "Musica",
@@ -68,94 +585,6 @@
    "date": "2026-12-13T16:56:23.000Z"
   },
   {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/calcio-abate-buonissima-gara-del-torino-ma-sono-due-punti-persi_07562771-170e-43f8-9849-6f88803f0f1a.html",
-   "title": "Calcio: Abate, 'buonissima gara del Torino ma sono due punti persi'",
-   "summary": "\"Meritavamo di vincere, dobbiamo crescere ancora\"",
-   "detail": "\"Meritavamo di vincere, dobbiamo crescere ancora\"",
-   "image": "",
-   "date": "2026-12-13T16:56:05.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/13/count-down-per-la-rottamazione-di-multe-e-tasse-comunali-alla-cassa-per_a79deb14-68ae-4ec8-97f4-8199e9717d80.html",
-   "title": "Ultima chiamata per la rottamazione di multe e Tari, si paga l'Imu",
-   "summary": "Il 15 il termine d'adesione alla sanatoria quinquies, l'imposta sulla casa il 16.Poi l'Iva",
-   "detail": "Il 15 il termine d'adesione alla sanatoria quinquies, l'imposta sulla casa il 16.Poi l'Iva",
-   "image": "",
-   "date": "2026-12-13T16:55:11.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/economia/aziende/2026/12/13/accordo-raggiunto-sul-condono-ce-il-parere-favorevole-di-giuli-_417e2905-5d89-4693-9050-dfbe55cd88be.html",
-   "title": "Accordo raggiunto sul condono, c'è il parere favorevole di Giuli",
-   "summary": "Il Mic ha ottenuto i 12 mesi effettivi per il parere delle soprintendenze",
-   "detail": "Il Mic ha ottenuto i 12 mesi effettivi per il parere delle soprintendenze",
-   "image": "",
-   "date": "2026-12-13T16:52:32.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
-   "title": "TV actor Lee Majors dies aged 87",
-   "summary": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
-   "detail": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/268c/live/aec4b030-f70c-11f1-a901-6b7ba727c513.jpg",
-   "date": "2026-12-13T16:43:12.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/serie-a-lazio-roma-2-1-diretta_3f9d8680-b893-492f-8446-e3c88000071c.html",
-   "title": "Serie A: la Lazio si riprende il derby dopo 3 anni e vola a +6 sulla Roma",
-   "summary": "Malen risponde a Noslin, poi Zaccagni su rigore. Gasp espulso. I tifosi invocano Mussolini",
-   "detail": "Malen risponde a Noslin, poi Zaccagni su rigore. Gasp espulso. I tifosi invocano Mussolini",
-   "image": "",
-   "date": "2026-12-13T16:32:09.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/serie-a-questa-volta-e-il-torino-a-fermare-inter-3-3-a-san-siro_91b43728-7933-4913-aa19-9881800a8795.html",
-   "title": "Serie A: questa volta è il Torino a fermare l'Inter, 3-3 a San Siro",
-   "summary": "Ennesima rimonta dei nerazzurri ma è solo pari, Lazio a +5",
-   "detail": "Ennesima rimonta dei nerazzurri ma è solo pari, Lazio a +5",
-   "image": "",
-   "date": "2026-12-13T16:29:07.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/unlibroalgiorno/2026/12/13/israel-j.-singer-la-prima-guerra-mondiale-e-rivoluzione-russa-sul-mar-nero_69185335-0dd9-4d97-bd25-abee0669f549.html",
-   "title": "Israel J. Singer, la prima guerra mondiale e rivoluzione russa sul Mar Nero",
-   "summary": "Tra storia e vicende umane un bel racconto di guerra, persecuzioni raziali e rivolta",
-   "detail": "Tra storia e vicende umane un bel racconto di guerra, persecuzioni raziali e rivolta",
-   "image": "",
-   "date": "2026-12-13T16:06:43.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/13/castelli-magici-ville-sontuose-uffici-dismessi-il-fascino-dellitalia-abbandonata_91025107-a908-418c-84e8-18e074465fcc.html",
-   "title": "Castelli magici, ville sontuose, uffici dismessi, il fascino dell'Italia Abbandonata",
-   "summary": "Il viaggio di un esploratore urbano in luoghi dimenticati e in attesa di un nuovo futuro",
-   "detail": "Il viaggio di un esploratore urbano in luoghi dimenticati e in attesa di un nuovo futuro",
-   "image": "",
-   "date": "2026-12-13T16:03:02.000Z"
-  },
-  {
    "topic": "Arte e cultura",
    "type": "notizia",
    "source": "ANSA Cultura",
@@ -165,28 +594,6 @@
    "detail": "Il viaggio di un esploratore urbano in luoghi dimenticati e in attesa di un nuovo futuro",
    "image": "",
    "date": "2026-12-13T16:02:43.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/13/tensione-nel-campo-largo-domani-incontro-tra-conte-e-schlein_aa6598cb-260b-48ef-b5cc-66d4b84166e3.html",
-   "title": "Tensione nel Campo largo, domani incontro tra Conte e Schlein",
-   "summary": "L'ex premier: 'Lo stop al tavolo non a causa del M5s, avevamo cercato una mediazione. Pronto al confronto con tutti su un progetto progressista vincente'",
-   "detail": "L'ex premier: 'Lo stop al tavolo non a causa del M5s, avevamo cercato una mediazione. Pronto al confronto con tutti su un progetto progressista vincente'",
-   "image": "",
-   "date": "2026-12-13T15:59:30.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/2026/12/13/il-derby-premia-gattuso-1-dalla-salvezza-poi-guarderemo-avanti_63bfaa17-0419-48cc-a37a-26f089f94e76.html",
-   "title": "Il derby premia Gattuso: '- 1 dalla salvezza, poi guarderemo avanti'",
-   "summary": "Gasp contro arbitro e sala Var per gol annullato a Soule': 'Da criminali del calcio'",
-   "detail": "Gasp contro arbitro e sala Var per gol annullato a Soule': 'Da criminali del calcio'",
-   "image": "",
-   "date": "2026-12-13T15:55:46.000Z"
   },
   {
    "topic": "Spazio",
@@ -200,39 +607,6 @@
    "date": "2026-12-13T15:32:31.000Z"
   },
   {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/gasperini-annullare-il-nostro-gol-e-da-criminali-del-calcio_5c335910-275d-41b2-8de1-e7dc0ec87650.html",
-   "title": "Gasperini, 'annullare il nostro gol è da criminali del calcio'",
-   "summary": "Tecnico giallorosso: \"Quando ci sono cose così clamorose difficile rimediare\"",
-   "detail": "Tecnico giallorosso: \"Quando ci sono cose così clamorose difficile rimediare\"",
-   "image": "",
-   "date": "2026-12-13T15:19:10.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/calcio-lazio-gattuso-1-dalla-salvezza-poi-guarderemo-avanti_39ed20d0-80b0-40d6-82fa-0ca85294f9c7.html",
-   "title": "Calcio: Lazio; Gattuso '-1 dalla salvezza, poi guarderemo avanti'",
-   "summary": "\"Gasp? Mani di Dybala e' evidente. Credo nella buona fede degli arbitri\"",
-   "detail": "\"Gasp? Mani di Dybala e' evidente. Credo nella buona fede degli arbitri\"",
-   "image": "",
-   "date": "2026-12-13T15:17:36.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/la-lazio-fa-suo-il-derby-con-la-roma-ed-allunga-in-vetta-alla-a_e3d24b4c-c73b-491f-8cdd-124f3fe321fd.html",
-   "title": "La Lazio fa suo il derby con la Roma ed allunga in vetta alla A",
-   "summary": "Zaccagni sigla il 2-1 finale su rigore. Gasperini espulso per proteste",
-   "detail": "Zaccagni sigla il 2-1 finale su rigore. Gasperini espulso per proteste",
-   "image": "",
-   "date": "2026-12-13T15:17:19.000Z"
-  },
-  {
    "topic": "Economia",
    "type": "notizia",
    "source": "ANSA Economia",
@@ -242,17 +616,6 @@
    "detail": "Il 15 il termine d'adesione alla sanatoria quinquies, l'imposta sulla casa il 16. Poi l'Iva",
    "image": "",
    "date": "2026-12-13T15:01:50.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/13/la-bce-prepara-un-altro-rialzo-dei-tassi-e-guarda-al-rebus-del-2027_62401fdb-8351-43e5-af3c-8da33edf67f9.html",
-   "title": "La Bce prepara un altro rialzo dei tassi e guarda al 'rebus' del 2027",
-   "summary": "In arrivo altri 25 punti, banche centrali in modalità restrittiva col boom Ai e inflazione",
-   "detail": "In arrivo altri 25 punti, banche centrali in modalità restrittiva col boom Ai e inflazione",
-   "image": "",
-   "date": "2026-12-13T15:01:15.000Z"
   },
   {
    "topic": "Elettronica",
@@ -295,19 +658,8 @@
    "title": "Watch Slayyyter Bring “Crank” and “Brand New Chanel$” to Saturday Night Live",
    "summary": "In an episode that also featured Mick Jagger in drag as the Virgin Mary",
    "detail": "In an episode that also featured Mick Jagger in drag as the Virgin Mary",
-   "image": "https://media.pitchfork.com/photos/6b1eae94657d0c9eba1af827/master/pass/Screenshot%202026-12-13%20at%209.26.02%E2%80%AFAM.png",
+   "image": "https://media.pitchfork.com/photos/6b1ee3d0dbd46872d70085e1/master/pass/GettyImages-2309134379.jpg",
    "date": "2026-12-13T14:45:01.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/13/morto-a-87-anni-lee-majors-star-de-luomo-da-sei-milioni-di-dollari_2ade9da0-5dbf-4647-bf9c-c9c308c0cddf.html",
-   "title": "Morto a 87 anni Lee Majors, star de 'L'uomo da sei milioni di dollari'",
-   "summary": "La moglie dell'attore: ''Si è spento serenamente sabato tra l'affetto dei suoi cari'",
-   "detail": "La moglie dell'attore: ''Si è spento serenamente sabato tra l'affetto dei suoi cari'",
-   "image": "",
-   "date": "2026-12-13T14:38:07.000Z"
   },
   {
    "topic": "Arte e cultura",
@@ -319,39 +671,6 @@
    "detail": "Gremiti gli incontri con Maccio Capatonda e Frank Matano, lo spettacolo sull'IA di Riviera",
    "image": "",
    "date": "2026-12-13T14:11:15.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/13/la-venere-elettrica-tra-commedia-romantica-e-feuilleton_e68a0d56-7d0f-4551-9b31-dd39c75adfd5.html",
-   "title": "'La Venere elettrica' tra commedia romantica e feuilleton",
-   "summary": "Apertura a Cannes e ora in sala il film di Pierre Salvadori",
-   "detail": "Apertura a Cannes e ora in sala il film di Pierre Salvadori",
-   "image": "",
-   "date": "2026-12-13T14:10:43.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/13/claire-danes-ed-ewan-mcgregor-in-the-spot-coppia-di-star-per-una_96138576-7d0e-40cf-9c2e-63e8591220b7.html",
-   "title": "Claire Danes ed Ewan McGregor in The Spot, coppia di star per una serie thriller",
-   "summary": "Dal 13 gennaio su Disney+. Un misterioso incidente, dubbi e segreti",
-   "detail": "Dal 13 gennaio su Disney+. Un misterioso incidente, dubbi e segreti",
-   "image": "",
-   "date": "2026-12-13T13:55:56.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/calcio-chivu-bisseck-giusto-prendere-provvedimenti-tornera-in-gruppo_c3f164c7-da9d-46c2-9774-d5db3e7c8dc9.html",
-   "title": "Calcio: Chivu, Bisseck? Giusto prendere provvedimenti, tornerà in gruppo",
-   "summary": "\"Felici a livello personale che sia integro dopo l'accaduto\"",
-   "detail": "\"Felici a livello personale che sia integro dopo l'accaduto\"",
-   "image": "",
-   "date": "2026-12-13T13:45:16.000Z"
   },
   {
    "topic": "Scienza",
@@ -376,17 +695,6 @@
    "date": "2026-12-13T13:13:20.000Z"
   },
   {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/13/sci-cdm-slalom-val-disere-e-bis-del-brasiliano-pinheiro_ac1ee5ae-86f2-4713-9299-642a26751609.html",
-   "title": "Sci: cdm; slalom Val d'Isere, e' bis del brasiliano Pinheiro",
-   "summary": "Azzurro Kastlunger 15/o, ora la lunga tappa italiana con sei gare sulle Dolomiti",
-   "detail": "Azzurro Kastlunger 15/o, ora la lunga tappa italiana con sei gare sulle Dolomiti",
-   "image": "",
-   "date": "2026-12-13T13:11:17.000Z"
-  },
-  {
    "topic": "Spazio",
    "type": "notizia",
    "source": "Space.com",
@@ -396,17 +704,6 @@
    "detail": "An A-list cast, cutting-edge effects, and the end of the world as we know it? What could possibly go wrong?",
    "image": "https://cdn.mos.cms.futurecdn.net/q72LkVCiUEiVAPVxp859zQ-1920-80.jpg",
    "date": "2026-12-13T13:00:00.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/13/elena-sofia-ricci-alle-donne-dico-recuperate-cio-che-vi-fa-stare_4d732f66-fd08-40e4-8f87-364d1e432d58.html",
-   "title": "Elena Sofia Ricci, \"alle donne dico recuperate ciò che vi fa stare bene\"",
-   "summary": "Premiata al Festival Luoghi dell'Anima, poi Marivaux a teatro e il film di Giorgia Farina",
-   "detail": "Premiata al Festival Luoghi dell'Anima, poi Marivaux a teatro e il film di Giorgia Farina",
-   "image": "",
-   "date": "2026-12-13T12:56:01.000Z"
   },
   {
    "topic": "Scienza",
@@ -442,28 +739,6 @@
    "date": "2026-12-13T12:00:28.000Z"
   },
   {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
-   "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
-   "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
-   "detail": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d823/live/78e79aa0-f6d4-11f1-8195-9b194497d3ab.png",
-   "date": "2026-12-13T11:33:40.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/13/maccio-capatonda-io-il-primo-a-usare-i-trailer-ma-ora-torno-allumano_6c5da78e-45b0-4b3f-aa47-a24894f32a7f.html",
-   "title": "Maccio Capatonda, \"io il primo a usare i trailer, ma ora torno all'umano\"",
-   "summary": "All'Apulia Digital Experience racconta il suo primo spettacolo teatrale sperimentale",
-   "detail": "All'Apulia Digital Experience racconta il suo primo spettacolo teatrale sperimentale",
-   "image": "",
-   "date": "2026-12-13T11:32:44.000Z"
-  },
-  {
    "topic": "Spazio",
    "type": "notizia",
    "source": "Space.com",
@@ -486,28 +761,6 @@
    "date": "2026-12-13T10:38:08.000Z"
   },
   {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/13/reviving-a-mini-laptop-with-a-custom-ssd/",
-   "title": "Reviving a Mini Laptop with a Custom SSD",
-   "summary": "The Sony Vaio P-series mini laptops were impressive computers for their time: lightweight, small enough to fit in a pocket, with a high-resolution display and a sturdier build than most …read more",
-   "detail": "The Sony Vaio P-series mini laptops were impressive computers for their time: lightweight, small enough to fit in a pocket, with a high-resolution display and a sturdier build than most …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/custom_SSD.png",
-   "date": "2026-12-13T09:00:18.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/13/orsini-sugli-ets-bene-litalia-il-meccanismo-va-rivisto-in-profondita_60065567-ac43-464d-9f58-a37cfeb3e8db.html",
-   "title": "Orsini: 'Sugli Ets bene l'Italia, il meccanismo va rivisto in profondità'",
-   "summary": "Il presidente di Confindustria: 'Serve una riforma che tuteli l'industria'",
-   "detail": "Il presidente di Confindustria: 'Serve una riforma che tuteli l'industria'",
-   "image": "",
-   "date": "2026-12-13T08:40:59.000Z"
-  },
-  {
    "topic": "Mondo",
    "type": "notizia",
    "source": "ANSA",
@@ -519,17 +772,6 @@
    "date": "2026-12-13T07:57:11.000Z"
   },
   {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
-   "title": "What we know about the deadly Serbia factory blast",
-   "summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 13 people and injured hundreds.",
-   "detail": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 13 people and injured hundreds.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a333/live/26ccfa20-f6e4-11f1-a177-cdd300155b36.jpg",
-   "date": "2026-12-13T06:34:05.000Z"
-  },
-  {
    "topic": "Economia",
    "type": "notizia",
    "source": "BBC Business",
@@ -539,17 +781,6 @@
    "detail": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ccd8/live/a0aaed90-f53e-11f1-a177-cdd300155b36.jpg",
    "date": "2026-12-13T06:01:25.000Z"
-  },
-  {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/12/solid-state-pump-can-pump-air-and-some-iron/",
-   "title": "Solid State Pump can Pump Air and Some Iron",
-   "summary": "Compressors for workshops, aquariums, and everyday refrigeration are things we are very familiar with and use for a variety of tasks. However, they all share certain traits: loud, inefficient, but…",
-   "detail": "Compressors for workshops, aquariums, and everyday refrigeration are things we are very familiar with and use for a variety of tasks. However, they all share certain traits: loud, inefficient, but …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/A-Pump-With-No-Moving-Parts-10-53-screenshot.png",
-   "date": "2026-12-13T06:00:39.000Z"
   },
   {
    "topic": "Scienza",
@@ -583,50 +814,6 @@
    "detail": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminid Meteors over […]",
    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GeminidsMagic2_Rosadzinski_6000.jpg?w=1242&h=1280&fit=clip",
    "date": "2026-12-13T05:05:00.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
-   "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
-   "summary": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
-   "detail": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e2e9/live/176e4b70-f5c6-11f1-a11e-7d1d67700488.jpg",
-   "date": "2026-12-13T04:13:21.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
-   "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-   "summary": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
-   "detail": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f30c/live/4b0efbc0-f691-11f1-8bfd-71fd1cda83ea.jpg",
-   "date": "2026-12-13T03:36:30.000Z"
-  },
-  {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/12/flipper-zero-as-a-gpu-status-display/",
-   "title": "Flipper Zero as a GPU Status Display",
-   "summary": "Thanks to the active community that’s developed around the handheld gadget, the Flipper Zero can be used for all sorts of tasks that are somewhat outside its original design. [Juan …read more",
-   "detail": "Thanks to the active community that’s developed around the handheld gadget, the Flipper Zero can be used for all sorts of tasks that are somewhat outside its original design. [Juan …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/flipperstats_feat.jpg",
-   "date": "2026-12-13T03:00:34.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
-   "title": "Escaped tiger recaptured alive in India after a week on loose",
-   "summary": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
-   "detail": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/632f/live/8acd1ec0-f693-11f1-8f90-d52a49eac251.jpg",
-   "date": "2026-12-13T02:25:54.000Z"
   },
   {
    "topic": "Scienza",
@@ -673,17 +860,6 @@
    "date": "2026-12-13T00:27:57.000Z"
   },
   {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-   "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-   "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
-   "detail": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/548b/live/3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg",
-   "date": "2026-12-13T00:13:23.000Z"
-  },
-  {
    "topic": "Economia",
    "type": "notizia",
    "source": "BBC Business",
@@ -693,17 +869,6 @@
    "detail": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/aeed/live/d527a440-f580-11f1-a11e-7d1d67700488.jpg",
    "date": "2026-12-13T00:03:30.000Z"
-  },
-  {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/12/a-watch-that-runs-on-the-power-of-suck/",
-   "title": "A Watch That Runs on the Power of Suck",
-   "summary": "Watchmaking is a highly traditional skill that almost always fits a standard format. However, what if we changed the manner in which we power the standard wristwatch? [Works By Design] …read more",
-   "detail": "Watchmaking is a highly traditional skill that almost always fits a standard format. However, what if we changed the manner in which we power the standard wristwatch? [Works By Design] …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/Making-the-Worlds-First-Watch-That-Runs-on-Air-22-28-screenshot.png",
-   "date": "2026-12-13T00:00:44.000Z"
   },
   {
    "topic": "Mondo",
@@ -726,28 +891,6 @@
    "detail": "Giocare con l'elfo «idea veloce e facile», ma per i genitori è ansia da prestazione",
    "image": "",
    "date": "2026-12-12T22:49:54.000Z"
-  },
-  {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/12/demonstrating-quantum-memory-based-on-a-waveguide-cavity/",
-   "title": "Demonstrating Quantum Memory Based on a Waveguide Cavity",
-   "summary": "Although quantum processors are slowly coming along, it would be very convenient if quantum states could also be stored in special memory rather than having to make the messy round …read more",
-   "detail": "Although quantum processors are slowly coming along, it would be very convenient if quantum states could also be stored in special memory rather than having to make the messy round …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/quantum_memory_setup_liu_et_al_phys_rev_lett_2026.jpg",
-   "date": "2026-12-12T21:00:50.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-   "title": "Belgium's prime minister resigns after failed budget negotiations",
-   "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
-   "detail": "Bart De Wever quits after months of failed negotiations over the country's budget.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg",
-   "date": "2026-12-12T19:03:04.000Z"
   },
   {
    "topic": "Mondo",
@@ -893,17 +1036,6 @@
    "date": "2026-12-12T10:05:00.000Z"
   },
   {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "BBC Business",
-   "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
-   "title": "Lego owner set to take over UK theme park giant",
-   "summary": "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own.",
-   "detail": "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/cf4e/live/b6f9ab00-c5a4-11f1-a64c-550be9e3c66b.jpg",
-   "date": "2026-12-12T07:25:38.000Z"
-  },
-  {
    "topic": "Spazio",
    "type": "notizia",
    "source": "NASA",
@@ -1012,17 +1144,6 @@
    "detail": "On Dec. 11, 1972, Apollo 17 became the last mission to land humans on the moon in the 20th century. Here's why it mattered.",
    "image": "https://cdn.mos.cms.futurecdn.net/nJphYzY8HF76Ee7eBRWGx6-1920-80.png",
    "date": "2026-12-11T21:01:24.000Z"
-  },
-  {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "Space.com",
-   "url": "https://www.space.com/stargazing/too-cold-for-meteors-how-to-make-your-camera-watch-the-geminid-meteor-shower-for-you",
-   "title": "Too cold for meteors? How to make your camera watch the Geminid meteor shower for you",
-   "summary": "The Geminid meteor shower peaks overnight on Dec. 13–14. Here's how to capture shooting stars without spending hours out in the cold.",
-   "detail": "The Geminid meteor shower peaks overnight on Dec. 13–14. Here's how to capture shooting stars without spending hours out in the cold.",
-   "image": "https://cdn.mos.cms.futurecdn.net/cbzitVC499hBtmTmU56JiC-1920-80.jpg",
-   "date": "2026-12-11T21:00:00.000Z"
   },
   {
    "topic": "Tecnologia",
@@ -1146,28 +1267,6 @@
    "date": "2026-12-11T17:04:24.000Z"
   },
   {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "NASA",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
-   "title": "Aircraft Motion – Newton’s first law",
-   "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae…",
-   "detail": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the […]",
-   "image": "https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-motion-newton1st-law.jpg?w=600",
-   "date": "2026-12-11T17:03:30.000Z"
-  },
-  {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "NASA",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
-   "title": "Aircraft Translations",
-   "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An…",
-   "detail": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, or change location, from one point to another. And an object can rotate, or change its attitude. In general, the motion of an object […]",
-   "image": "https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-translations.jpg?w=600",
-   "date": "2026-12-11T17:03:11.000Z"
-  },
-  {
    "topic": "Musica",
    "type": "notizia",
    "source": "Pitchfork",
@@ -1201,17 +1300,6 @@
    "date": "2026-12-11T14:55:06.000Z"
   },
   {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "BBC Business",
-   "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-   "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-   "summary": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
-   "detail": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/082c/live/c0151830-f576-11f1-a177-cdd300155b36.jpg",
-   "date": "2026-12-11T13:47:05.000Z"
-  },
-  {
    "topic": "Elettronica",
    "type": "notizia",
    "source": "IEEE Spectrum",
@@ -1221,17 +1309,6 @@
    "detail": "This story was originally published by Tech Policy Press . Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its chatbot. The company made two arguments. One, that the chatbot’s words were speech that its users had a First Amendment right to receive. And two, that Character.AI was a service rather than a product — so product-liability law could not touch it. In May 2025, Judge Anne Conway accepted neither. Character.AI’s maneuver is part of a larger pattern. This spring, Elon Musk’s xAI (since renamed SpaceXAI) told a federal court in Colorado…",
    "image": "https://spectrum.ieee.org/media-library/human-hand-and-robot-hand-holding-balanced-scales.jpg?id=68858998&width=980",
    "date": "2026-12-11T13:06:01.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "BBC Business",
-   "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
-   "title": "UK economy stalls in October but overall growth robust",
-   "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
-   "detail": "The economy failed to grow in October, which was weaker than analysts had expected.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/56f5/live/e70b9530-f554-11f1-a177-cdd300155b36.jpg",
-   "date": "2026-12-11T10:07:51.000Z"
   },
   {
    "topic": "Mondo",
@@ -1298,28 +1375,6 @@
    "detail": "Most athletes never develop the condition, but a theory is that people capable of playing at a professional level could be more susceptible to it.",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c77a/live/f2c5fe10-f540-11f1-8195-9b194497d3ab.jpg",
    "date": "2026-12-11T00:18:04.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "BBC Business",
-   "url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
-   "title": "From Christmas parties to leaving dos: Should you always go to work socials?",
-   "summary": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.",
-   "detail": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c4e3/live/16008720-f4b4-11f1-adce-d13ac0b54061.jpg",
-   "date": "2026-12-11T00:01:36.000Z"
-  },
-  {
-   "topic": "Musica",
-   "type": "notizia",
-   "source": "Pitchfork",
-   "url": "https://pitchfork.com/story/don-mclean-chronicler-of-the-60s-with-american-pie-dies-at-81/",
-   "title": "Don McLean, Chronicler of the ’60s With “American Pie,” Dies at 81",
-   "summary": "The folk singer-songwriter suffered a heart attack related to complications from heart disease",
-   "detail": "The folk singer-songwriter suffered a heart attack related to complications from heart disease",
-   "image": "https://media.pitchfork.com/photos/6b1b1b04f88b51af71467dc6/master/pass/Don-Mclean.jpeg",
-   "date": "2026-12-10T21:56:07.000Z"
   },
   {
    "topic": "Mondo",
