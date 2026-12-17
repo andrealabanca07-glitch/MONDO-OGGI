@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:27:32.780Z",
+ "updated": "2026-12-17T21:07:54.094Z",
  "items": [
   {
    "topic": "Storia",
@@ -10,7 +10,7 @@
    "summary": "Il re Jigme Singye Wangchuck abdica al trono del Bhutan.",
    "detail": "Il re Jigme Singye Wangchuck abdica al trono del Bhutan. — Jigme Singye Wangchuck è stato re del Bhutan dal 1972 al 2006.",
    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/The_visiting_King_of_Bhutan_Mr._Jigme_Singye_Wangchuk_with_the_Minister_of_External_Affairs%2C_Shri_Natwar_Singh_in_New_Delhi_on_January_24%2C_2005_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "date": "2026-12-17T16:27:30.132Z"
+   "date": "2026-12-17T21:07:37.310Z"
   },
   {
    "topic": "Storia",
@@ -21,139 +21,590 @@
    "summary": "Viene effettuato il primo volo a motore dei fratelli Wright.",
    "detail": "Viene effettuato il primo volo a motore dei fratelli Wright. — Wilbur Wright e Orville Wright, spesso citati collettivamente come fratelli Wright, furono due ingegneri e inventori statunitensi, annoverati tra i più importanti aviatori dell'epoca pionieristica.",
    "image": "https://upload.wikimedia.org/wikipedia/commons/7/77/Wilbur_Wright.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "date": "2026-12-17T16:27:30.132Z"
+   "date": "2026-12-17T21:07:37.310Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/17/esp32-sdr-breaks-into-lte-just-beware-the-fcc/",
+   "title": "ESP32 SDR Breaks Into LTE — Just Beware the FCC",
+   "summary": "Now that the ESP32 has given up its radio secrets and become a viable software defined radio (SDR) module, we’ve been watching with great interest the projects it enables. This …read more",
+   "detail": "Now that the ESP32 has given up its radio secrets and become a viable software defined radio (SDR) module, we’ve been watching with great interest the projects it enables. This …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg",
+   "date": "2026-12-17T21:00:32.000Z"
+  },
+  {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "Space.com",
+   "url": "https://www.space.com/entertainment/space-movies-shows/dune-part-3-wraps-up-denis-villeneuves-trilogy-but-it-was-nearly-directed-by-another-famous-filmmaker",
+   "title": "'Dune: Part 3' wraps up Denis Villeneuve's trilogy, but it was nearly directed by another famous filmmaker",
+   "summary": "Before Denis Villeneuve brought a certain je ne sais quoi to Dune, Mark Wahlberg's BFF was gearing up to bring Arrakis to life.",
+   "detail": "Before Denis Villeneuve brought a certain je ne sais quoi to Dune, Mark Wahlberg's BFF was gearing up to bring Arrakis to life.",
+   "image": "https://cdn.mos.cms.futurecdn.net/g49TZx7jeLog7EqsgnaXTa-1920-80.jpg",
+   "date": "2026-12-17T21:00:00.000Z"
+  },
+  {
+   "topic": "Tecnologia",
+   "type": "notizia",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+   "title": "Celebrate the holidays with this nanoscale Christmas tree",
+   "summary": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
+   "detail": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/nanotree-1152x648-1797519408.jpg",
+   "date": "2026-12-17T20:51:14.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/conference-league-in-campo-alle-21-atalanta-mjallby-diretta_7e527700-5e44-40a6-85db-b52972cc3b31.html",
+   "title": "Conference League, in campo Atalanta-Mjallby DIRETTA",
+   "summary": "Si gioca l'ultima giornata della fase campionato",
+   "detail": "Si gioca l'ultima giornata della fase campionato",
+   "image": "",
+   "date": "2026-12-17T20:31:57.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/cardinale-desiderio-per-il-2027-scudetto-e-europa-league_c8c7f216-d08a-4a67-8fa7-3f9d9f0d3d14.html",
+   "title": "Cardinale: \"Desiderio per il 2027? Scudetto e Europa League\"",
+   "summary": "Il proprietario: \"Amo il Milan e la squadra, se si può migliorare lo faremo\"",
+   "detail": "Il proprietario: \"Amo il Milan e la squadra, se si può migliorare lo faremo\"",
+   "image": "",
+   "date": "2026-12-17T20:30:40.000Z"
   },
   {
    "topic": "Arte e cultura",
    "type": "notizia",
    "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/17/aste-da-record-quasi-20-miliardi-di-dollari-nel-2026_3860ef58-e5b1-4cb8-939a-62bf9d152c77.html",
-   "title": "Aste da record, quasi 20 miliardi di dollari nel 2026",
-   "summary": "Da Van Gogh ai dinosauri, boom degli antichi maestri e avanzano i giovani collezionisti",
-   "detail": "Da Van Gogh ai dinosauri, boom degli antichi maestri e avanzano i giovani collezionisti",
+   "url": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/17/ansa-boxvolo-wizz-air-rientrato-a-mezzora-dal-decollo-per-una_db472ed4-5cd0-4b81-94e5-b270a0296645.html",
+   "title": ">ANSA-BOX/Volo Wizz Air rientrato a mezz'ora dal decollo, per una torcia",
+   "summary": "All'aeroporto di Fiumicino. Diretto a Tel Aviv, ripartirà in serata",
+   "detail": "All'aeroporto di Fiumicino. Diretto a Tel Aviv, ripartirà in serata",
    "image": "",
-   "date": "2026-12-17T16:19:35.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/libri/narrativa/2026/12/17/tre-nomi-di-florence-knapp-e-lesordio-straniero-piu-venduto-in-italia-nel_2ef8e831-ca1c-45d3-9941-c3a079e04e8d.html",
-   "title": "Tre nomi di Florence Knapp è l'esordio straniero più venduto in Italia nel 2026",
-   "summary": "75mila copie vendute e 13 edizioni dalla pubblicazione a febbraio 2026 per Garzanti",
-   "detail": "75mila copie vendute e 13 edizioni dalla pubblicazione a febbraio 2026 per Garzanti",
-   "image": "",
-   "date": "2026-12-17T16:18:31.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/libri/2026/12/17/tre-nomi-di-florence-knapp-e-lesordio-straniero-piu-venduto-in-italia-nel_24e06130-0846-4e2b-98a6-577ad6299106.html",
-   "title": "Tre nomi di Florence Knapp è l'esordio straniero più venduto in Italia nel 2026",
-   "summary": "75mila copie vendute e 13 edizioni dalla pubblicazione a febbraio 2026 per Garzanti",
-   "detail": "75mila copie vendute e 13 edizioni dalla pubblicazione a febbraio 2026 per Garzanti",
-   "image": "",
-   "date": "2026-12-17T16:18:15.000Z"
+   "date": "2026-12-17T20:30:16.000Z"
   },
   {
    "topic": "Mondo",
    "type": "notizia",
    "source": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/la-bce-alza-i-tassi-di-un-quarto-di-punto-al-275_524ab908-9b2e-42d2-abe3-474f757968fb.html",
-   "title": "La Bce alza i tassi di un quarto di punto al 2,75%",
-   "summary": "La decisione come da attese degli economisti, il Pil dell'area euro alzato all'1,1% per il 2026, inflazione al 3,1%. La BoE resta ferma al 4%",
-   "detail": "La decisione come da attese degli economisti, il Pil dell'area euro alzato all'1,1% per il 2026, inflazione al 3,1%. La BoE resta ferma al 4%",
+   "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/epstein-via-libera-anche-al-senato-il-congresso-supera-il-veto-di-trump_2878a64e-2c82-47b7-b238-f0e139e645ca.html",
+   "title": "Schiaffo a Trump sui file Epstein, il Congresso si ribella e annulla il veto",
+   "summary": "'Scacco matto' bipartisan, prima alla Camera e poi al Senato. Il presidente Usa annuncia battaglia",
+   "detail": "'Scacco matto' bipartisan, prima alla Camera e poi al Senato. Il presidente Usa annuncia battaglia",
    "image": "",
-   "date": "2026-12-17T16:16:25.000Z"
+   "date": "2026-12-17T20:29:22.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/serie-a-amorim-mercato-da-fare-con-la-testa-e-con-intelligenza_78b15ef7-e481-4200-ba3d-6c85696b0ac4.html",
+   "title": "Serie A: Amorim, 'mercato da fare con la testa e con intelligenza'",
+   "summary": "Il tecnico del Milan: \"Non abbiamo parlato di giocatori ma di strategie\"",
+   "detail": "Il tecnico del Milan: \"Non abbiamo parlato di giocatori ma di strategie\"",
+   "image": "",
+   "date": "2026-12-17T20:16:03.000Z"
   },
   {
    "topic": "Mondo",
    "type": "notizia",
    "source": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/trump-pone-il-veto-alla-legge-per-la-trasparenza-nel-caso-epstein._2878a64e-2c82-47b7-b238-f0e139e645ca.html",
-   "title": "Caso Epstein: la Camera Usa supera il veto di Trump, ora tocca al Senato esprimersi",
-   "summary": "A maggioranza aggirato il veto del presidente sulla legge sulla trasparenza su Epstein. Per ora il provvedimento ha ricevuto 415 voti a favore e cinque contrari",
-   "detail": "A maggioranza aggirato il veto del presidente sulla legge sulla trasparenza su Epstein. Per ora il provvedimento ha ricevuto 415 voti a favore e cinque contrari",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/17/no-di-m5s-alla-proposta-bonelli-fratoianni-anche-loro-sono-per-le-armi_ce7841ce-bf14-49a6-8311-34c10346b08e.html",
+   "title": "No di M5s alla proposta Bonelli-Fratoianni, 'anche loro sono per le armi'",
+   "summary": "Avs: 'Noi per l'unità'. Boccia: 'Era un buon contributo, doveroso proteggere i civili'",
+   "detail": "Avs: 'Noi per l'unità'. Boccia: 'Era un buon contributo, doveroso proteggere i civili'",
    "image": "",
-   "date": "2026-12-17T16:15:46.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/17/boom-eventi-dal-vivo-crescono-musei-piu-italiani-partecipano-alla_d5e6f81d-f914-4a49-96e1-b28e970c9927.html",
-   "title": "Boom eventi dal vivo, crescono musei, più italiani partecipano alla cultura",
-   "summary": "Dati statistici Minicifre della cultura in Italia 2026, pubblico spettacoli al +49%",
-   "detail": "Dati statistici Minicifre della cultura in Italia 2026, pubblico spettacoli al +49%",
-   "image": "",
-   "date": "2026-12-17T16:13:51.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/17/boom-eventi-dal-vivo-crescono-musei-piu-italiani-partecipano-alla_f8d50ac4-d108-4fe7-8eb9-3e6292c6a567.html",
-   "title": "Boom eventi dal vivo, crescono musei, più italiani partecipano alla cultura",
-   "summary": "Dati statistici Minicifre della cultura in Italia 2026, pubblico spettacoli al +49%",
-   "detail": "Dati statistici Minicifre della cultura in Italia 2026, pubblico spettacoli al +49%",
-   "image": "",
-   "date": "2026-12-17T16:13:51.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/libri/2026/12/17/boom-eventi-dal-vivo-crescono-musei-piu-italiani-partecipano-alla_4d35fe6e-ae86-45c0-b320-c8c3fa9981b9.html",
-   "title": "Boom eventi dal vivo, crescono musei, più italiani partecipano alla cultura",
-   "summary": "Dati statistici Minicifre della cultura in Italia 2026, pubblico spettacoli al +49%",
-   "detail": "Dati statistici Minicifre della cultura in Italia 2026, pubblico spettacoli al +49%",
-   "image": "",
-   "date": "2026-12-17T16:13:50.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/17/boom-eventi-dal-vivo-crescono-musei-piu-italiani-partecipano-alla_64c4958b-8fe3-4ada-a883-02f34f5145f8.html",
-   "title": "Boom eventi dal vivo, crescono musei, più italiani partecipano alla cultura",
-   "summary": "Dati statistici Minicifre della cultura in Italia 2026, pubblico spettacoli al +49%",
-   "detail": "Dati statistici Minicifre della cultura in Italia 2026, pubblico spettacoli al +49%",
-   "image": "",
-   "date": "2026-12-17T16:13:34.000Z"
+   "date": "2026-12-17T20:13:33.000Z"
   },
   {
    "topic": "Sport",
    "type": "notizia",
    "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/cagliari-emergenza-in-difesa-e-in-parte-rientrata-ma-mina-ancora-in-forse_a391c17f-edc3-409c-8b05-20ba85d7c932.html",
-   "title": "Cagliari: l'emergenza in difesa è in parte rientrata ma Mina ancora in forse",
-   "summary": "Contro il Torino ritorna Deiola, ancora fuori lo squalificato Mendy",
-   "detail": "Contro il Torino ritorna Deiola, ancora fuori lo squalificato Mendy",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/serie-a-amorim-il-milan-ha-la-responsabilita-di-vincere-per-restare-in-cima_08b61a46-105f-4a1a-9368-77eb08d1bbb8.html",
+   "title": "Serie A: Amorim, 'Il Milan ha la responsabilità di vincere per restare in cima'",
+   "summary": "\"Dopo un momento difficile della mia carriera, sto bene in club speciale\"",
+   "detail": "\"Dopo un momento difficile della mia carriera, sto bene in club speciale\"",
    "image": "",
-   "date": "2026-12-17T16:09:56.000Z"
+   "date": "2026-12-17T20:10:51.000Z"
+  },
+  {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "Space.com",
+   "url": "https://www.space.com/entertainment/space-movies-shows/this-stunning-sci-fi-short-about-an-alien-and-an-astronaut-will-break-your-heart-in-just-11-minutes-video",
+   "title": "This stunning sci-fi short about an alien and an astronaut will break your heart in just 11 minutes (video)",
+   "summary": "Even in space, your crush isn't always who you want them to be.",
+   "detail": "Even in space, your crush isn't always who you want them to be.",
+   "image": "https://cdn.mos.cms.futurecdn.net/Am4ZSGRm96HaDcSpJGLYbF-1920-80.png",
+   "date": "2026-12-17T20:00:00.000Z"
   },
   {
    "topic": "Sport",
    "type": "notizia",
    "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/juve-locatelli-torno-a-marzo-spalletti-e-un-tecnico-credibile_b0762d65-b575-41d0-8aa1-1403d72be4e1.html",
-   "title": "Juve: Locatelli, 'torno a marzo, Spalletti è un tecnico credibile'",
-   "summary": "Il capitano bianconero: 'Mi godo la famiglia, dura vedere i compagni da fuori'",
-   "detail": "Il capitano bianconero: 'Mi godo la famiglia, dura vedere i compagni da fuori'",
+   "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/17/panatta-una-davis-emozione-unica-oggi-litalia-e-fortissima_591f5dca-ad41-4fce-9c4e-ea4842b16b0f.html",
+   "title": "Panatta: \"Una Davis emozione unica, oggi l'Italia è fortissima\"",
+   "summary": "Leggenda azzurra al TC Parioli per i 50 anni dal Cile: \"Ma basta parlarsi addosso..\"",
+   "detail": "Leggenda azzurra al TC Parioli per i 50 anni dal Cile: \"Ma basta parlarsi addosso..\"",
    "image": "",
-   "date": "2026-12-17T16:08:59.000Z"
+   "date": "2026-12-17T19:59:45.000Z"
+  },
+  {
+   "topic": "Tecnologia",
+   "type": "notizia",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+   "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+   "summary": "Memory production for Apple's in-house modems is expected to begin in 2028.",
+   "detail": "Memory production for Apple's in-house modems is expected to begin in 2028.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Micron_RAM_Facility_Manassas_Virginia-1152x648.jpg",
+   "date": "2026-12-17T19:51:27.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/manovra-exit-tax-giovani-payback-e-militari-le-novita_ab92c1d2-991f-41f4-9da3-8827c09b320e.html",
+   "title": "Manovra: exit tax, giovani, payback e militari, le novità",
+   "summary": "Assegno per vittime errori giudiziari, niente sconto fiscale per le cure dentarie fuori Ue",
+   "detail": "Assegno per vittime errori giudiziari, niente sconto fiscale per le cure dentarie fuori Ue",
+   "image": "",
+   "date": "2026-12-17T19:46:01.000Z"
   },
   {
    "topic": "Sport",
    "type": "notizia",
    "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/17/snowboard-fratelli-coratti-sul-podio-a-carezza-jasmin-seconda-e-edwin-terzo_f80f1dea-bd9a-4d3d-901b-4ee2d67f9aab.html",
-   "title": "Snowboard: fratelli Coratti sul podio a Carezza, Jasmin seconda e Edwin terzo",
-   "summary": "Doppia gioia nel gigante parallelo: \"Non mi sarei mai aspettata un'emozione così\"",
-   "detail": "Doppia gioia nel gigante parallelo: \"Non mi sarei mai aspettata un'emozione così\"",
+   "url": "https://www.ansa.it/sito/notizie/sport/ciclismo/2026/12/17/vingegaard-annuncia-che-fara-il-tour-e-chiama-seixas-in-squadra_62c65817-c1ba-4d9a-b894-d4cdaa856e89.html",
+   "title": "Vingegaard annuncia che farà il Tour e chiama Seixas in squadra",
+   "summary": "Il danese, che non difenderà il Giro, apre ai Mondiali: \"Mi piacerebbe correrli\"",
+   "detail": "Il danese, che non difenderà il Giro, apre ai Mondiali: \"Mi piacerebbe correrli\"",
    "image": "",
-   "date": "2026-12-17T16:02:23.000Z"
+   "date": "2026-12-17T19:30:36.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+   "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+   "detail": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
+   "date": "2026-12-17T19:29:17.000Z"
+  },
+  {
+   "topic": "Tecnologia",
+   "type": "notizia",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+   "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+   "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+   "detail": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg",
+   "date": "2026-12-17T19:18:22.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/17/cda-rai-ok-alle-linee-guida-del-budget-2027-esaminato-il-nuovo_710d5c0d-e28c-4868-9b7f-0bf2e202579c.html",
+   "title": "Cda Rai, esaminate le Linee guida del Budget 2027 e della Fiction",
+   "summary": "Presentato il nuovo sito Corporate, aggiornamenti sul Piano immobiliare",
+   "detail": "Presentato il nuovo sito Corporate, aggiornamenti sul Piano immobiliare",
+   "image": "",
+   "date": "2026-12-17T18:59:38.000Z"
+  },
+  {
+   "topic": "Tecnologia",
+   "type": "notizia",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+   "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+   "summary": "TikTok plans to appeal the Digital Services Act ruling.",
+   "detail": "TikTok plans to appeal the Digital Services Act ruling.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308285376-1024x648.jpg",
+   "date": "2026-12-17T18:46:25.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/galliani-incontra-mancini-e-lo-staff-saro-vicino-come-un-presidente-di-club_144cc295-c12a-4e21-a106-e42fbd9bfc47.html",
+   "title": "Galliani incontra Mancini e lo staff, 'sarò vicino come un presidente di club'",
+   "summary": "Il n.1 della Figc rinnova il sostegno al ct: 'Vinciamo l'Europeo'. Il 23 dicembre il primo consiglio federale",
+   "detail": "Il n.1 della Figc rinnova il sostegno al ct: 'Vinciamo l'Europeo'. Il 23 dicembre il primo consiglio federale",
+   "image": "",
+   "date": "2026-12-17T18:44:34.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/17/fratres-a-roma-il-sacro-cinque-concerti-con-laccademia-filarmonica_a5b7a428-5398-4137-a69b-884a6a644ac5.html",
+   "title": "'Fratres', a Roma il sacro cinque concerti con l'Accademia Filarmonica",
+   "summary": "Giovani interpreti in scena nella seconda edizione dal 18 dicembre al 12 marzo",
+   "detail": "Giovani interpreti in scena nella seconda edizione dal 18 dicembre al 12 marzo",
+   "image": "",
+   "date": "2026-12-17T18:44:08.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/rixi-fs-non-e-unazienda-privata-opera-terzo-valico-ora-slitta-al-2030_1d958001-f32e-44b0-92ba-5fc53ec39225.html",
+   "title": "Rixi, Fs non è un'azienda privata, opera Terzo Valico ora slitta al 2030",
+   "summary": "Preoccupazione per l'opera anche di Bucci e Salis",
+   "detail": "Preoccupazione per l'opera anche di Bucci e Salis",
+   "image": "",
+   "date": "2026-12-17T18:37:12.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/rally-wall-street-dj-205-nasdaq-393_0ce9ba4a-a302-4a62-afac-d248fe7662d3.html",
+   "title": "Rally Wall Street, Dj +2,05%, Nasdaq +3,93%",
+   "summary": "S 500 sale del 3,01%",
+   "detail": "S 500 sale del 3,01%",
+   "image": "",
+   "date": "2026-12-17T18:36:03.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/la-bce-alza-ancora-i-tassi-e-non-si-impegna-sul-futuro_524ab908-9b2e-42d2-abe3-474f757968fb.html",
+   "title": "La Bce alza ancora i tassi e non si impegna sul futuro",
+   "summary": "L'Ia spinge la crescita. Lagarde: 'Inflazione più alta e più a lungo'",
+   "detail": "L'Ia spinge la crescita. Lagarde: 'Inflazione più alta e più a lungo'",
+   "image": "",
+   "date": "2026-12-17T18:35:38.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/p.chigi-obiettivo-closing-con-arvedi-per-lex-ilva-entro-luglio_3f92f06b-e29b-477b-b613-cca3562686e2.html",
+   "title": "P.Chigi, obiettivo closing con Arvedi per l'ex Ilva entro luglio",
+   "summary": "\"Condivisa in linea di massima la proposta, entro il 29/1 miglioramenti sull'offerta\"",
+   "detail": "\"Condivisa in linea di massima la proposta, entro il 29/1 miglioramenti sull'offerta\"",
+   "image": "",
+   "date": "2026-12-17T18:18:05.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/17/come-e-cambiata-la-musica-dal-2016-a-oggi-quattro-protagonisti-raccontano_8e64e868-eaa0-4ca2-9842-a43262514113.html",
+   "title": "Come è cambiata la musica dal 2016 a oggi, quattro protagonisti raccontano",
+   "summary": "All'Auditorium Tommaso Paradiso, Fulminacci, Ditonellapiaga, Sick Luke",
+   "detail": "All'Auditorium Tommaso Paradiso, Fulminacci, Ditonellapiaga, Sick Luke",
+   "image": "",
+   "date": "2026-12-17T18:17:49.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/p.chigi-obiettivo-closing-con-arvedi-per-lex-ilva-entro-luglio_37b0e8fc-d214-4c91-948a-e8671d0e95eb.html",
+   "title": "P.Chigi, obiettivo closing con Arvedi per l'ex Ilva entro luglio",
+   "summary": "\"Condivisa in linea di massima la proposta, entro il 29/1 miglioramenti sull'offerta\"",
+   "detail": "\"Condivisa in linea di massima la proposta, entro il 29/1 miglioramenti sull'offerta\"",
+   "image": "",
+   "date": "2026-12-17T18:17:10.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/sconfitte-risse-e-figuracce-la-crisi-infinita-del-napoli-e-di-allegri_85d5e895-bdee-4273-aa03-5a290a19650b.html",
+   "title": "Sconfitte, risse e figuracce: la crisi infinita del Napoli e di Allegri",
+   "summary": "Il tecnico tiene duro, De Laurentiis ordina il ritiro in vista della gara con l'Atalanta",
+   "detail": "Il tecnico tiene duro, De Laurentiis ordina il ritiro in vista della gara con l'Atalanta",
+   "image": "",
+   "date": "2026-12-17T18:11:21.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/17/sfregio-al-dipinto-di-guido-reni-il-dipinto-restaurato-e-tornato-in-pinacoteca_323136e6-1385-443e-bb54-f147587251b4.html",
+   "title": "Sfregio al dipinto di Guido Reni, il dipinto restaurato è tornato in Pinacoteca",
+   "summary": "Era stato danneggiato con una chiave il 6 dicembre a Bologna",
+   "detail": "Era stato danneggiato con una chiave il 6 dicembre a Bologna",
+   "image": "",
+   "date": "2026-12-17T18:09:48.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/genoa-con-ludinese-ostigard-ancora-indisponibile_e2aaad1b-60f0-4d28-8c95-edb9f6871fe6.html",
+   "title": "Genoa: con l'Udinese Ostigard ancora indisponibile",
+   "summary": "De Rossi prepara il riscatto dopo la sconfitta di Bergamo",
+   "detail": "De Rossi prepara il riscatto dopo la sconfitta di Bergamo",
+   "image": "",
+   "date": "2026-12-17T18:02:26.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/17/useful-usb-knob-built-in-old-industrial-housing/",
+   "title": "Useful USB Knob Built In Old Industrial Housing",
+   "summary": "These days, our computers have mice and keyboards as interface devices, but they seldom have any knobs. [Bas op ten Berg] decided to build just such a device for his computer, using …read more",
+   "detail": "These days, our computers have mice and keyboards as interface devices, but they seldom have any knobs. [Bas op ten Berg] decided to build just such a device for his computer, using …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/Noodstop-wordt-Music-Controller-met-hidden-features-15-1536x1152-1-e1797481055340.jpeg",
+   "date": "2026-12-17T18:00:53.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/ex-ilva-ipotesi-tavolo-al-ministero-del-lavoro-il-22-dicembre_582ff337-4b6f-43ec-97a7-26021d9a64c5.html",
+   "title": "Ex Ilva, ipotesi tavolo al ministero del Lavoro il 22 dicembre",
+   "summary": "Lo affermano i sindacati dei metalmeccanici",
+   "detail": "Lo affermano i sindacati dei metalmeccanici",
+   "image": "",
+   "date": "2026-12-17T17:58:06.000Z"
+  },
+  {
+   "topic": "Tecnologia",
+   "type": "notizia",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
+   "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
+   "summary": "Is it worth putting some extra power into a standard commuter bike package?",
+   "detail": "Is it worth putting some extra power into a standard commuter bike package?",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/IMG_2111-1152x648.jpeg",
+   "date": "2026-12-17T17:57:09.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/17/la-biblioteca-personale-di-fellini-apre-al-palazzo-del-fulgor-a-rimini_9b55fd96-afcf-4aab-bce8-1bf96ab035f4.html",
+   "title": "La biblioteca personale di Fellini apre al Palazzo del Fulgor a Rimini",
+   "summary": "Duemila volumi dalla letteratura alla psicanalisi, dalle arti figurative al circo",
+   "detail": "Duemila volumi dalla letteratura alla psicanalisi, dalle arti figurative al circo",
+   "image": "",
+   "date": "2026-12-17T17:52:55.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/serie-a-sassuolo-sebastiano-esposito-favorito-su-bowie_367272ad-8993-40b5-8383-7cdbc834a845.html",
+   "title": "Serie A: Sassuolo, Sebastiano Esposito favorito su Bowie",
+   "summary": "L'ex Cagliari potrebbe affiancare Berardi e Laurientè",
+   "detail": "L'ex Cagliari potrebbe affiancare Berardi e Laurientè",
+   "image": "",
+   "date": "2026-12-17T17:49:19.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/il-gas-sale-ancora-e-si-porta-a-70-euro-sulla-piazza-ttf-di-amsterdam_fe255b00-1a54-4a85-9b73-787c09d84372.html",
+   "title": "Il gas sale ancora e si porta a 70 euro sulla piazza Ttf di Amsterdam",
+   "summary": "I contratti future sul mese di gennaio guadagnano il 4,48%",
+   "detail": "I contratti future sul mese di gennaio guadagnano il 4,48%",
+   "image": "",
+   "date": "2026-12-17T17:44:48.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/stellantis-speculazioni-di-mercato-nessun-aumento-di-capitale_32c69ec9-9414-4d17-84d6-f760f44ecfd7.html",
+   "title": "Stellantis, 'speculazioni di mercato, nessun aumento di capitale'",
+   "summary": "'Discussioni sui pagamenti ai fornitori normale attività aziendale'",
+   "detail": "'Discussioni sui pagamenti ai fornitori normale attività aziendale'",
+   "image": "",
+   "date": "2026-12-17T17:43:04.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-milano-regina-deuropa-204-brillano-technoprobe-ed-stm_cdc6804e-02b6-4a40-87ee-5d993698f29f.html",
+   "title": "Borsa: Milano regina d'Europa (+2,04%), brillano Technoprobe ed Stm",
+   "summary": "Sugli scudi anche Prysmian ed Eni. Rimbalza Stellantis, scivola Cucinelli",
+   "detail": "Sugli scudi anche Prysmian ed Eni. Rimbalza Stellantis, scivola Cucinelli",
+   "image": "",
+   "date": "2026-12-17T17:40:54.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/17/cesare-cremonini-torna-indoor-in-primavera-con-nuovi-live-di-amatour_00f06e22-9485-41bd-bac8-d3a240f82580.html",
+   "title": "Cesare Cremonini torna indoor in primavera con nuovi live di 'Amatour'",
+   "summary": "Data zero a Livorno, poi Pesaro, Firenze, Eboli, Venezia e il ritorno a Bologna",
+   "detail": "Data zero a Livorno, poi Pesaro, Firenze, Eboli, Venezia e il ritorno a Bologna",
+   "image": "",
+   "date": "2026-12-17T17:36:45.000Z"
+  },
+  {
+   "topic": "Musica",
+   "type": "notizia",
+   "source": "Pitchfork",
+   "url": "https://pitchfork.com/story/did-busta-rhymes-really-find-a-secret-j-dilla-and-dangelo-song/",
+   "title": "Did Busta Rhymes Really Find a Secret J Dilla and D’Angelo Song?",
+   "summary": "The rapper says his Grammy-nominated single “This Woman” was produced by the late Detroit beatmaker. D’Angelo’s longtime collaborators say otherwise",
+   "detail": "The rapper says his Grammy-nominated single “This Woman” was produced by the late Detroit beatmaker. D’Angelo’s longtime collaborators say otherwise",
+   "image": "https://media.pitchfork.com/photos/6b240724097e81203d9d18d5/master/pass/GettyImages-2299986270.jpg",
+   "date": "2026-12-17T17:31:56.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/moda/2026/12/17/il-rapper-luche-lancia-dvla-il-suo-brand-di-moda_1da64a95-9698-43b3-8c4d-7239c0214158.html",
+   "title": "Il rapper Luchè lancia DVLA, il suo brand di moda",
+   "summary": "Influenze underground, riferimenti vintage e suggestioni futuristiche",
+   "detail": "Influenze underground, riferimenti vintage e suggestioni futuristiche",
+   "image": "",
+   "date": "2026-12-17T17:29:46.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/17/il-rapper-luche-lancia-dvla-il-suo-brand-di-moda_6b58b440-2aa4-421b-b203-044c22d04f58.html",
+   "title": "Il rapper Luchè lancia DVLA, il suo brand di moda",
+   "summary": "Influenze underground, riferimenti vintage e suggestioni futuristiche",
+   "detail": "Influenze underground, riferimenti vintage e suggestioni futuristiche",
+   "image": "",
+   "date": "2026-12-17T17:29:39.000Z"
+  },
+  {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "Space.com",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-va272-launch-european-weather-satellite",
+   "title": "Powerful Ariane 6 rocket launching European weather satellite to orbit today: Watch it live",
+   "summary": "Europe's Ariane 6 heavy-lifter is scheduled to launch the Metop-SGB1 weather satellite to orbit this evening (Dec. 17), and you can watch the action live.",
+   "detail": "Europe's Ariane 6 heavy-lifter is scheduled to launch the Metop-SGB1 weather satellite to orbit this evening (Dec. 17), and you can watch the action live.",
+   "image": "https://cdn.mos.cms.futurecdn.net/oWM29BHfjZMESxoHb6Cem9-1920-80.jpg",
+   "date": "2026-12-17T17:29:07.000Z"
+  },
+  {
+   "topic": "Musica",
+   "type": "notizia",
+   "source": "Pitchfork",
+   "url": "https://pitchfork.com/story/aphex-twins-authorized-biography-coming-next-year/",
+   "title": "Aphex Twin’s Authorized Biography Coming Next Year",
+   "summary": "Quietus editor John Doran is behind Aphex Twin and the Portal to Acid Cornwall: Selected Ambient Words",
+   "detail": "Quietus editor John Doran is behind Aphex Twin and the Portal to Acid Cornwall: Selected Ambient Words",
+   "image": "https://media.pitchfork.com/photos/6b24179568e9dd4e6e39a2f2/master/pass/aphex-twin-biography-book.jpg",
+   "date": "2026-12-17T17:17:49.000Z"
+  },
+  {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "NASA",
+   "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
+   "title": "Northern Coalsack Nebula",
+   "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in…",
+   "detail": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two remarkable concentrations of gas and dust above and to the right of […]",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg?w=2048",
+   "date": "2026-12-17T17:13:58.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/17/valerio-palmieri-nuovo-direttore-responsabile-del-magazine-chi_8cccd4d5-39f1-4b83-9dcf-62b46402f153.html",
+   "title": "Valerio Palmieri nuovo direttore responsabile del magazine 'Chi'",
+   "summary": "Massimo Borgnis assume la carica di direttore editoriale",
+   "detail": "Massimo Borgnis assume la carica di direttore editoriale",
+   "image": "",
+   "date": "2026-12-17T17:09:35.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/aura-e-la-parola-giovanile-del-2026_6aa8f39a-676c-44fe-a036-24f5fc32d8c6.html",
+   "title": "Aura è la parola giovanile del 2026",
+   "summary": "Votata da doppia giuria, iniziativa del linguista Arcangeli con l'Accademia della Crusca",
+   "detail": "Votata da doppia giuria, iniziativa del linguista Arcangeli con l'Accademia della Crusca",
+   "image": "",
+   "date": "2026-12-17T17:07:37.000Z"
+  },
+  {
+   "topic": "Tecnologia",
+   "type": "notizia",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
+   "title": "Caution: That typeface could be hazardous to your driving",
+   "summary": "One ISO15008 typeface increased errors by 18 percent compared to another.",
+   "detail": "One ISO15008 typeface increased errors by 18 percent compared to another.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246847846-1152x648.jpg",
+   "date": "2026-12-17T17:03:13.000Z"
+  },
+  {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "NASA",
+   "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+   "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+   "summary": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and…",
+   "detail": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar surface and builds on the foundation for the first crewed mission to Mars. […]",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/08/architecture-illustrations-lunar-objectives-triptych.png?w=1536",
+   "date": "2026-12-17T16:52:46.000Z"
+  },
+  {
+   "topic": "Tecnologia",
+   "type": "notizia",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
+   "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+   "summary": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
+   "detail": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-Fontana-PD-Nvidia-cargo-theft.jpeg",
+   "date": "2026-12-17T16:51:38.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+   "title": "Five countries first to receive cash from UN loss and damage climate fund",
+   "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+   "detail": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8809/live/ea58a180-fa2f-11f1-83aa-1be806eb3ef7.jpg",
+   "date": "2026-12-17T16:38:34.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/17/heroes-of-might-and-magic-ii-ported-to-the-zx-evolution/",
+   "title": "Heroes of Might and Magic II Ported to the ZX Evolution",
+   "summary": "Heroes of Might and Magic II was released in 1996 for MS-DOS, Windows, and classic MacOS. [Andrew Lazarev] has recently been working to port the classic game to the ZX …read more",
+   "detail": "Heroes of Might and Magic II was released in 1996 for MS-DOS, Windows, and classic MacOS. [Andrew Lazarev] has recently been working to port the classic game to the ZX …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/hmm2-loading-e1797485420145.jpg",
+   "date": "2026-12-17T16:30:26.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "BBC Business",
+   "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+   "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+   "summary": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
+   "detail": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg",
+   "date": "2026-12-17T16:30:26.000Z"
   },
   {
    "topic": "Mondo",
@@ -164,18 +615,7 @@
    "summary": "Si illumina grazie alla fisica quantistica",
    "detail": "Si illumina grazie alla fisica quantistica",
    "image": "",
-   "date": "2026-12-17T16:00:06.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/ex-ilva-per-urso-contratto-con-arvedi-da-definire-entro-il-29-gennaio_8240baee-edda-4ff9-bfcb-6ff39757302f.html",
-   "title": "Ex Ilva, per Urso contratto con Arvedi da definire entro il 29 gennaio",
-   "summary": "Obiettivo piano di reindustrializzazione per Taranto in prossimo Cdm",
-   "detail": "Obiettivo piano di reindustrializzazione per Taranto in prossimo Cdm",
-   "image": "",
-   "date": "2026-12-17T15:58:57.000Z"
+   "date": "2026-12-17T16:30:04.000Z"
   },
   {
    "topic": "Mondo",
@@ -189,17 +629,6 @@
    "date": "2026-12-17T15:55:52.000Z"
   },
   {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/report-ue-da-import-mercosur-nessun-segnale-di-danni-gravi-agli-agricoltori-europei_0fbde529-34ab-43ca-8c2b-eb9d1f062a25.html",
-   "title": "Report Ue, 'da import Mercosur nessun segnale di danni gravi agli agricoltori europei'",
-   "summary": "Primo rapporto della Commissione, esaurite solo le quote per riso e derivati dell'amido",
-   "detail": "Primo rapporto della Commissione, esaurite solo le quote per riso e derivati dell'amido",
-   "image": "",
-   "date": "2026-12-17T15:54:38.000Z"
-  },
-  {
    "topic": "Mondo",
    "type": "notizia",
    "source": "BBC News",
@@ -211,83 +640,6 @@
    "date": "2026-12-17T15:54:00.000Z"
   },
   {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/17/sinner-spopola-tra-i-tifosi-per-il-quarto-anno-e-il-preferito-negli-atp_f1f5d038-b94c-4825-aaff-dbc1c53926ee.html",
-   "title": "Tennis: Sinner spopola tra i tifosi, per il quarto anno è il preferito negli Atp Awards",
-   "summary": "Il tennista azzurro n.2 al mondo: 'Farò di tutto per tornare al top della forma'",
-   "detail": "Il tennista azzurro n.2 al mondo: 'Farò di tutto per tornare al top della forma'",
-   "image": "",
-   "date": "2026-12-17T15:53:47.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/serie-a-venerdi-alle-2045-in-campo-lecce-inter-diretta_a8a6d264-51f3-4d9c-970f-aa702f477687.html",
-   "title": "Serie A: venerdì alle 20,45 in campo Lecce-Inter DIRETTA",
-   "summary": "Chivu: 'L'Inter deve tornare a vincere, è un momento difficile. Gara importante, non pensiamo alla Lazio'",
-   "detail": "Chivu: 'L'Inter deve tornare a vincere, è un momento difficile. Gara importante, non pensiamo alla Lazio'",
-   "image": "",
-   "date": "2026-12-17T15:47:02.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/baps-distribuisce-agli-azionisti-altri-12-milioni-in-dividendi_899b57ee-0e36-4f29-b875-e099a67a67df.html",
-   "title": "Baps, distribuisce agli azionisti altri 12 milioni in dividendi",
-   "summary": "Salgono a 15 milioni di euro le cedole complessivamente distribuite nel 2026",
-   "detail": "Salgono a 15 milioni di euro le cedole complessivamente distribuite nel 2026",
-   "image": "",
-   "date": "2026-12-17T15:40:33.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/libri/libri_film/2026/12/17/gli-eredi-di-michael-crichton-fanno-di-nuovo-causa-a-warner-bros._df3755d7-927f-493d-a2e4-335845faeef0.html",
-   "title": "Gli eredi di Michael Crichton fanno di nuovo causa a Warner Bros.",
-   "summary": "Dopo la battaglia su The Pitt, nel mirino i profitti miliardari di ER",
-   "detail": "Dopo la battaglia su The Pitt, nel mirino i profitti miliardari di ER",
-   "image": "",
-   "date": "2026-12-17T15:40:06.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/17/gli-eredi-di-michael-crichton-fanno-di-nuovo-causa-a-warner-bros._39d4af96-2245-43df-9825-50a8c2215575.html",
-   "title": "Gli eredi di Michael Crichton fanno di nuovo causa a Warner Bros.",
-   "summary": "Dopo la battaglia su The Pitt, nel mirino i profitti miliardari di ER",
-   "detail": "Dopo la battaglia su The Pitt, nel mirino i profitti miliardari di ER",
-   "image": "",
-   "date": "2026-12-17T15:40:05.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/libri/2026/12/17/gli-eredi-di-michael-crichton-fanno-di-nuovo-causa-a-warner-bros._099d2407-b52d-4871-bc9a-87f74da3706e.html",
-   "title": "Gli eredi di Michael Crichton fanno di nuovo causa a Warner Bros.",
-   "summary": "Dopo la battaglia su The Pitt, nel mirino i profitti miliardari di ER",
-   "detail": "Dopo la battaglia su The Pitt, nel mirino i profitti miliardari di ER",
-   "image": "",
-   "date": "2026-12-17T15:39:50.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/calcio-gattuso-olimpico-pieno-e-uno-spettacolo-lho-detto-a-lotito_ca7fd344-cbf2-49b4-ab75-c7951d7e64d4.html",
-   "title": "Calcio: Gattuso, 'l'Olimpico pieno è uno spettacolo, l'ho detto a Lotito'",
-   "summary": "'Fatti tanti derby, ma adrenalina che si respirava era incredibile'",
-   "detail": "'Fatti tanti derby, ma adrenalina che si respirava era incredibile'",
-   "image": "",
-   "date": "2026-12-17T15:38:30.000Z"
-  },
-  {
    "topic": "Economia",
    "type": "notizia",
    "source": "BBC Business",
@@ -297,17 +649,6 @@
    "detail": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2642/live/376d12a0-f9e8-11f1-b462-6bbda1ac84cb.jpg",
    "date": "2026-12-17T15:34:08.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/2026/12/17/cimici-alla-figc-gli-inquirenti-sono-a-caccia-di-una-talpa_0865eb80-8a4c-4fdb-b24f-e15baef9f9d8.html",
-   "title": "Cimici alla Figc, gli inquirenti sono a caccia di una 'talpa'",
-   "summary": "Verifiche sulla ricetrasmittente trovata. Malagò potrebbe essere ascoltato dai pm",
-   "detail": "Verifiche sulla ricetrasmittente trovata. Malagò potrebbe essere ascoltato dai pm",
-   "image": "",
-   "date": "2026-12-17T15:29:24.000Z"
   },
   {
    "topic": "Spazio",
@@ -330,105 +671,6 @@
    "detail": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3fcd/live/900e16b0-fa0c-11f1-83aa-1be806eb3ef7.jpg",
    "date": "2026-12-17T14:55:05.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/17/sky-sport-eventi-live-e-nuove-produzioni-per-il-periodo-natalizio_017a49b1-6913-4db5-999c-e50210cec8e7.html",
-   "title": "Sky Sport, eventi live e nuove produzioni per il periodo natalizio",
-   "summary": "Da sabato 19 dicembre storie, campioni, imprese e grandi emozioni",
-   "detail": "Da sabato 19 dicembre storie, campioni, imprese e grandi emozioni",
-   "image": "",
-   "date": "2026-12-17T14:50:35.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-   "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-   "summary": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
-   "detail": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7882/live/15c92730-fa09-11f1-b462-6bbda1ac84cb.jpg",
-   "date": "2026-12-17T14:42:20.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/enel-perfeziona-lacquisizione-di-un-impianto-eolico-da-205-mw-negli-stati-uniti_ee87166d-2850-44bc-80cf-c7f00913006e.html",
-   "title": "Enel perfeziona l'acquisizione di un impianto eolico da 205 Mw negli Stati Uniti",
-   "summary": "Per 355 milioni di dollari finanziati dai flussi di cassa della gestione corrente",
-   "detail": "Per 355 milioni di dollari finanziati dai flussi di cassa della gestione corrente",
-   "image": "",
-   "date": "2026-12-17T14:41:59.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-milano-corre-16-con-technoprobe-ed-stm-pesa-cucinelli_191b0dff-5f64-4126-aa05-910e07cd0470.html",
-   "title": "Borsa: Milano corre (+1,6%) con Technoprobe ed Stm, pesa Cucinelli",
-   "summary": "Scivola Stellantis, il greggio spinge Eni, Tenaris e Saipem",
-   "detail": "Scivola Stellantis, il greggio spinge Eni, Tenaris e Saipem",
-   "image": "",
-   "date": "2026-12-17T14:41:13.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/lagarde-crescita-euro-area-prosegue-spinta-dallai_9b9dd83f-42da-4420-a5c2-052425d86d4f.html",
-   "title": "Lagarde, crescita euro area prosegue, spinta dall'Ai",
-   "summary": "Aiuto all'economia anche dalla spesa per la difesa",
-   "detail": "Aiuto all'economia anche dalla spesa per la difesa",
-   "image": "",
-   "date": "2026-12-17T14:34:44.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/calcio-gattuso-allinizio-fortunati-ora-in-alto-perche-andiamo-forte_fbcc5cd3-0668-43d1-8a68-96a346227129.html",
-   "title": "Calcio: Gattuso 'all'inizio fortunati, ora in alto perché andiamo forte'",
-   "summary": "'Ma l'errore più grande è pensare che siamo diventati bravi'",
-   "detail": "'Ma l'errore più grande è pensare che siamo diventati bravi'",
-   "image": "",
-   "date": "2026-12-17T14:31:43.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/il-petrolio-in-rialzo-e-a-new-york-a-8096-dollari_a2d60b49-04bd-4081-b24c-c2e4c389aa9a.html",
-   "title": "Il petrolio in rialzo è a New York a 80,96 dollari",
-   "summary": "Quotazioni salgono del 3,34%",
-   "detail": "Quotazioni salgono del 3,34%",
-   "image": "",
-   "date": "2026-12-17T14:30:35.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/urso-convoca-tavolo-auto-con-stellantis-il-22-gennaio_fea035ff-607d-4aa6-800b-14f76dede753.html",
-   "title": "Urso convoca tavolo auto con Stellantis il 22 gennaio",
-   "summary": "Per la verifica dello stato di attuazione del 'Piano Italia'",
-   "detail": "Per la verifica dello stato di attuazione del 'Piano Italia'",
-   "image": "",
-   "date": "2026-12-17T14:30:30.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/lecce-di-francesco-inter-corazzata-ma-noi-siamo-pronti-a-lottare_98f55026-7c65-476c-815e-08379830c246.html",
-   "title": "Lecce: Di Francesco 'Inter corazzata, ma noi siamo pronti a lottare'",
-   "summary": "\"Dubbio Gaspar, assenti Berisha e Gandelman\"",
-   "detail": "\"Dubbio Gaspar, assenti Berisha e Gandelman\"",
-   "image": "",
-   "date": "2026-12-17T14:20:16.000Z"
   },
   {
    "topic": "Tecnologia",
@@ -462,28 +704,6 @@
    "detail": "The social media platform said it strongly disagreed with the decision and would be appealing.",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg",
    "date": "2026-12-17T14:03:48.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/erika-guerri-nuovo-segretario-generale-dellantitrust_2c5c0a13-b997-4339-bd36-14496b7959fa.html",
-   "title": "Erika Guerri nuovo segretario generale dell'Antitrust",
-   "summary": "Consigliere Corte di Conti è stata capo gabinetto Ministero Turismo",
-   "detail": "Consigliere Corte di Conti è stata capo gabinetto Ministero Turismo",
-   "image": "",
-   "date": "2026-12-17T13:56:05.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/il-gas-naturale-sale-supera-i-69-euro-sulla-piazza-ttf-di-amsterdam_be6890f2-7bc6-4e11-8180-47f7a489db96.html",
-   "title": "Il gas naturale sale supera i 69 euro sulla piazza Ttf di Amsterdam",
-   "summary": "I contratti future sul mese di gennaio guadagnano oltre il 3%",
-   "detail": "I contratti future sul mese di gennaio guadagnano oltre il 3%",
-   "image": "",
-   "date": "2026-12-17T13:53:29.000Z"
   },
   {
    "topic": "Mondo",
@@ -629,17 +849,6 @@
    "date": "2026-12-17T12:00:50.000Z"
   },
   {
-   "topic": "Tecnologia",
-   "type": "notizia",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-   "title": "Open models had a moment this year: Here's what you need to know about them.",
-   "summary": "Experts explain why open models don’t work quite like open source software.",
-   "detail": "Experts explain why open models don’t work quite like open source software.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/open-models-year-2026-1152x648.jpg",
-   "date": "2026-12-17T12:00:05.000Z"
-  },
-  {
    "topic": "Scienza",
    "type": "notizia",
    "source": "ScienceDaily",
@@ -688,7 +897,7 @@
    "type": "notizia",
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
-   "title": "Mitch McConnell portrait unveiled as veteran senator bows out of politics",
+   "title": "Mitch McConnell portrait unveiled as veteran US senator leaves politics",
    "summary": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
    "detail": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ee45/live/ffa83c90-f9f7-11f1-8fa1-a54610e984de.jpg",
@@ -704,17 +913,6 @@
    "detail": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9e84/live/0088c6e0-f95b-11f1-b36e-f5b06db2f034.jpg",
    "date": "2026-12-17T10:07:16.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-   "title": "Nigeria hit by nationwide blackout after power grid collapse",
-   "summary": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
-   "detail": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e9e0/live/511ada10-f9e4-11f1-a09e-9fd21af0fd87.jpg",
-   "date": "2026-12-17T09:33:39.000Z"
   },
   {
    "topic": "Elettronica",
@@ -761,17 +959,6 @@
    "date": "2026-12-17T06:38:48.000Z"
   },
   {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "BBC Business",
-   "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-   "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-   "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-   "detail": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
-   "date": "2026-12-17T06:22:05.000Z"
-  },
-  {
    "topic": "Elettronica",
    "type": "notizia",
    "source": "Hackaday",
@@ -814,17 +1001,6 @@
    "detail": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra’s-parting-shot/terrafirstlast_tmo_20000224.jpg",
    "date": "2026-12-17T05:00:00.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "BBC Business",
-   "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
-   "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-   "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
-   "detail": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg",
-   "date": "2026-12-17T03:28:01.000Z"
   },
   {
    "topic": "Salute",
@@ -871,17 +1047,6 @@
    "date": "2026-12-17T00:01:02.000Z"
   },
   {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/16/ultrasound-based-continuous-heart-rate-monitoring-on-a-wrist-worn-device/",
-   "title": "Ultrasound-Based Continuous Heart-Rate Monitoring on a Wrist-Worn Device",
-   "summary": "Generally heart-rate monitoring on wrist-mounted devices including smart watches is done optically, but in a 2025 paper by [Marco Giordiano] et al. they describe using ultrasound for this purpose…",
-   "detail": "Generally heart-rate monitoring on wrist-mounted devices including smart watches is done optically, but in a 2025 paper by [Marco Giordiano] et al. they describe using ultrasound for this purpose instead. …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/leitn3ab-3581380-large.gif",
-   "date": "2026-12-17T00:00:00.000Z"
-  },
-  {
    "topic": "Spazio",
    "type": "notizia",
    "source": "NASA",
@@ -915,17 +1080,6 @@
    "date": "2026-12-16T21:08:26.000Z"
   },
   {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/16/floss-weekly-episode-885-doesnt-have-to-be-terrible/",
-   "title": "FLOSS Weekly Episode 885: Doesn’t Have to be Terrible",
-   "summary": "This week Jonathan chats with Lukas Sénicourt about Renart and Sandbox Studio. Renart is a UI to design and manage data flows from all sorts of sources, and includes data …read more",
-   "detail": "This week Jonathan chats with Lukas Sénicourt about Renart and Sandbox Studio. Renart is a UI to design and manage data flows from all sorts of sources, and includes data …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg",
-   "date": "2026-12-16T21:00:02.000Z"
-  },
-  {
    "topic": "Spazio",
    "type": "notizia",
    "source": "Space.com",
@@ -937,17 +1091,6 @@
    "date": "2026-12-16T21:00:00.000Z"
   },
   {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "Space.com",
-   "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-16-2026",
-   "title": "On this day in space! Dec. 16, 1962: NASA launches Explorer 16 spacecraft to hunt micrometeoroids near Earth",
-   "summary": "On Dec. 16, 1962, NASA launched the Explorer 16 spacecraft to study micrometeoroids near Earth. Here's why it mattered.",
-   "detail": "On Dec. 16, 1962, NASA launched the Explorer 16 spacecraft to study micrometeoroids near Earth. Here's why it mattered.",
-   "image": "https://cdn.mos.cms.futurecdn.net/bMF9KFDDT4imnn499qLSBj-1920-80.jpg",
-   "date": "2026-12-16T20:59:15.000Z"
-  },
-  {
    "topic": "Musica",
    "type": "notizia",
    "source": "Pitchfork",
@@ -957,28 +1100,6 @@
    "detail": "She says it’s “100% lo fi euphoria” as an “apology” for the “tech horror” of her forthcoming Psy Opera",
    "image": "https://media.pitchfork.com/photos/6b22e08704db838271158772/master/pass/Grimes.jpeg",
    "date": "2026-12-16T20:01:45.000Z"
-  },
-  {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "Space.com",
-   "url": "https://www.space.com/astronomy/moon/good-night-moon-lunar-gravity-affects-human-sleep-patterns-study-suggests",
-   "title": "Good night, moon: Lunar gravity affects human sleep patterns, study suggests",
-   "summary": "Could the moon's gravity be influencing your sleep here on Earth? It's possible, scientists say.",
-   "detail": "Could the moon's gravity be influencing your sleep here on Earth? It's possible, scientists say.",
-   "image": "https://cdn.mos.cms.futurecdn.net/hrV4Bh7Hx8DhvodfZLS2jh-1920-80.jpg",
-   "date": "2026-12-16T20:00:00.000Z"
-  },
-  {
-   "topic": "Tecnologia",
-   "type": "notizia",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
-   "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
-   "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
-   "detail": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/01/OLED-EVO_01-1152x648.jpg",
-   "date": "2026-12-16T19:46:55.000Z"
   },
   {
    "topic": "Mondo",
@@ -1005,17 +1126,6 @@
   {
    "topic": "Spazio",
    "type": "notizia",
-   "source": "Space.com",
-   "url": "https://www.space.com/astronomy/exoplanets/a-distant-alien-worlds-could-be-faking-signs-of-habitability-fooling-scientists-in-the-hunt-for-life",
-   "title": "A distant alien worlds could be 'faking' signs of habitability, fooling scientists in the hunt for life",
-   "summary": "Starlight from TRAPPIST-1 can mimic gold-standard signs of alien life on its planets and trick astronomers into detecting biology where none exists, a new study finds.",
-   "detail": "Starlight from TRAPPIST-1 can mimic gold-standard signs of alien life on its planets and trick astronomers into detecting biology where none exists, a new study finds.",
-   "image": "https://cdn.mos.cms.futurecdn.net/8YtHt2k9okeeMcDNPkMWkb-1920-80.png",
-   "date": "2026-12-16T19:00:00.000Z"
-  },
-  {
-   "topic": "Spazio",
-   "type": "notizia",
    "source": "NASA",
    "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
    "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
@@ -1023,17 +1133,6 @@
    "detail": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the potential of using remote sensing to measure and monitor ecosystems. To learn more about […]",
    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a014600/a014606/EIC_NASAandFire_Main_Image.jpg?w=150&h=150&fit=clip",
    "date": "2026-12-16T18:53:01.000Z"
-  },
-  {
-   "topic": "Tecnologia",
-   "type": "notizia",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-   "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-   "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
-   "detail": "US tech firms found Russian recruiters using their AI and social media tools.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Russian-military-recruitment-ad-1152x648.jpg",
-   "date": "2026-12-16T18:47:34.000Z"
   },
   {
    "topic": "Mondo",
@@ -1045,28 +1144,6 @@
    "detail": "Utile, originale e a logo discreto il gadget più desiderato",
    "image": "",
    "date": "2026-12-16T18:39:25.000Z"
-  },
-  {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/16/cyberdeck-hides-inside-polly-pocket/",
-   "title": "Cyberdeck Hides Inside Polly Pocket",
-   "summary": "The Polly Pocket line of toys has been a staple for young children since the 1980s, with a focus on small size and portability, as the name suggests. In many …read more",
-   "detail": "The Polly Pocket line of toys has been a staple for young children since the 1980s, with a focus on small size and portability, as the name suggests. In many …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/polly-pocket-main.jpg",
-   "date": "2026-12-16T18:00:00.000Z"
-  },
-  {
-   "topic": "Tecnologia",
-   "type": "notizia",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-   "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-   "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
-   "detail": "FTC gets Google to cave to parents’ demands on AI search in schools.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg",
-   "date": "2026-12-16T17:49:10.000Z"
   },
   {
    "topic": "Musica",
@@ -1113,28 +1190,6 @@
    "date": "2026-12-16T16:00:54.000Z"
   },
   {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/canale_lifestyle/notizie/people/2026/12/15/bianca-balti-la-vita-non-ha-fatto-che-stupirmi-ho-scoperto-di-avere-ladhd_eb6daa3e-bf62-41d1-99f0-ed4693388a51.html",
-   "title": "Bianca Balti: 'La vita non ha fatto che stupirmi, ho scoperto di avere l'Adhd'",
-   "summary": "Si racconta a Vanity Fair: \"Per la prima volta sono riuscita a perdonare il mio passato\"",
-   "detail": "Si racconta a Vanity Fair: \"Per la prima volta sono riuscita a perdonare il mio passato\"",
-   "image": "",
-   "date": "2026-12-16T15:34:22.000Z"
-  },
-  {
-   "topic": "Tecnologia",
-   "type": "notizia",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
-   "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-   "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
-   "detail": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309936432-1152x648.jpg",
-   "date": "2026-12-16T15:14:56.000Z"
-  },
-  {
    "topic": "Musica",
    "type": "notizia",
    "source": "Pitchfork",
@@ -1144,17 +1199,6 @@
    "detail": "The band canceled UK shows in Portsmouth and Bristol citing a “health issue”",
    "image": "https://media.pitchfork.com/photos/6b22a1968b80b1c3f5f966be/master/pass/sex-pistols-steve-jones.jpg",
    "date": "2026-12-16T14:48:05.000Z"
-  },
-  {
-   "topic": "Tecnologia",
-   "type": "notizia",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
-   "title": "Everyone's pivoting to military space—except this deep space startup",
-   "summary": "Can one build a profitable space company whose primary purpose is space exploration?",
-   "detail": "Can one build a profitable space company whose primary purpose is space exploration?",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lore_Mars-1_flyby_highres2-1152x648.jpeg",
-   "date": "2026-12-16T14:43:16.000Z"
   },
   {
    "topic": "Musica",
@@ -1190,17 +1234,6 @@
    "date": "2026-12-16T13:16:11.000Z"
   },
   {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "NASA",
-   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
-   "title": "NASA’s Hubble Catches an Exploding Star",
-   "summary": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
-   "detail": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/stars/supernovae/Hubble_SN2023ONO_v2_final.jpg?w=512&h=452&fit=clip",
-   "date": "2026-12-16T13:06:22.000Z"
-  },
-  {
    "topic": "Scienza",
    "type": "notizia",
    "source": "ScienceDaily",
@@ -1210,17 +1243,6 @@
    "detail": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice age. The findings challenge long-held assumptions about early human innovation and suggest that difficult conditions may have sparked remarkable bursts of creativity.",
    "image": "",
    "date": "2026-12-16T12:38:32.000Z"
-  },
-  {
-   "topic": "Tecnologia",
-   "type": "notizia",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-   "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-   "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
-   "detail": "Kansas man fighting Airbnb faces sanctions over his AI use.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-1152x648.jpg",
-   "date": "2026-12-16T12:15:53.000Z"
   },
   {
    "topic": "Scienza",
@@ -1265,17 +1287,6 @@
    "detail": "Without food cravings, many say their focus shifts to family but others admit a Christmas with no indulgence can feel odd.",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a243/live/5740e6c0-f8bb-11f1-8195-9b194497d3ab.jpg",
    "date": "2026-12-16T05:56:05.000Z"
-  },
-  {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "NASA",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
-   "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
-   "summary": "APOD Science APOD APOD: 2026 December 16 – LBN… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a…",
-   "detail": "APOD Science APOD APOD: 2026 December 16 – LBN… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. LBN 777: […]",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/11499.png?w=2042&h=2048&fit=clip",
-   "date": "2026-12-16T05:05:00.000Z"
   },
   {
    "topic": "Scienza",
@@ -1331,28 +1342,6 @@
    "detail": "Their jaunt across the American South comes with support from Riley Downing",
    "image": "https://media.pitchfork.com/photos/6b215c24c518f6311874ce34/master/pass/alabama-shakes-tour-2027.jpg",
    "date": "2026-12-15T15:31:21.000Z"
-  },
-  {
-   "topic": "Musica",
-   "type": "notizia",
-   "source": "Pitchfork",
-   "url": "https://pitchfork.com/story/sophia-stel-covers-justin-biebers-mistletoe/",
-   "title": "Sophia Stel Covers Justin Bieber’s “Mistletoe”",
-   "summary": "Biebs’ reggae-infused Christmas classic gets a crying-in-the-club revamp from the electro-pop artist",
-   "detail": "Biebs’ reggae-infused Christmas classic gets a crying-in-the-club revamp from the electro-pop artist",
-   "image": "https://media.pitchfork.com/photos/6b2150601c1defcc9cba2182/master/pass/Sophia-Stel.jpeg",
-   "date": "2026-12-15T14:48:12.000Z"
-  },
-  {
-   "topic": "Musica",
-   "type": "notizia",
-   "source": "Pitchfork",
-   "url": "https://pitchfork.com/story/faye-wong-surprise-releases-first-record-in-23-years/",
-   "title": "Faye Wong Surprise Releases First Record in 23 Years",
-   "summary": "The Cantopop singer and Chungking Express star is back with a new EP",
-   "detail": "The Cantopop singer and Chungking Express star is back with a new EP",
-   "image": "https://media.pitchfork.com/photos/6b214dc84e5fe2f14344f19e/master/pass/faye-wong-new-music-album-ep.jpg",
-   "date": "2026-12-15T14:30:27.000Z"
   },
   {
    "topic": "Natura",
