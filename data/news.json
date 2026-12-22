@@ -1,27 +1,192 @@
 {
- "updated": "2026-12-21T22:30:30.903Z",
+ "updated": "2026-12-22T03:50:32.159Z",
  "items": [
   {
    "topic": "Storia",
    "type": "curiosità",
    "source": "Wikipedia · Accadde oggi",
-   "url": "https://it.wikipedia.org/wiki/Apollo_8",
-   "title": "1968: Viene lanciato l'Apollo 8.",
-   "summary": "Viene lanciato l'Apollo 8.",
-   "detail": "Viene lanciato l'Apollo 8. — L'Apollo 8 fu la seconda missione con equipaggio del programma spaziale statunitense Apollo. La navicella venne lanciata il 21 dicembre 1968 e fu la prima con a bordo degli uomini a lasciare l'orbita della Terra, a raggiungere la Luna, ad orbitare intorno ad essa e a tornare in sicurezza sulla Terra.",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Apollo-8-patch.png/3840px-Apollo-8-patch.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "date": "2026-12-21T22:30:16.257Z"
+   "url": "https://it.wikipedia.org/wiki/Lech_Wa%C5%82%C4%99sa",
+   "title": "1990: Lech Wałęsa giura come presidente della Polonia.",
+   "summary": "Lech Wałęsa giura come presidente della Polonia.",
+   "detail": "Lech Wałęsa giura come presidente della Polonia. — Lech Wałęsa è un sindacalista, politico e attivista polacco.",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/03.17_%E7%B8%BD%E7%B5%B1%E6%8E%A5%E8%A6%8B%E3%80%8C%E6%B3%A2%E8%98%AD%E5%89%8D%E7%B8%BD%E7%B5%B1%E8%8F%AF%E5%8B%92%E6%B2%99%E4%B9%99%E8%A1%8C%E3%80%8D_-_55151702432_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "date": "2026-12-22T03:50:14.397Z"
   },
   {
    "topic": "Storia",
    "type": "curiosità",
    "source": "Wikipedia · Accadde oggi",
-   "url": "https://it.wikipedia.org/wiki/Pallacanestro",
-   "title": "1891: Viene giocata la prima partita di pallacanestro.",
-   "summary": "Viene giocata la prima partita di pallacanestro.",
-   "detail": "Viene giocata la prima partita di pallacanestro. — La pallacanestro, conosciuta anche come basket, è uno sport di squadra in cui due formazioni di cinque giocatori ciascuna si affrontano per realizzare punti facendo passare il pallone all'interno del canestro avversario, secondo alcune regole prefissate e con un punteggio che varia rispetto alla posizione di tiro.",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/LeBron_James_Layup_%28Cleveland_vs_Brooklyn_2018%29.jpg/3840px-LeBron_James_Layup_%28Cleveland_vs_Brooklyn_2018%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "date": "2026-12-21T22:30:16.257Z"
+   "url": "https://it.wikipedia.org/wiki/Francia",
+   "title": "1894: In Francia scoppia l'affare Dreyfus.",
+   "summary": "In Francia scoppia l'affare Dreyfus.",
+   "detail": "In Francia scoppia l'affare Dreyfus. — La Francia, ufficialmente Repubblica Francese, a volte chiamata Quinta Repubblica Francese, è uno Stato dell'Europa occidentale, ma che possiede territori disseminati su più oceani e altri continenti.",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_France.svg/langit-960px-Flag_of_France.svg.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "date": "2026-12-22T03:50:14.397Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/21/making-a-sub-250-gram-long-range-flying-wing-drone/",
+   "title": "Making a Sub-250 Gram Long-Range Flying Wing Drone",
+   "summary": "There are many ways to build flying drones, each with its own advantages and limitations. For [Adam Hajek] the goal was to make a light-weight, long-range and ideally very cheap …read more",
+   "detail": "There are many ways to build flying drones, each with its own advantages and limitations. For [Adam Hajek] the goal was to make a light-weight, long-range and ideally very cheap …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/long-range_drone_adam_hajek_youtube.jpg",
+   "date": "2026-12-22T03:00:33.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "BBC Business",
+   "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+   "title": "US passes bill to ban prediction market bets on death and war",
+   "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+   "detail": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg",
+   "date": "2026-12-22T02:55:57.000Z"
+  },
+  {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "Space.com",
+   "url": "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station",
+   "title": "NASA working to fix faulty cooling unit on the International Space Station",
+   "summary": "One of the ISS' two external cooling systems shut down unexpectedly today (Dec. 21), but the astronauts are safe and the orbiting lab is stable, NASA says.",
+   "detail": "One of the ISS' two external cooling systems shut down unexpectedly today (Dec. 21), but the astronauts are safe and the orbiting lab is stable, NASA says.",
+   "image": "https://cdn.mos.cms.futurecdn.net/uKjtc3agZKeDdJCvP7Te5T-1920-80.jpg",
+   "date": "2026-12-22T02:49:33.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+   "detail": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
+   "date": "2026-12-22T01:35:15.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/22/neymar-rinnova-il-suo-contratto-con-il-santos-fino-al-2027_981ddae1-d510-4336-a78f-3336884ab991.html",
+   "title": "Neymar rinnova il suo contratto con il Santos fino al 2027",
+   "summary": "L'attaccante farà così anche il il suo ritorno in coppa Libertadores",
+   "detail": "L'attaccante farà così anche il il suo ritorno in coppa Libertadores",
+   "image": "",
+   "date": "2026-12-22T00:10:53.000Z"
+  },
+  {
+   "topic": "Salute",
+   "type": "notizia",
+   "source": "BBC Health",
+   "url": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss",
+   "title": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
+   "summary": "Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.",
+   "detail": "Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/039d/live/54482bb0-fd46-11f1-846a-eb263a05727a.jpg",
+   "date": "2026-12-22T00:08:36.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "BBC Business",
+   "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+   "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+   "summary": "Many relationships start at work, despite there being a host of emotional and professional risks.",
+   "detail": "Many relationships start at work, despite there being a host of emotional and professional risks.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/dab8/live/4da30470-fd31-11f1-b462-6bbda1ac84cb.png",
+   "date": "2026-12-22T00:01:13.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/21/sony-cameras-security-features-lacking/",
+   "title": "Sony Camera’s Security Features Lacking",
+   "summary": "The Coalition for Content Provenance and Authenticity (C2PA) is a recent industry initiative c. 2021 that has the aim of allowing the consumers of various types of media to verify …read more",
+   "detail": "The Coalition for Content Provenance and Authenticity (C2PA) is a recent industry initiative c. 2021 that has the aim of allowing the consumers of various types of media to verify …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/sony-camera-main.jpg",
+   "date": "2026-12-22T00:00:47.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/22/messico-litaliano-scarano-lancia-beethoven-200-con-la-sinfonica-dello-yucatan_4a4698c9-afea-478f-a1e2-f6cfeb4cebea.html",
+   "title": "Messico, l'italiano Scarano lancia 'Beethoven 200' con la Sinfonica dello Yucatán",
+   "summary": "Nel 2027 un anno di musica con 20 concerti e nove composizioni inedite",
+   "detail": "Nel 2027 un anno di musica con 20 concerti e nove composizioni inedite",
+   "image": "",
+   "date": "2026-12-21T23:58:32.000Z"
+  },
+  {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "NASA",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+   "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+   "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for…",
+   "detail": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team […]",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG?w=1024&h=1024&fit=clip",
+   "date": "2026-12-21T23:43:48.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/il-campo-largo-trova-lintesa-sul-programma-sintesi-per-litalia_e11ae75e-44d3-4648-b098-7846714b8904.html",
+   "title": "Il campo largo trova l'intesa sul programma, 'sintesi per l'Italia'",
+   "summary": "La nota comune: 'Il Paese torni a crescere senza lasciare indietro nessuno'. E su Kiev: sostegno e impegno per una pace negoziata",
+   "detail": "La nota comune: 'Il Paese torni a crescere senza lasciare indietro nessuno'. E su Kiev: sostegno e impegno per una pace negoziata",
+   "image": "",
+   "date": "2026-12-21T23:41:09.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+   "title": "Why Canada is asking citizens to keep cash on hand",
+   "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+   "detail": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e7f6/live/171e98a0-fd78-11f1-bba7-8df62552dfa9.jpg",
+   "date": "2026-12-21T23:02:47.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+   "detail": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
+   "date": "2026-12-21T22:46:57.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+   "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+   "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+   "detail": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg",
+   "date": "2026-12-21T22:44:35.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/21/premier-laston-villa-in-10-batte-2-0-il-chelsea-var-protagonista_a2bada2d-2bfc-4155-84d2-107c822bd0a1.html",
+   "title": "Premier: l'Aston Villa in 10 batte 2-0 il Chelsea, Var protagonista",
+   "summary": "Tolto un rosso al match winner Alysson e due gol ai Bleus per fuorigioco",
+   "detail": "Tolto un rosso al match winner Alysson e due gol ai Bleus per fuorigioco",
+   "image": "",
+   "date": "2026-12-21T22:43:48.000Z"
   },
   {
    "topic": "Tecnologia",
@@ -77,17 +242,6 @@
    "detail": "Developers are turning free data export into shareable cards.",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-1152x648-1797888418.jpg",
    "date": "2026-12-21T21:44:38.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-   "detail": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
-   "date": "2026-12-21T21:43:20.000Z"
   },
   {
    "topic": "Tecnologia",
@@ -194,8 +348,8 @@
    "source": "BBC Business",
    "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
    "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-   "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
-   "detail": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
+   "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
+   "detail": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c9f0/live/1f4ba820-fd7c-11f1-bba7-8df62552dfa9.jpg",
    "date": "2026-12-21T20:46:23.000Z"
   },
@@ -233,17 +387,6 @@
    "date": "2026-12-21T20:28:21.000Z"
   },
   {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/21/alle-18.30-riunione-dei-capigruppo-sul-programma-del-campo-largo_e11ae75e-44d3-4648-b098-7846714b8904.html",
-   "title": "Il campo largo torna al tavolo per chiudere la partita del programma",
-   "summary": "Nuove proposte sul sostegno senza specifiche a Kiev e sul contributo degli 'ultra ricchi'",
-   "detail": "Nuove proposte sul sostegno senza specifiche a Kiev e sul contributo degli 'ultra ricchi'",
-   "image": "",
-   "date": "2026-12-21T20:28:03.000Z"
-  },
-  {
    "topic": "Spazio",
    "type": "notizia",
    "source": "NASA",
@@ -275,17 +418,6 @@
    "detail": "On Dec. 21, 1968, NASA's Apollo 8 mission launched three astronauts to the moon and back. Here's why it mattered.",
    "image": "https://cdn.mos.cms.futurecdn.net/DxLFj8k2yvVGxy8vyZaX8X-1920-80.jpg",
    "date": "2026-12-21T19:59:48.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-   "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-   "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-   "detail": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg",
-   "date": "2026-12-21T19:58:49.000Z"
   },
   {
    "topic": "Spazio",
@@ -385,17 +517,6 @@
    "detail": "No “wasn’t really an option”: Report shows Trump sought US stakes in 40+ firms.",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2199394726-1152x648.jpg",
    "date": "2026-12-21T19:08:04.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/f1/2026/12/21/antonelli-posta-foto-col-papa-e-il-cupolone-magico_1a3fa53e-0334-4950-9b84-fc66c0ad44dc.html",
-   "title": "Antonelli posta foto col Papa e il Cupolone, 'magico'",
-   "summary": "Nell'udienza privata il pontefice gli ha chiesto anche dettagli sulla vita dei piloti",
-   "detail": "Nell'udienza privata il pontefice gli ha chiesto anche dettagli sulla vita dei piloti",
-   "image": "",
-   "date": "2026-12-21T19:07:33.000Z"
   },
   {
    "topic": "Arte e cultura",
@@ -585,17 +706,6 @@
    "date": "2026-12-21T17:57:36.000Z"
   },
   {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/21/morto-a-72-anni-mohamed-mounir-icona-della-musica-pop-egiziana_e9399ad3-b223-4a0c-96cd-075369582398.html",
-   "title": "Morto a 72 anni Mohamed Mounir, icona della musica pop egiziana",
-   "summary": "Suoi brani colonna sonora dell'Egitto moderno, anche durante la rivoluzione del 2011",
-   "detail": "Suoi brani colonna sonora dell'Egitto moderno, anche durante la rivoluzione del 2011",
-   "image": "",
-   "date": "2026-12-21T17:56:48.000Z"
-  },
-  {
    "topic": "Economia",
    "type": "notizia",
    "source": "ANSA Economia",
@@ -649,17 +759,6 @@
    "detail": "In luce Leonardo e Fincantieri. Vola Bff Bank",
    "image": "",
    "date": "2026-12-21T17:34:16.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/21/supercoppa-chivu-coraggio-e-energia-scriviamo-altra-pagina-inter_9df88e68-dfad-4630-80c3-1bf958d260b3.html",
-   "title": "Supercoppa: Chivu 'coraggio e energia, scriviamo altra pagina Inter'",
-   "summary": "E' altro test per quanto costruito, Provedel? Non parlo, fiducia in tutti",
-   "detail": "E' altro test per quanto costruito, Provedel? Non parlo, fiducia in tutti",
-   "image": "",
-   "date": "2026-12-21T17:20:21.000Z"
   },
   {
    "topic": "Economia",
@@ -873,17 +972,6 @@
   {
    "topic": "Mondo",
    "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-   "detail": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
-   "date": "2026-12-21T14:53:39.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
    "source": "ANSA",
    "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/21/crioablazione-il-freddo-come-alternativa-al-bisturi-per-i-tumori-al-seno_a603715f-f26b-41d1-907a-c3fa4a492fb2.html",
    "title": "Crioablazione, il freddo come alternativa al bisturi per i tumori al seno",
@@ -924,17 +1012,6 @@
    "detail": "Keegan-Michael Key narrates a journey across time and space to explore the incredible mind of Albert Einstein.",
    "image": "https://cdn.mos.cms.futurecdn.net/SMCQ7hsZtwXGoY7FmFhAKg-1920-80.jpg",
    "date": "2026-12-21T14:00:00.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-   "title": "Four Seasons singer Frankie Valli dies aged 92",
-   "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-   "detail": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c84d/live/28ba2070-fd00-11f1-83aa-1be806eb3ef7.jpg",
-   "date": "2026-12-21T13:26:08.000Z"
   },
   {
    "topic": "Mondo",
@@ -1003,17 +1080,6 @@
    "date": "2026-12-21T12:29:02.000Z"
   },
   {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/21/building-the-smallest-3d-printed-seven-segment-display/",
-   "title": "Building the Smallest 3D-Printed Seven-Segment Display",
-   "summary": "A seven-segment LED display is one of the simplest ways to add a numerical display to a project. Still, it has a few disadvantages, a constant power draw and limited …read more",
-   "detail": "A seven-segment LED display is one of the simplest ways to add a numerical display to a project. Still, it has a few disadvantages, a constant power draw and limited …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/mechanical_seven_segment_display.png",
-   "date": "2026-12-21T12:00:24.000Z"
-  },
-  {
    "topic": "Scienza",
    "type": "notizia",
    "source": "ScienceDaily",
@@ -1067,17 +1133,6 @@
    "detail": "Appena 9 ore e mezza di luce, alle 21:50 il cambio di stagione",
    "image": "",
    "date": "2026-12-21T09:26:48.000Z"
-  },
-  {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/21/sharing-your-music-with-the-world-silently/",
-   "title": "Sharing Your Music With the World Silently",
-   "summary": "We get it. You like your music. You want everyone to hear how awesome it is. But walking around with your boombox blaring on a train or in an airport …read more",
-   "detail": "We get it. You like your music. You want everyone to hear how awesome it is. But walking around with your boombox blaring on a train or in an airport …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/hairclip.png",
-   "date": "2026-12-21T09:00:40.000Z"
   },
   {
    "topic": "Scienza",
@@ -1190,17 +1245,6 @@
    "date": "2026-12-20T21:42:27.000Z"
   },
   {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "Space.com",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video",
-   "title": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
-   "summary": "SpaceX wanted to launch the 16th test flight of its Starship megarocket on Sunday afternoon (Dec. 20), but a leak in the propellant-loading system nixed that plan.",
-   "detail": "SpaceX wanted to launch the 16th test flight of its Starship megarocket on Sunday afternoon (Dec. 20), but a leak in the propellant-loading system nixed that plan.",
-   "image": "https://cdn.mos.cms.futurecdn.net/oJrgyU4S6TNr5g28LD2s7F-1920-80.jpg",
-   "date": "2026-12-20T21:29:41.000Z"
-  },
-  {
    "topic": "Economia",
    "type": "notizia",
    "source": "BBC Business",
@@ -1267,28 +1311,6 @@
    "date": "2026-12-20T12:06:44.000Z"
   },
   {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "BBC Business",
-   "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-   "title": "Iran bans sale of GTA 6 over violence and nudity",
-   "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
-   "detail": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg",
-   "date": "2026-12-20T09:37:08.000Z"
-  },
-  {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "NASA",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
-   "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-   "summary": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a…",
-   "detail": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year […]",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?w=2048&h=2048&fit=clip",
-   "date": "2026-12-20T05:05:00.000Z"
-  },
-  {
    "topic": "Scienza",
    "type": "notizia",
    "source": "ScienceDaily",
@@ -1298,17 +1320,6 @@
    "detail": "Scientists have discovered that a natural compound in aged garlic extract activates a surprising biological pathway connecting fat tissue, the brain, and muscles. The compound significantly improved muscle strength and reduced frailty in aging mice, offering a promising new avenue for combating age-related physical decline.",
    "image": "",
    "date": "2026-12-20T03:56:33.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "BBC Business",
-   "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-   "title": "I asked an AI bot to make my phone calls. Here's what happened",
-   "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-   "detail": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
-   "date": "2026-12-20T00:40:33.000Z"
   },
   {
    "topic": "Elettronica",
@@ -1540,17 +1551,6 @@
    "detail": "Accessing patient records inappropriately will be a formal breach of ethical code of conduct, warns UK regulator in major update.",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2651/live/ef7a3390-f863-11f1-a177-cdd300155b36.jpg",
    "date": "2026-12-15T11:00:43.000Z"
-  },
-  {
-   "topic": "Salute",
-   "type": "notizia",
-   "source": "BBC Health",
-   "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
-   "title": "'Pretty brutal' social care system needs radical reform, says Baroness Casey",
-   "summary": "The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.",
-   "detail": "The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4a62/live/f1d16070-f857-11f1-a177-cdd300155b36.jpg",
-   "date": "2026-12-15T10:02:22.000Z"
   },
   {
    "topic": "Elettronica",
