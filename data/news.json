@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:22:25.612Z",
+ "updated": "2026-12-23T07:06:22.694Z",
  "items": [
   {
    "topic": "Storia",
@@ -10,7 +10,7 @@
    "summary": "Una bomba esplode su un treno nella grande galleria dell'Appennino. L'episodio passa alla storia con il nome di strage del Rapido 904.",
    "detail": "Una bomba esplode su un treno nella grande galleria dell'Appennino. L'episodio passa alla storia con il nome di strage del Rapido 904. — La grande galleria dell'Appennino è una galleria ferroviaria italiana lunga 18,507 km, posta lungo la linea ferroviaria Bologna-Firenze, che collega l'Emilia-Romagna con la Toscana. L'aggettivo grande la differenzia dalla galleria dell'Appennino, sita sulla ferrovia Porrettana e costruita settant'anni prima.",
    "image": "https://upload.wikimedia.org/wikipedia/it/2/25/Tunnelappennino.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "date": "2026-12-23T00:22:08.628Z"
+   "date": "2026-12-23T07:06:05.014Z"
   },
   {
    "topic": "Storia",
@@ -21,7 +21,161 @@
    "summary": "Viene eletto papa Bonifacio V.",
    "detail": "Viene eletto papa Bonifacio V. — Bonifacio V è stato il 69º papa della Chiesa cattolica dal 23 dicembre 619 fino alla sua morte.",
    "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/69-Boniface_V.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "date": "2026-12-23T00:22:08.628Z"
+   "date": "2026-12-23T07:06:05.014Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+   "detail": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
+   "date": "2026-12-23T06:15:28.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/22/writing-to-minidiscs-from-your-browser-in-2026/",
+   "title": "Writing to MiniDiscs From Your Browser in 2026",
+   "summary": "The popularity of the MiniDisc recording format peaked between 1995 and 2005, although Sony actually didn’t stop producing new media until February of 2025. But the format still enjoys a …read more",
+   "detail": "The popularity of the MiniDisc recording format peaked between 1995 and 2005, although Sony actually didn’t stop producing new media until February of 2025. But the format still enjoys a …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/PXL_20261222_211543724-2.jpg",
+   "date": "2026-12-23T06:00:29.000Z"
+  },
+  {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "NASA",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+   "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+   "summary": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a…",
+   "detail": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing […]",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.png?w=1500&h=2048&fit=clip",
+   "date": "2026-12-23T05:05:00.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+   "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+   "detail": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1220/live/1dc0c180-fe70-11f1-b712-a9927e494361.jpg",
+   "date": "2026-12-23T03:54:52.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/23/clint-eastwood-e-morto-a-96-anni_7b381c6c-d5de-4d34-9902-e675901f4e8d.html",
+   "title": "Clint Eastwood è morto a 96 anni",
+   "summary": "Lo riporta il New York Times",
+   "detail": "Lo riporta il New York Times",
+   "image": "",
+   "date": "2026-12-23T03:33:52.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/23/warner-bros.-celebra-eastwood-i-nostri-studi-non-saranno-piu-gli_4995b6e6-37f1-4c9f-bf71-a5870fcf8782.html",
+   "title": "Warner Bros. celebra Eastwood, 'i nostri studi non saranno più gli stessi'",
+   "summary": "Messaggio su X, 'ha segnato per sempre noi e il cinema americano'",
+   "detail": "Messaggio su X, 'ha segnato per sempre noi e il cinema americano'",
+   "image": "",
+   "date": "2026-12-23T03:33:20.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "BBC Business",
+   "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+   "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+   "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+   "detail": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg",
+   "date": "2026-12-23T03:03:02.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/22/chemical-identification-by-atr-ftir/",
+   "title": "Chemical Identification by ATR-FTIR",
+   "summary": "[The Signal Path] showcases an unassuming device that provides both Raman spectroscopy and ATR-FTIR (attenuated total reflectance–Fourier transform infrared) spectroscopy. It isn’t inexpensive, but…",
+   "detail": "[The Signal Path] showcases an unassuming device that provides both Raman spectroscopy and ATR-FTIR (attenuated total reflectance–Fourier transform infrared) spectroscopy. It isn’t inexpensive, but these devices may be as close …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/spec.png",
+   "date": "2026-12-23T03:00:47.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+   "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+   "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
+   "detail": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg",
+   "date": "2026-12-23T01:18:57.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+   "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+   "detail": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
+   "date": "2026-12-23T01:08:35.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/23/trump-nessun-piano-immediato-per-liran_8301934b-7474-4f34-adf1-7d593891bbc6.html",
+   "title": "Trump, 'nessun piano immediato per l'Iran'",
+   "summary": "Il presidente Usa dopo l'incontro con Eisenkot, 'vediamo cosa succederà'",
+   "detail": "Il presidente Usa dopo l'incontro con Eisenkot, 'vediamo cosa succederà'",
+   "image": "",
+   "date": "2026-12-23T00:42:05.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+   "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+   "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+   "detail": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f2d5/live/450d3510-fdfe-11f1-b462-6bbda1ac84cb.jpg",
+   "date": "2026-12-23T00:36:26.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
+   "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+   "summary": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
+   "detail": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f9c7/live/089b86c0-fb03-11f1-a65e-c357c97eeb8b.jpg",
+   "date": "2026-12-23T00:24:28.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
+   "title": "Somalia's national airline is back, but for how long can it stay airborne?",
+   "summary": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
+   "detail": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e72c/live/32fe8420-fac8-11f1-ae35-e9a3296410f4.jpg",
+   "date": "2026-12-23T00:23:56.000Z"
   },
   {
    "topic": "Economia",
@@ -46,17 +200,6 @@
    "date": "2026-12-23T00:00:51.000Z"
   },
   {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-   "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-   "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-   "detail": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
-   "date": "2026-12-22T23:41:27.000Z"
-  },
-  {
    "topic": "Sport",
    "type": "notizia",
    "source": "ANSA Sport",
@@ -68,9 +211,9 @@
    "date": "2026-12-22T23:35:43.000Z"
   },
   {
-   "topic": "Mondo",
+   "topic": "Sport",
    "type": "notizia",
-   "source": "ANSA",
+   "source": "ANSA Sport",
    "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/23/la-lazio-di-gattuso-trionfa-in-casa-inter-prova-di-forza-ed-e-supercoppa_965ed1ad-9d99-4b8f-8b10-06996bbdd477.html",
    "title": "La Lazio di Gattuso trionfa in casa Inter, prova di forza ed è Supercoppa",
    "summary": "Doppietta di Isaksen, 2-1: la capolista di campionato senza limiti. Chivu: 'Ora riposare e voltare pagina'",
@@ -88,6 +231,17 @@
    "detail": "\"Sapevamo non sarebbe stata facile, ora mettercela tutta\"",
    "image": "",
    "date": "2026-12-22T23:18:34.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+   "title": "Inside Trump's $25m deal to buy American Red Cross building",
+   "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the…",
+   "detail": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/63f8/live/ef5f5f40-fe5b-11f1-83aa-1be806eb3ef7.jpg",
+   "date": "2026-12-22T23:17:10.000Z"
   },
   {
    "topic": "Tecnologia",
@@ -178,24 +332,13 @@
    "date": "2026-12-22T22:18:42.000Z"
   },
   {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-   "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-   "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-   "detail": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f5dd/live/54464450-fe61-11f1-b462-6bbda1ac84cb.jpg",
-   "date": "2026-12-22T22:17:03.000Z"
-  },
-  {
    "topic": "Spazio",
    "type": "notizia",
    "source": "NASA",
    "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
    "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-   "summary": "NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one…",
-   "detail": "NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. 21. The first spacewalk is scheduled to begin at 7 a.m. EST on Thursday, Dec. 24, with coverage […]",
+   "summary": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore…",
+   "detail": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown […]",
    "image": "https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
    "date": "2026-12-22T21:57:06.000Z"
   },
@@ -209,17 +352,6 @@
    "detail": "Al Meazza doppietta di Isaksen, non basta il gol di Spence",
    "image": "",
    "date": "2026-12-22T21:56:46.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-   "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-   "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-   "detail": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg",
-   "date": "2026-12-22T21:32:03.000Z"
   },
   {
    "topic": "Sport",
@@ -266,17 +398,6 @@
    "date": "2026-12-22T20:54:28.000Z"
   },
   {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/manovra-ok-allordine-del-giorno-di-fdi-per-modificare-la-norma-su-conti-correnti_9a425946-2477-443a-9d44-2f16347a45b5.html",
-   "title": "La manovra passa alla Camera. La sfida delle opposizioni: 'Pronti a battervi'",
-   "summary": "Tavolo con le Regioni sull'idroelettrico, Lega divisa. Sugli stipendi dei magistrati rinvio a fine 2027",
-   "detail": "Tavolo con le Regioni sull'idroelettrico, Lega divisa. Sugli stipendi dei magistrati rinvio a fine 2027",
-   "image": "",
-   "date": "2026-12-22T20:51:44.000Z"
-  },
-  {
    "topic": "Tecnologia",
    "type": "notizia",
    "source": "Ars Technica",
@@ -308,17 +429,6 @@
    "detail": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg",
    "date": "2026-12-22T20:13:34.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-   "title": "What we know about Ukraine's new ballistic missile",
-   "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-   "detail": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg",
-   "date": "2026-12-22T20:04:03.000Z"
   },
   {
    "topic": "Economia",
@@ -508,17 +618,6 @@
    "date": "2026-12-22T18:00:29.000Z"
   },
   {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-   "title": "Six members of Maradona's medical team guilty of contributing to his death",
-   "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-   "detail": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
-   "date": "2026-12-22T17:58:06.000Z"
-  },
-  {
    "topic": "Arte e cultura",
    "type": "notizia",
    "source": "ANSA Cultura",
@@ -596,17 +695,6 @@
    "date": "2026-12-22T17:20:26.000Z"
   },
   {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-   "title": "Houthis and Yemen government trade blame after strike kills 17",
-   "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
-   "detail": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b897/live/9c697230-fe24-11f1-857b-116d6e26972c.jpg",
-   "date": "2026-12-22T17:11:51.000Z"
-  },
-  {
    "topic": "Natura",
    "type": "notizia",
    "source": "Smithsonian",
@@ -649,39 +737,6 @@
    "detail": "Delibera sblocca iter attuativo poli strategici di Napoli (Bagnoli) e Salerno (Area Asi)",
    "image": "",
    "date": "2026-12-22T16:50:51.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-   "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-   "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
-   "detail": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg",
-   "date": "2026-12-22T16:41:08.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/22/age-e-scarpelli-raccontati-dal-documentario-riusciranno-i-nostri-eroi_63c07248-d94b-45ad-8a8b-add1aea7e79b.html",
-   "title": "Age e Scarpelli raccontati dal documentario 'Riusciranno i nostri eroi'",
-   "summary": "il film non fiction di Marco Spagnoli debutta il 31 dicembre in prima serata su Rai 3",
-   "detail": "il film non fiction di Marco Spagnoli debutta il 31 dicembre in prima serata su Rai 3",
-   "image": "",
-   "date": "2026-12-22T16:40:54.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/22/bocelli-hudson-e-talem-per-one-right-here-brano-in-corsa-per_b80531ff-ebeb-4156-84de-04d77db64a14.html",
-   "title": "Bocelli, Hudson e Talem per One Right Here, brano in corsa per gli Oscar",
-   "summary": "Canzone di Diane Warren in Maserati: The Brothers entrata in prima shortlist dell'Academy",
-   "detail": "Canzone di Diane Warren in Maserati: The Brothers entrata in prima shortlist dell'Academy",
-   "image": "",
-   "date": "2026-12-22T16:40:21.000Z"
   },
   {
    "topic": "Elettronica",
@@ -794,17 +849,6 @@
    "date": "2026-12-22T15:02:11.000Z"
   },
   {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/22/the-nes-was-almost-a-home-gambling-system/",
-   "title": "The NES Was Almost A Home Gambling System",
-   "summary": "Gambling on a games console sounds like a thoroughly modern problem, what with the modern obsession with loot boxes and tradeable skins and all that. Yet back in 1991, an …read more",
-   "detail": "Gambling on a games console sounds like a thoroughly modern problem, what with the modern obsession with loot boxes and tradeable skins and all that. Yet back in 1991, an …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/NES-Console-Set_BG_white.jpg",
-   "date": "2026-12-22T15:00:08.000Z"
-  },
-  {
    "topic": "Spazio",
    "type": "notizia",
    "source": "Space.com",
@@ -816,9 +860,9 @@
    "date": "2026-12-22T15:00:00.000Z"
   },
   {
-   "topic": "Mondo",
+   "topic": "Economia",
    "type": "notizia",
-   "source": "BBC News",
+   "source": "BBC Business",
    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
    "title": "China and EU criticise US move to restrict AI chip exports",
    "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
@@ -902,17 +946,6 @@
    "detail": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7df8/live/6e7272e0-fe02-11f1-8035-77e944f4cbcf.jpg",
    "date": "2026-12-22T12:57:35.000Z"
-  },
-  {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/22/making-a-100-year-old-airplane-with-21st-century-technology/",
-   "title": "Making a 100 year old Airplane with 21st Century Technology",
-   "summary": "The years between World War One and World War Two saw some of the greatest advances in aviation. This Golden Age of Aviation saw airships, the beginnings of commercial aviation, …read more",
-   "detail": "The years between World War One and World War Two saw some of the greatest advances in aviation. This Golden Age of Aviation saw airships, the beginnings of commercial aviation, …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/wingRib.jpg",
-   "date": "2026-12-22T12:00:13.000Z"
   },
   {
    "topic": "Economia",
@@ -1028,17 +1061,6 @@
    "topic": "Economia",
    "type": "notizia",
    "source": "BBC Business",
-   "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
-   "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-   "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
-   "detail": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8b66/live/6d386180-fddc-11f1-b462-6bbda1ac84cb.jpg",
-   "date": "2026-12-22T03:30:59.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "BBC Business",
    "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
    "title": "US passes bill to ban prediction market bets on death and war",
    "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
@@ -1144,17 +1166,6 @@
    "detail": "The artists are currently in the midst of settlement talks around Stefani’s “Shake the Snow Globe”",
    "image": "https://media.pitchfork.com/photos/6b298a29517cf966d608c5b9/master/pass/Chris-Butler-Gwen-Stefani.jpeg",
    "date": "2026-12-21T20:45:28.000Z"
-  },
-  {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "NASA",
-   "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
-   "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
-   "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
-   "detail": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png?w=1228&h=861&fit=clip",
-   "date": "2026-12-21T20:28:21.000Z"
   },
   {
    "topic": "Natura",
