@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:22:18.659Z",
+ "updated": "2026-12-24T21:56:34.971Z",
  "items": [
   {
    "topic": "Storia",
@@ -10,7 +10,7 @@
    "summary": "La Libia diventa indipendente dall'Italia.",
    "detail": "La Libia diventa indipendente dall'Italia. — La Libia, ufficialmente Stato della Libia, è uno Stato del Nordafrica.",
    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Libya.svg/langit-960px-Flag_of_Libya.svg.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "date": "2026-12-24T16:22:16.490Z"
+   "date": "2026-12-24T21:56:32.425Z"
   },
   {
    "topic": "Storia",
@@ -21,7 +21,62 @@
    "summary": "Viene istituita la Borsa di Roma.",
    "detail": "Viene istituita la Borsa di Roma. — La Borsa valori di Roma è stata una delle dieci borse valori italiane attive fino al 1997, quando vennero unificate nella Borsa Italiana. Istituita a Roma il 24 dicembre 1802 dallo Stato Pontificio ed è quindi la terza Borsa italiana in ordine cronologico, dopo quella di Venezia e quella di Trieste.",
    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Tempio_di_Adriano_-_esterno.jpg/3840px-Tempio_di_Adriano_-_esterno.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "date": "2026-12-24T16:22:16.490Z"
+   "date": "2026-12-24T21:56:32.425Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+   "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+   "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+   "detail": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
+   "date": "2026-12-24T21:22:33.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/esposto-del-codacons-allantitrust-sul-caso-gucci-marmont_83a479ff-0682-4aa6-a46b-b40ae909c00c.html",
+   "title": "Esposto del Codacons all'Antitrust sul caso Gucci Marmont",
+   "summary": "L'associazione cita la ceo Bellettini: 'Abbiamo fregato il consumatore'",
+   "detail": "L'associazione cita la ceo Bellettini: 'Abbiamo fregato il consumatore'",
+   "image": "",
+   "date": "2026-12-24T21:05:27.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/24/one-of-the-last-crt-televisions-modded-with-european-scart-flair/",
+   "title": "One of the Last CRT Televisions, Modded with European SCART Flair",
+   "summary": "Man pointing to CRT TV that has been modified for RGB video signals. \" data-image-caption=\"\" data-large-file=\"https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg?w=800\" />…",
+   "detail": "Man pointing to CRT TV that has been modified for RGB video signals. \" data-image-caption=\"\" data-large-file=\"https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg?w=800\" /> There were a few years there in the mid-2000’s where display technology straddled a line. Rudimentary LCD televisions were on the same shelf with the tried and true analog CRT. …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg",
+   "date": "2026-12-24T21:00:10.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+   "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+   "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+   "detail": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg",
+   "date": "2026-12-24T20:56:02.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+   "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+   "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+   "detail": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg",
+   "date": "2026-12-24T20:54:43.000Z"
   },
   {
    "topic": "Mondo",
@@ -29,10 +84,252 @@
    "source": "ANSA",
    "url": "https://www.ansa.it/sito/notizie/politica/2026/12/24/meloni-in-bosnia-in-visita-al-contingente-italiano_894160c6-6980-47aa-a4f8-ad8f0b42c060.html",
    "title": "Meloni in Bosnia dai militari italiani: 'La pace si difende anche con la forza'",
-   "summary": "Premier in visita al contingente: 'Da più di 30 anni l'Italia protagonista della pace in Bosnia-Erzegovina'",
-   "detail": "Premier in visita al contingente: 'Da più di 30 anni l'Italia protagonista della pace in Bosnia-Erzegovina'",
+   "summary": "La premier in visita al contingente: 'Da più di 30 anni l'Italia protagonista della pace in Bosnia-Erzegovina'",
+   "detail": "La premier in visita al contingente: 'Da più di 30 anni l'Italia protagonista della pace in Bosnia-Erzegovina'",
    "image": "",
-   "date": "2026-12-24T16:12:37.000Z"
+   "date": "2026-12-24T20:29:53.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/24/3d-printer-music-just-in-time-for-the-holidays/",
+   "title": "3D Printer Music Just in Time for the Holidays",
+   "summary": "What better way to add some hacker flare to your holidays than some festive music from your 3D printer? [Ryan] at Mostly Automated has composed some holiday tunes and even …read more",
+   "detail": "What better way to add some hacker flare to your holidays than some festive music from your 3D printer? [Ryan] at Mostly Automated has composed some holiday tunes and even …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163007.jpg",
+   "date": "2026-12-24T19:30:28.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "BBC Business",
+   "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+   "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+   "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+   "detail": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
+   "date": "2026-12-24T19:16:27.000Z"
+  },
+  {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "Space.com",
+   "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
+   "title": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line",
+   "summary": "NASA astronaut Anil Menon and Joshua Kutryk with the Canadian Space Agency performed a Christmas Eve spacewalk outside the International Space Station to begin replacing a failed coolant pump.",
+   "detail": "NASA astronaut Anil Menon and Joshua Kutryk with the Canadian Space Agency performed a Christmas Eve spacewalk outside the International Space Station to begin replacing a failed coolant pump.",
+   "image": "https://cdn.mos.cms.futurecdn.net/M6t7EwYnCCcq2fDm8K2kgU-1920-80.jpg",
+   "date": "2026-12-24T19:08:06.000Z"
+  },
+  {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "Space.com",
+   "url": "https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us",
+   "title": "'A historic decision': Europe pushing for greater autonomy in space, less reliance on the US",
+   "summary": "Growing geopolitical tensions, Russia's invasion of Ukraine and doubts about America's reliability have convinced Europe that it needs greater autonomy in space.",
+   "detail": "Growing geopolitical tensions, Russia's invasion of Ukraine and doubts about America's reliability have convinced Europe that it needs greater autonomy in space.",
+   "image": "https://cdn.mos.cms.futurecdn.net/4tyQCztJb8meieV8znS9jX-1920-80.jpg",
+   "date": "2026-12-24T19:00:00.000Z"
+  },
+  {
+   "topic": "Tecnologia",
+   "type": "notizia",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+   "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+   "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+   "detail": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-1152x648.jpg",
+   "date": "2026-12-24T18:44:38.000Z"
+  },
+  {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "Space.com",
+   "url": "https://www.space.com/space-exploration/satellites/what-were-doing-is-truly-revolutionary-air-breathing-low-orbiting-satellites-could-help-solve-spaces-sustainability-crisis",
+   "title": "'What we're doing is truly revolutionary': Air-breathing, low-orbiting satellites could help solve space's sustainability crisis",
+   "summary": "Forget orbital petrol stations: Future satellites could simply dip into the atmosphere to replenish their gas tank.",
+   "detail": "Forget orbital petrol stations: Future satellites could simply dip into the atmosphere to replenish their gas tank.",
+   "image": "https://cdn.mos.cms.futurecdn.net/Nra4qwp3Z2RAAcAbSpYtd7-1920-80.jpg",
+   "date": "2026-12-24T18:00:00.000Z"
+  },
+  {
+   "topic": "Scienza",
+   "type": "notizia",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
+   "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
+   "summary": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With…",
+   "detail": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With some waves capable of reaching shore in less than 10 minutes, European coastal communities are taking major steps to prepare for a potentially devastating disaster.",
+   "image": "",
+   "date": "2026-12-24T17:40:53.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+   "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+   "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+   "detail": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
+   "date": "2026-12-24T17:14:35.000Z"
+  },
+  {
+   "topic": "Musica",
+   "type": "notizia",
+   "source": "Pitchfork",
+   "url": "https://pitchfork.com/story/listen-to-dj-sabrina-the-teenage-djs-new-three-hour-album/",
+   "title": "Listen to DJ Sabrina the Teenage DJ’s New Three-Hour Album",
+   "summary": "“I have, like, a whole other album of tracks we did this year that need mixing so here’s to more new music in 2027!!”",
+   "detail": "“I have, like, a whole other album of tracks we did this year that need mixing so here’s to more new music in 2027!!”",
+   "image": "https://media.pitchfork.com/photos/6b2d5002a6ec2832f9c7888c/master/pass/dj-sabrina-new-album.jpg",
+   "date": "2026-12-24T17:09:26.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/24/marchetti-e-marzotto-produttori-dellanno-a-capri-hollywood_23e25168-af7d-4f57-897e-837074e5acde.html",
+   "title": "Marchetti e Marzotto produttori dell'anno a Capri, Hollywood",
+   "summary": "'Se domani non torno' e 'L'estranea' sul podio al festival di fine anno",
+   "detail": "'Se domani non torno' e 'L'estranea' sul podio al festival di fine anno",
+   "image": "",
+   "date": "2026-12-24T17:09:09.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/24/atletica-paralimpica-a-roma-nuovo-open-day-fispes-dedicato-ai-giovani-con_0e27dc28-856c-4178-946c-1da0612249b1.html",
+   "title": "Atletica paralimpica, a Roma nuovo open day Fispes dedicato ai giovani con disabilità",
+   "summary": "L'obiettivo è costruire un percorso che vada oltre l'attività sportiva",
+   "detail": "L'obiettivo è costruire un percorso che vada oltre l'attività sportiva",
+   "image": "",
+   "date": "2026-12-24T16:59:52.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+   "title": "Belgium's king uses Christmas message to call for end to political crisis",
+   "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+   "detail": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1155/live/9e1df120-ffb2-11f1-8339-b1ccc0a8b0b9.jpg",
+   "date": "2026-12-24T16:58:08.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/2026/12/24/lecce-idea-bonucci-per-il-dopo-di-francesco_7e5749ba-9047-4bdb-85cc-7a2bd69e6f65.html",
+   "title": "Lecce, idea Bonucci per il dopo Di Francesco",
+   "summary": "In fase di stallo la pista che porta a Fabio Liverani",
+   "detail": "In fase di stallo la pista che porta a Fabio Liverani",
+   "image": "",
+   "date": "2026-12-24T16:56:57.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/24/napoli-de-laurentiis-tifosi-delusi-non-si-puo-solo-vincere_364d2147-6b01-417f-9a2e-ee11f91d5101.html",
+   "title": "Napoli, De Laurentiis: 'Tifosi delusi? Non si può solo vincere'",
+   "summary": "Il presidente partenopeo: per fare bene però bisogna anche poter commettere errori",
+   "detail": "Il presidente partenopeo: per fare bene però bisogna anche poter commettere errori",
+   "image": "",
+   "date": "2026-12-24T16:54:55.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/24/morto-alleta-di-97-anni-il-pittore-colombiano-david-manzur_0ed68a7c-9feb-4f69-871e-4df0fd25da6f.html",
+   "title": "Morto all'età di 97 anni il pittore colombiano David Manzur",
+   "summary": "Celebri le sue suggestive tele popolate spesso da santi e cavalieri in sella",
+   "detail": "Celebri le sue suggestive tele popolate spesso da santi e cavalieri in sella",
+   "image": "",
+   "date": "2026-12-24T16:45:20.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+   "title": "Sale of Meta smart glasses banned in Netherlands",
+   "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+   "detail": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
+   "date": "2026-12-24T16:40:54.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/libri/poesia/2026/12/24/scomparso-gerardo-scala-il-poeta-di-cosi-parlo-bellavista_38c28656-89e2-4583-89ec-77443af3bc56.html",
+   "title": "Scomparso Gerardo Scala, il poeta di Così parlò Bellavista",
+   "summary": "L'attore napoletano aveva 77 anni, i suoi versi divenuti tormentoni e l'omaggio a Maradona",
+   "detail": "L'attore napoletano aveva 77 anni, i suoi versi divenuti tormentoni e l'omaggio a Maradona",
+   "image": "",
+   "date": "2026-12-24T16:31:48.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/24/first-stem-project-two-coils-one-transistor-no-soldering/",
+   "title": "First STEM Project: Two Coils, One Transistor, No Soldering",
+   "summary": "It seems like there’s always that one project that gets a person started down the road to electronic hackery early in life. Maybe blinking an LED, or perhaps shifting a register. …read more",
+   "detail": "It seems like there’s always that one project that gets a person started down the road to electronic hackery early in life. Maybe blinking an LED, or perhaps shifting a register. …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/3d-printed-pulse-motor-featured.jpg",
+   "date": "2026-12-24T16:30:51.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/24/la-citta-di-carmel-ricorda-clint-eastwood-silenzioso-e-umile_1d9111fb-48ea-42c4-83aa-136a61809062.html",
+   "title": "La città di Carmel ricorda Clint Eastwood, 'silenzioso e umile'",
+   "summary": "In Texas ad una gara equestre l'omaggio dei cowboy: \"Ci ha rivelato chi siamo\"",
+   "detail": "In Texas ad una gara equestre l'omaggio dei cowboy: \"Ci ha rivelato chi siamo\"",
+   "image": "",
+   "date": "2026-12-24T16:30:46.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/24/per-sempre-natale-su-raidue-il-racconto-delle-feste-con-greta-mauro_d9471d18-6273-4f9e-bc8f-11b2f3662295.html",
+   "title": "Per sempre Natale, su Raidue il racconto delle feste con Greta Mauro",
+   "summary": "In onda il 25 dicembre su Raidue con Capriotti, Ovieni e Fiore inviate",
+   "detail": "In onda il 25 dicembre su Raidue con Capriotti, Ovieni e Fiore inviate",
+   "image": "",
+   "date": "2026-12-24T16:30:44.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/24/debutta-in-prima-serata-su-canale5-la-seconda-stagione-di-far-away_ad5ce56a-8d89-4965-976c-4b213cdbb61f.html",
+   "title": "Debutta in prima serata su Canale5 la seconda stagione di Far Away",
+   "summary": "Dopo il successo nel day-time passioni, intrighi e colpi di scena nella serie turca",
+   "detail": "Dopo il successo nel day-time passioni, intrighi e colpi di scena nella serie turca",
+   "image": "",
+   "date": "2026-12-24T16:30:24.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/24/follemente-capitolo-ii-di-paolo-genovese-al-cinema-dal-25-febbraio_13b4b56b-257d-40fa-8855-7524750bcc1b.html",
+   "title": "'FolleMente Capitolo II' di Paolo Genovese al cinema dal 25 febbraio",
+   "summary": "Su YouTube e sui social le prime immagini dal set.",
+   "detail": "Su YouTube e sui social le prime immagini dal set.",
+   "image": "",
+   "date": "2026-12-24T16:29:30.000Z"
   },
   {
    "topic": "Mondo",
@@ -55,17 +352,6 @@
    "detail": "Sirius, the brightest star in the night sky, puts on a scintillating show at this time of year. Here's why.",
    "image": "https://cdn.mos.cms.futurecdn.net/fmoGA6mRZMGa5H4Y4UVL7a-1920-80.jpg",
    "date": "2026-12-24T16:00:00.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/24/napoli-de-laurentiis-tifosi-delusi-non-si-puo-solo-vincere_364d2147-6b01-417f-9a2e-ee11f91d5101.html",
-   "title": "Napoli, De Laurentiis 'tifosi delusi? Non si può solo vincere'",
-   "summary": "Il presidente partenopeo: per fare bene però bisogna anche poter commettere errori",
-   "detail": "Il presidente partenopeo: per fare bene però bisogna anche poter commettere errori",
-   "image": "",
-   "date": "2026-12-24T15:58:37.000Z"
   },
   {
    "topic": "Sport",
@@ -119,7 +405,7 @@
    "title": "This Week In Security: Holiday Family Security, LiteLLM, OctoPrint, Signal Proofs",
    "summary": "It’s that time of year again for the evergreen content gimmick: statistically speaking, you’re probably about to be home with family, and sooner or later someone is going to hand …read more",
    "detail": "It’s that time of year again for the evergreen content gimmick: statistically speaking, you’re probably about to be home with family, and sooner or later someone is going to hand …read more",
-   "image": "",
+   "image": "https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg",
    "date": "2026-12-24T15:00:25.000Z"
   },
   {
@@ -145,9 +431,9 @@
    "date": "2026-12-24T14:37:13.000Z"
   },
   {
-   "topic": "Mondo",
+   "topic": "Economia",
    "type": "notizia",
-   "source": "BBC News",
+   "source": "BBC Business",
    "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
    "title": "US and China agree to extend trade truce by six months",
    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
@@ -176,17 +462,6 @@
    "detail": "Il via da Modena, al centro il sogno come atto di resistenza, desiderio e condivisione",
    "image": "",
    "date": "2026-12-24T14:19:08.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/24/la-citta-di-carmel-ricorda-clint-eastwood-silenzioso-e-umile_1d9111fb-48ea-42c4-83aa-136a61809062.html",
-   "title": "La città di Carmel ricorda Clint Eastwood, 'silenzioso e umile'",
-   "summary": "In Texas ad una gara equestre l'omaggio dei cowboy: \"Ci ha rivelato chi siamo\"",
-   "detail": "In Texas ad una gara equestre l'omaggio dei cowboy: \"Ci ha rivelato chi siamo\"",
-   "image": "",
-   "date": "2026-12-24T14:08:54.000Z"
   },
   {
    "topic": "Sport",
@@ -233,17 +508,6 @@
    "date": "2026-12-24T13:49:51.000Z"
   },
   {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/24/per-sempre-natale-su-raidue-il-racconto-delle-feste-con-greta-mauro_d9471d18-6273-4f9e-bc8f-11b2f3662295.html",
-   "title": "Per sempre Natale, su Raidue il racconto delle feste con Greta Mauro",
-   "summary": "In onda il 25 dicembre su Raidue con Capriotti, Ovieni e Fiore inviate",
-   "detail": "In onda il 25 dicembre su Raidue con Capriotti, Ovieni e Fiore inviate",
-   "image": "",
-   "date": "2026-12-24T13:49:36.000Z"
-  },
-  {
    "topic": "Sport",
    "type": "notizia",
    "source": "ANSA Sport",
@@ -275,17 +539,6 @@
    "detail": "Solide anche Madrid e Parigi, ferme le contrattazioni sui titoli di Stato",
    "image": "",
    "date": "2026-12-24T13:30:31.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-   "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-   "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-   "detail": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
-   "date": "2026-12-24T13:27:00.000Z"
   },
   {
    "topic": "Spazio",
@@ -341,39 +594,6 @@
    "detail": "L'indice dei titoli principali a 10.942 punti",
    "image": "",
    "date": "2026-12-24T12:46:11.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-   "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-   "summary": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
-   "detail": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/84de/live/9291de50-ff91-11f1-857b-116d6e26972c.png",
-   "date": "2026-12-24T12:35:23.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/24/debutta-in-prima-serata-su-canale5-la-seconda-stagione-di-far-away_ad5ce56a-8d89-4965-976c-4b213cdbb61f.html",
-   "title": "Debutta in prima serata su Canale5 la seconda stagione di Far Away",
-   "summary": "Dopo il successo nel day-time passioni, intrighi e colpi di scena nella serie turca",
-   "detail": "Dopo il successo nel day-time passioni, intrighi e colpi di scena nella serie turca",
-   "image": "",
-   "date": "2026-12-24T12:34:20.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-   "title": "Sale of Meta smart glasses banned in Netherlands",
-   "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-   "detail": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
-   "date": "2026-12-24T12:32:00.000Z"
   },
   {
    "topic": "Arte e cultura",
@@ -475,17 +695,6 @@
    "date": "2026-12-24T11:30:37.000Z"
   },
   {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/a-natale-1-italiano-su-5-dona-cibo-per-le-persone-in-difficolta_7098457c-262a-47c5-9a76-4bde3d63fe72.html",
-   "title": "A Natale 1 italiano su 5 dona cibo per le persone in difficoltà",
-   "summary": "Sondaggio Coldiretti-Ixe, iniziative per spesa sospesa e aiuti",
-   "detail": "Sondaggio Coldiretti-Ixe, iniziative per spesa sospesa e aiuti",
-   "image": "",
-   "date": "2026-12-24T11:29:09.000Z"
-  },
-  {
    "topic": "Mondo",
    "type": "notizia",
    "source": "BBC News",
@@ -493,7 +702,7 @@
    "title": "Australian mainland set for first white Christmas in 20 years",
    "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
    "detail": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/aebd/live/38fb0cf0-ff8b-11f1-83aa-1be806eb3ef7.png",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/aa32/live/d2333ba0-ffc1-11f1-857b-116d6e26972c.png",
    "date": "2026-12-24T11:29:05.000Z"
   },
   {
@@ -508,17 +717,6 @@
    "date": "2026-12-24T11:27:24.000Z"
   },
   {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/24/follemente-capitolo-ii-di-paolo-genovese-al-cinema-dal-25-febbraio_13b4b56b-257d-40fa-8855-7524750bcc1b.html",
-   "title": "'FolleMente Capitolo II' di Paolo Genovese al cinema dal 25 febbraio",
-   "summary": "Su YouTube e sui social le prime immagini dal set.",
-   "detail": "Su YouTube e sui social le prime immagini dal set.",
-   "image": "",
-   "date": "2026-12-24T11:21:24.000Z"
-  },
-  {
    "topic": "Economia",
    "type": "notizia",
    "source": "ANSA Economia",
@@ -528,6 +726,17 @@
    "detail": "Forte aumento dei listini per prodotti alimentari",
    "image": "",
    "date": "2026-12-24T11:21:05.000Z"
+  },
+  {
+   "topic": "Scienza",
+   "type": "notizia",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+   "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+   "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were…",
+   "detail": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
+   "image": "",
+   "date": "2026-12-24T11:11:57.000Z"
   },
   {
    "topic": "Economia",
@@ -541,48 +750,15 @@
    "date": "2026-12-24T10:45:21.000Z"
   },
   {
-   "topic": "Arte e cultura",
+   "topic": "Scienza",
    "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/24/liburni-delladriatico-una-mostra-ricorda-la-popolazione-dalmata-dimenticata_da4ef890-a675-42fd-8ceb-89915fbce87a.html",
-   "title": "Liburni dell'Adriatico, una mostra ricorda la popolazione dalmata dimenticata",
-   "summary": "A Trieste, furono marinai esperti e pirati",
-   "detail": "A Trieste, furono marinai esperti e pirati",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+   "title": "Scientists discover a surprisingly human trait in baboons",
+   "summary": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a…",
+   "detail": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.",
    "image": "",
-   "date": "2026-12-24T10:31:29.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/24/io-gomitolo-tu-filo-di-pellai-da-albo-illustrato-a-canzone-dello-zecchino-doro_3298fc69-5848-4a84-b4b6-cd5b9ac4bc77.html",
-   "title": "'Io gomitolo, tu filo' di Pellai da albo illustrato a canzone dello Zecchino D'oro",
-   "summary": "Il 24 dicembre nello speciale in onda su Rai1",
-   "detail": "Il 24 dicembre nello speciale in onda su Rai1",
-   "image": "",
-   "date": "2026-12-24T10:28:35.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/libri/2026/12/24/io-gomitolo-tu-filo-di-pellai-da-albo-illustrato-a-canzone-dello-zecchino-doro_9f99bdda-3b37-470b-b4b0-d2063fbe1b05.html",
-   "title": "'Io gomitolo, tu filo' di Pellai da albo illustrato a canzone dello Zecchino D'oro",
-   "summary": "Il 24 dicembre nello speciale in onda su Rai1",
-   "detail": "Il 24 dicembre nello speciale in onda su Rai1",
-   "image": "",
-   "date": "2026-12-24T10:28:35.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/24/basket-nba-notte-da-incubo-per-lakers-ko-contro-denver-e-infortunio-per_15684b6d-9e05-4689-9fbe-df4faf4eaebd.html",
-   "title": "Nba: notte da incubo per Lakers, ko contro Denver e infortunio per Doncic",
-   "summary": "Lo sloveno cade a terra dopo un contatto di gioco con Rui Hachimura e fatica a rialzarsi",
-   "detail": "Lo sloveno cade a terra dopo un contatto di gioco con Rui Hachimura e fatica a rialzarsi",
-   "image": "",
-   "date": "2026-12-24T10:27:05.000Z"
+   "date": "2026-12-24T10:24:55.000Z"
   },
   {
    "topic": "Economia",
@@ -605,17 +781,6 @@
    "detail": "'Il credito d'imposta resti leva specifica per il Sud fino alla riduzione dei divari'",
    "image": "",
    "date": "2026-12-24T10:19:30.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/24/snowboard-ecco-atypical-ian-il-documentario-fuori-dagli-schemi-su-ian-matteoli_3580d833-30db-4be0-9f36-046f53914e0e.html",
-   "title": "Snowboard: ecco \"Atypical Ian\", il documentario fuori dagli schemi su Ian Matteoli",
-   "summary": "Presentato da Red Bull e realizzato in oltre tre anni riprese, racconta sfide azzurro",
-   "detail": "Presentato da Red Bull e realizzato in oltre tre anni riprese, racconta sfide azzurro",
-   "image": "",
-   "date": "2026-12-24T10:13:31.000Z"
   },
   {
    "topic": "Spazio",
@@ -695,48 +860,15 @@
    "date": "2026-12-24T05:05:00.000Z"
   },
   {
-   "topic": "Mondo",
+   "topic": "Economia",
    "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
-   "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
-   "summary": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
-   "detail": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a281/live/d1aacf00-ff43-11f1-8330-bdc32ca227b5.jpg",
-   "date": "2026-12-24T04:06:39.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
+   "source": "BBC Business",
    "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
    "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
    "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
    "detail": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a38e/live/7bffbb50-ff80-11f1-83aa-1be806eb3ef7.png",
    "date": "2026-12-24T03:20:17.000Z"
-  },
-  {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/23/how-animal-cells-encode-their-position-in-the-body/",
-   "title": "How Animal Cells Encode Their Position in the Body",
-   "summary": "During the development of an animal from a single cell into a conglomeration of many cell and tissue types, there are a number of mechanisms in play that orchestrate the …read more",
-   "detail": "During the development of an animal from a single cell into a conglomeration of many cell and tissue types, there are a number of mechanisms in play that orchestrate the …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/axolotl_mouse_fibroblast_transcription_factors_mcmann_et_al_nat_comm_2026.jpg",
-   "date": "2026-12-24T03:00:48.000Z"
-  },
-  {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/23/overengineering-a-router-to-show-off-to-friends/",
-   "title": "Overengineering a Router to Show off to Friends",
-   "summary": "Routers are one of the most important aspects of home networking. Concerned by that the aging Google WiFi router would become unsupported [Made By Dennis] decided to get a new …read more",
-   "detail": "Routers are one of the most important aspects of home networking. Concerned by that the aging Google WiFi router would become unsupported [Made By Dennis] decided to get a new …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/routerFeat.jpg",
-   "date": "2026-12-24T00:00:07.000Z"
   },
   {
    "topic": "Tecnologia",
@@ -766,8 +898,8 @@
    "source": "Pitchfork",
    "url": "https://pitchfork.com/story/listen-to-dijons-new-compilation-album-unfinished-bizness-2023ish-2025/",
    "title": "Listen to Dijon’s New Compilation Unfinished Bizness (2023ish-2025)",
-   "summary": "Featuring 14 previously-unreleased tracks",
-   "detail": "Featuring 14 previously-unreleased tracks",
+   "summary": "Featuring 14 previously unreleased tracks",
+   "detail": "Featuring 14 previously unreleased tracks",
    "image": "https://media.pitchfork.com/photos/6b2c4c48a217324af873238c/master/pass/GettyImages-2271876253.jpg",
    "date": "2026-12-23T22:44:32.000Z"
   },
@@ -792,17 +924,6 @@
    "detail": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/11/spacex-starshield-1152x648-1763068255.jpg",
    "date": "2026-12-23T21:00:50.000Z"
-  },
-  {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/23/the-pregnancy-test-actually-is-positive-for-doom-this-time/",
-   "title": "The Pregnancy Test Actually IS Positive for DOOM This Time",
-   "summary": "Some time ago there was an (in)famous hack where DOOM was supposedly running on a pregnancy test– but relied on a bit of a brain transplant, which led to [atc1441] …read more",
-   "detail": "Some time ago there was an (in)famous hack where DOOM was supposedly running on a pregnancy test– but relied on a bit of a brain transplant, which led to [atc1441] …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/pregnancy-test-DOOM-e1798056249589.jpg",
-   "date": "2026-12-23T21:00:20.000Z"
   },
   {
    "topic": "Tecnologia",
@@ -871,17 +992,6 @@
    "date": "2026-12-23T17:22:03.000Z"
   },
   {
-   "topic": "Tecnologia",
-   "type": "notizia",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
-   "title": "Roku's home screen is recommending Fox apps following acquisition",
-   "summary": "Users can opt out of recommendations.",
-   "detail": "Users can opt out of recommendations.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2024/03/Roku-TV-1152x648.jpg",
-   "date": "2026-12-23T17:20:38.000Z"
-  },
-  {
    "topic": "Scienza",
    "type": "notizia",
    "source": "ScienceDaily",
@@ -906,17 +1016,6 @@
   {
    "topic": "Spazio",
    "type": "notizia",
-   "source": "Space.com",
-   "url": "https://www.space.com/astronomy/earth/nasas-x-59-jet-makes-its-50th-flight-space-photo-of-the-day-for-dec-23-2026",
-   "title": "NASA's X-59 jet makes its 50th flight | Space photo of the day for Dec. 23, 2026",
-   "summary": "NASA’s X-59 quiet supersonic research aircraft took to the air for the 50th time on Dec. 15, 2026, lifting off from NASA’s Armstrong Flight Research Center in Edwards, California.",
-   "detail": "NASA’s X-59 quiet supersonic research aircraft took to the air for the 50th time on Dec. 15, 2026, lifting off from NASA’s Armstrong Flight Research Center in Edwards, California.",
-   "image": "https://cdn.mos.cms.futurecdn.net/AWPKig4Bpr8HM9oNtaandQ-1920-80.jpg",
-   "date": "2026-12-23T16:25:26.000Z"
-  },
-  {
-   "topic": "Spazio",
-   "type": "notizia",
    "source": "NASA",
    "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
    "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
@@ -924,28 +1023,6 @@
    "detail": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more […]",
    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg?w=1638",
    "date": "2026-12-23T16:02:41.000Z"
-  },
-  {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "Space.com",
-   "url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
-   "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
-   "summary": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
-   "detail": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
-   "image": "https://cdn.mos.cms.futurecdn.net/SAfYWBuNTLGuyAvxGc4HkF-1920-80.png",
-   "date": "2026-12-23T16:00:00.000Z"
-  },
-  {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "Space.com",
-   "url": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes",
-   "title": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
-   "summary": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
-   "detail": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
-   "image": "https://cdn.mos.cms.futurecdn.net/xuUxmfYCVq5KCaksUHAdVZ-1920-80.png",
-   "date": "2026-12-23T16:00:00.000Z"
   },
   {
    "topic": "Spazio",
@@ -1052,8 +1129,8 @@
    "source": "Smithsonian",
    "url": "https://www.smithsonianmag.com/history/what-happened-after-george-washington-led-his-men-across-the-delaware-river-on-christmas-night-in-1776-180989974/",
    "title": "What Happened After George Washington Led His Men Across the Delaware River on Christmas Night in 1776?",
-   "summary": "Emanuel Letze's famous painting doesn't tell the full story of the Battle of Trenton. Far more was at stake than a little town in New Jersey. The success or failure of the American Revolution hung in…",
-   "detail": "Emanuel Letze's famous painting doesn't tell the full story of the Battle of Trenton. Far more was at stake than a little town in New Jersey. The success or failure of the American Revolution hung in the balance",
+   "summary": "Emanuel Leutze's famous painting doesn't tell the full story of the Battle of Trenton. Far more was at stake than a little town in New Jersey. The success or failure of the American Revolution hung…",
+   "detail": "Emanuel Leutze's famous painting doesn't tell the full story of the Battle of Trenton. Far more was at stake than a little town in New Jersey. The success or failure of the American Revolution hung in the balance",
    "image": "https://th-thumbnailer.cdn-si-edu.com/SaJnhuAji2Y1Y4KcHN7uxWjz8A4=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/ad/99/ad99cdec-0506-458b-a8e2-8c102c780dd7/wash.png",
    "date": "2026-12-23T12:45:00.000Z"
   },
@@ -1122,17 +1199,6 @@
    "detail": "APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing Corpse in SNR G156.2+5.7 Explanation: What is at the center of this supernova […]",
    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/snr_g1562_57_original.png?w=2048&h=1737&fit=clip",
    "date": "2026-12-23T05:05:00.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "BBC Business",
-   "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-   "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-   "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
-   "detail": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg",
-   "date": "2026-12-23T03:03:02.000Z"
   },
   {
    "topic": "Spazio",
@@ -1413,28 +1479,6 @@
    "topic": "Scienza",
    "type": "notizia",
    "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm",
-   "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
-   "summary": "Astronomers propose that the mysterious Little Red Dots detected by James Webb may be ancient globular clusters in the making, powered by extraordinarily massive stars. This surprising connection…",
-   "detail": "Astronomers propose that the mysterious Little Red Dots detected by James Webb may be ancient globular clusters in the making, powered by extraordinarily massive stars. This surprising connection could explain both the apparent disappearance of these enigmatic cosmic objects and the strange chemical composition of some of the universe’s oldest stars.",
-   "image": "",
-   "date": "2026-12-21T11:10:21.000Z"
-  },
-  {
-   "topic": "Scienza",
-   "type": "notizia",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
-   "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
-   "summary": "Antarctica’s ozone hole has ballooned to one of its largest sizes in nearly half a century, driven by an unusually powerful and persistent polar vortex. Yet satellite observations reveal reassuring…",
-   "detail": "Antarctica’s ozone hole has ballooned to one of its largest sizes in nearly half a century, driven by an unusually powerful and persistent polar vortex. Yet satellite observations reveal reassuring news: the ozone layer’s long-term recovery remains on track.",
-   "image": "",
-   "date": "2026-12-21T10:18:40.000Z"
-  },
-  {
-   "topic": "Scienza",
-   "type": "notizia",
-   "source": "ScienceDaily",
    "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
    "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
    "summary": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related…",
@@ -1452,28 +1496,6 @@
    "detail": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1017/live/1c5314f0-fcf5-11f1-ab88-6f67d407c509.jpg",
    "date": "2026-12-21T05:06:46.000Z"
-  },
-  {
-   "topic": "Scienza",
-   "type": "notizia",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm",
-   "title": "These 3 common sleep habits may be quietly aging your brain",
-   "summary": "Scientists have linked three common sleep habits to brain damage associated with aging and an increased risk of dementia. Getting too little sleep, frequently napping during the day, and struggling…",
-   "detail": "Scientists have linked three common sleep habits to brain damage associated with aging and an increased risk of dementia. Getting too little sleep, frequently napping during the day, and struggling to sleep may be important warning signs for long-term brain health.",
-   "image": "",
-   "date": "2026-12-21T01:24:24.000Z"
-  },
-  {
-   "topic": "Musica",
-   "type": "notizia",
-   "source": "Pitchfork",
-   "url": "https://pitchfork.com/story/kendrick-lamars-movie-with-the-south-park-guys-is-no-more/",
-   "title": "Kendrick Lamar’s Movie With the South Park Guys Is No More",
-   "summary": "Lamar and Dave Free’s company pgLang has dropped out of an untitled film with Matt Stone and Trey Parker",
-   "detail": "Lamar and Dave Free’s company pgLang has dropped out of an untitled film with Matt Stone and Trey Parker",
-   "image": "https://media.pitchfork.com/photos/6b27fb00c106c762156ed6b6/master/pass/MixCollage-20-Dec-2026-10-57-AM-806.jpg",
-   "date": "2026-12-20T17:42:16.000Z"
   },
   {
    "topic": "Elettronica",
