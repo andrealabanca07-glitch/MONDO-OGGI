@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:21:35.807Z",
+ "updated": "2026-12-24T08:42:00.146Z",
  "items": [
   {
    "topic": "Storia",
@@ -10,7 +10,7 @@
    "summary": "La Libia diventa indipendente dall'Italia.",
    "detail": "La Libia diventa indipendente dall'Italia. — La Libia, ufficialmente Stato della Libia, è uno Stato del Nordafrica.",
    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Libya.svg/langit-960px-Flag_of_Libya.svg.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "date": "2026-12-24T01:21:18.487Z"
+   "date": "2026-12-24T08:41:57.590Z"
   },
   {
    "topic": "Storia",
@@ -21,18 +21,249 @@
    "summary": "Viene istituita la Borsa di Roma.",
    "detail": "Viene istituita la Borsa di Roma. — La Borsa valori di Roma è stata una delle dieci borse valori italiane attive fino al 1997, quando vennero unificate nella Borsa Italiana. Istituita a Roma il 24 dicembre 1802 dallo Stato Pontificio ed è quindi la terza Borsa italiana in ordine cronologico, dopo quella di Venezia e quella di Trieste.",
    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Tempio_di_Adriano_-_esterno.jpg/3840px-Tempio_di_Adriano_-_esterno.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "date": "2026-12-24T01:21:18.487Z"
+   "date": "2026-12-24T08:41:57.590Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/2026/12/23/festa-supercoppa-la-lazio-ci-aspetta-una-grande-stagione_ee29b7cd-32c7-4a24-8669-32df91459e95.html",
+   "title": "Festa Supercoppa, la Lazio: \"Ci aspetta una grande stagione\"",
+   "summary": "Duemila tifosi a Ponte Milvio nella notte, 400 ad accogliere la squadra a Fiumicino",
+   "detail": "Duemila tifosi a Ponte Milvio nella notte, 400 ad accogliere la squadra a Fiumicino",
+   "image": "",
+   "date": "2026-12-24T08:27:04.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/zelensky-la-tregua-sia-estesa-ininterrottamente-per-due-settimane_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html",
+   "title": "Zelensky: 'La tregua sia estesa ininterrottamente per due settimane'",
+   "summary": "Negoziatore ucraino: 'Attivato un meccanismo di monitoraggio per il rispetto del cessate il fuoco natalizio con la partecipazione di rappresentanti russi e ucraini'",
+   "detail": "Negoziatore ucraino: 'Attivato un meccanismo di monitoraggio per il rispetto del cessate il fuoco natalizio con la partecipazione di rappresentanti russi e ucraini'",
+   "image": "",
+   "date": "2026-12-24T08:27:01.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/23/supertennis-awards-cobolli-miglior-giocatore-il-roland-garros-mi-ha-cambiato-vita_88adddd8-cce6-4907-9ca3-7e206678fddb.html",
+   "title": "Da Cobolli a Berrettini, il tennis azzurro premia i suoi campioni",
+   "summary": "Consegnati a Roma i SuperTennis Awards 2026. Binaghi: 'Fortunato ad avere questi ragazzi'",
+   "detail": "Consegnati a Roma i SuperTennis Awards 2026. Binaghi: 'Fortunato ad avere questi ragazzi'",
+   "image": "",
+   "date": "2026-12-24T08:21:08.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/borsa-leuropa-apre-in-lieve-aumento-londra-03_227c186f-e1b8-41f7-8600-0855690ea2ad.html",
+   "title": "Borsa: l'Europa apre in lieve aumento, Londra +0,3%",
+   "summary": "Chiuse Milano e Francoforte, ferme anche le contrattazioni sui titoli di Stato",
+   "detail": "Chiuse Milano e Francoforte, ferme anche le contrattazioni sui titoli di Stato",
+   "image": "",
+   "date": "2026-12-24T08:12:08.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/toyota-nissan-contatti-per-unintesa-su-motori-e-tecnologia-ibrida_43b6a495-eb14-496f-8983-a5b6566b5dd8.html",
+   "title": "Toyota-Nissan, contatti per un'intesa su motori e tecnologia ibrida",
+   "summary": "Trattative su componenti e alleanza, Toyota non prevede quote",
+   "detail": "Trattative su componenti e alleanza, Toyota non prevede quote",
+   "image": "",
+   "date": "2026-12-24T08:04:02.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/imperial-valuta-di-accettare-offerta-altria-e-japan-tobacco-da-30-miliardi_20359b4f-e87e-4eb2-bfb6-a0342ffcd8f5.html",
+   "title": "Imperial valuta di accettare offerta Altria e Japan Tobacco da 30 miliardi",
+   "summary": "Dopo nuova proposta migliorativa",
+   "detail": "Dopo nuova proposta migliorativa",
+   "image": "",
+   "date": "2026-12-24T07:59:15.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/23/mentana-conduce-il-suo-ultimo-tgla7-fiero-della-nostra-liberta_0b002654-7187-41d2-a0d8-ae29a40aede4.html",
+   "title": "Mentana conduce il suo ultimo TgLa7: \"Fiero della nostra libertà\"",
+   "summary": "Il direttore saluta dopo 16 anni: \"Questo tg non ha avuto nessun servizio commissionato\"",
+   "detail": "Il direttore saluta dopo 16 anni: \"Questo tg non ha avuto nessun servizio commissionato\"",
+   "image": "",
+   "date": "2026-12-24T07:54:55.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+   "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+   "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+   "detail": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg",
+   "date": "2026-12-24T07:48:00.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/il-gas-parte-in-leggero-rialzo-03-a-667-euro-al-megawattora_1506327f-5ef3-45c0-9d78-e76f78fe348f.html",
+   "title": "Il gas parte in leggero rialzo (+0,3%) a 66,7 euro al Megawattora",
+   "summary": "Sul mercato di Amsterdam di riferimento per l'Europa",
+   "detail": "Sul mercato di Amsterdam di riferimento per l'Europa",
+   "image": "",
+   "date": "2026-12-24T07:44:02.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/euro-poco-mosso-sul-dollaro-a-10688_9b6de269-af87-446b-a50e-70aab97406d7.html",
+   "title": "Euro poco mosso sul dollaro a 1,0688",
+   "summary": "Sullo yen stabile a 173,01",
+   "detail": "Sullo yen stabile a 173,01",
+   "image": "",
+   "date": "2026-12-24T07:43:47.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/borsa-mercati-asiatici-in-lieve-crescita-tokyo-07_bfd544bf-7471-4bb8-8e34-6a5634d3dd56.html",
+   "title": "Borsa: mercati asiatici in lieve crescita, Tokyo +0,7%",
+   "summary": "In leggero rialzo i futures sui mercati europei che oggi apriranno",
+   "detail": "In leggero rialzo i futures sui mercati europei che oggi apriranno",
+   "image": "",
+   "date": "2026-12-24T07:38:13.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/essilorluxottica-acquisisce-il-gruppo-canadese-new-look-vision_be6a10ad-ec7e-496f-b6e2-5cd66e97b15f.html",
+   "title": "EssilorLuxottica acquisisce il gruppo canadese New Look Vision",
+   "summary": "Milleri, 'lo valorizzeremo anche con l'Ai nella pratica clinica e nei wearable'",
+   "detail": "Milleri, 'lo valorizzeremo anche con l'Ai nella pratica clinica e nei wearable'",
+   "image": "",
+   "date": "2026-12-24T07:36:18.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/prezzo-oro-in-calo-spot-scambiato-a-3.654-dollari-loncia_4970334c-935c-4804-94b8-f094cd34d979.html",
+   "title": "Prezzo oro in calo, Spot scambiato a 3.654 dollari l'oncia",
+   "summary": "Quotazione scende dello 0,80%",
+   "detail": "Quotazione scende dello 0,80%",
+   "image": "",
+   "date": "2026-12-24T07:18:11.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/prezzo-petrolio-ancora-in-calo-wti-a-8194-dollari_e0d2fd08-a094-4e05-b26b-fad5ee7b3b1a.html",
+   "title": "Prezzo petrolio ancora in calo, Wti a 81,94 dollari",
+   "summary": "Brent passa di mano sotto quota 90 dollari",
+   "detail": "Brent passa di mano sotto quota 90 dollari",
+   "image": "",
+   "date": "2026-12-24T07:12:52.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/23/merry-christmascene/",
+   "title": "Merry Christmascene!",
+   "summary": "Christmascene is what you get when chemists from the International Iberian Nanotechnology Laboratory (INL), in Portugal, Empa in Switzerland, TU Dresden, and the Max Planck Institute of…",
+   "detail": "Christmascene is what you get when chemists from the International Iberian Nanotechnology Laboratory (INL), in Portugal, Empa in Switzerland, TU Dresden, and the Max Planck Institute of Microstructure Physics in …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/christmasene.jpg",
+   "date": "2026-12-24T06:00:38.000Z"
+  },
+  {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "NASA",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+   "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+   "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a…",
+   "detail": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + […]",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg?w=864&h=1282&fit=clip",
+   "date": "2026-12-24T05:05:00.000Z"
   },
   {
    "topic": "Mondo",
    "type": "notizia",
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-   "title": "US-China trade truce extended by six months",
+   "title": "US and China agree to extend trade truce by six months",
    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
    "detail": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
-   "date": "2026-12-24T00:39:29.000Z"
+   "date": "2026-12-24T04:50:47.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+   "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+   "summary": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
+   "detail": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a281/live/d1aacf00-ff43-11f1-8330-bdc32ca227b5.jpg",
+   "date": "2026-12-24T04:06:39.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+   "title": "Peru landslide death toll jumps as rescue efforts continue",
+   "summary": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
+   "detail": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e401/live/e9c19830-ff3e-11f1-80f6-8de9d6d309d6.jpg",
+   "date": "2026-12-24T03:38:18.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+   "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+   "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
+   "detail": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/47d8/live/e3844df0-ff3e-11f1-80f6-8de9d6d309d6.jpg",
+   "date": "2026-12-24T03:20:17.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/23/how-animal-cells-encode-their-position-in-the-body/",
+   "title": "How Animal Cells Encode Their Position in the Body",
+   "summary": "During the development of an animal from a single cell into a conglomeration of many cell and tissue types, there are a number of mechanisms in play that orchestrate the …read more",
+   "detail": "During the development of an animal from a single cell into a conglomeration of many cell and tissue types, there are a number of mechanisms in play that orchestrate the …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/axolotl_mouse_fibroblast_transcription_factors_mcmann_et_al_nat_comm_2026.jpg",
+   "date": "2026-12-24T03:00:48.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+   "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+   "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+   "detail": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2669/live/f125ef90-ff39-11f1-8e7e-f1e5bb030fb5.jpg",
+   "date": "2026-12-24T01:46:12.000Z"
   },
   {
    "topic": "Elettronica",
@@ -53,19 +284,8 @@
    "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
    "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
    "detail": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1a33/live/2a8196d0-ff6d-11f1-857b-116d6e26972c.jpg",
    "date": "2026-12-23T23:54:02.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-   "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-   "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-   "detail": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f175/live/d9634b90-ff17-11f1-aebd-79a7a320d3e1.jpg",
-   "date": "2026-12-23T23:35:36.000Z"
   },
   {
    "topic": "Tecnologia",
@@ -148,45 +368,12 @@
    "topic": "Sport",
    "type": "notizia",
    "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/2026/12/23/festa-supercoppa-la-lazio-ci-aspetta-una-grande-stagione_ee29b7cd-32c7-4a24-8669-32df91459e95.html",
-   "title": "Festa Supercoppa, la Lazio: \"Ci aspetta una grande stagione\"",
-   "summary": "Duemila tifosi a Ponte Milvio nella notte, 400 ad accogliere la squadra a Fiumicino",
-   "detail": "Duemila tifosi a Ponte Milvio nella notte, 400 ad accogliere la squadra a Fiumicino",
-   "image": "",
-   "date": "2026-12-23T22:22:54.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/23/mentana-conduce-il-suo-ultimo-tgla7-fiero-della-nostra-liberta_0b002654-7187-41d2-a0d8-ae29a40aede4.html",
-   "title": "Mentana conduce il suo ultimo TgLa7: \"Fiero della nostra libertà\"",
-   "summary": "Il direttore saluta dopo 16 anni: \"Questo tg non ha avuto nessun servizio commissionato\"",
-   "detail": "Il direttore saluta dopo 16 anni: \"Questo tg non ha avuto nessun servizio commissionato\"",
-   "image": "",
-   "date": "2026-12-23T21:58:13.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
    "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/23/tensione-tra-la-fiorentina-ed-un-insoddisfatto-mastantuono_49baf676-c763-49dd-851e-0f2def9331d8.html",
    "title": "Tensione tra la Fiorentina ed un insoddisfatto Mastantuono",
    "summary": "L'argentino si è lamentato di ruolo e minutaggio, il suo futuro ora è incerto",
    "detail": "L'argentino si è lamentato di ruolo e minutaggio, il suo futuro ora è incerto",
    "image": "",
    "date": "2026-12-23T21:54:04.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/scatta-la-tregua-di-natale-di-48-ore.-prima-missili-e-sangue-in-ucraina.-il-papa-sente_82994d48-e6a9-429e-b652-5c7d024d4189.html",
-   "title": "Scatta la tregua di Natale di 48 ore. Prima, missili e sangue in Ucraina. Il Papa sente Zelensky",
-   "summary": "Almeno 19 morti, a Kiev colpita la sede della Croce Rossa. Helsinki abbatte un drone",
-   "detail": "Almeno 19 morti, a Kiev colpita la sede della Croce Rossa. Helsinki abbatte un drone",
-   "image": "",
-   "date": "2026-12-23T21:30:15.000Z"
   },
   {
    "topic": "Tecnologia",
@@ -222,22 +409,11 @@
    "date": "2026-12-23T20:56:10.000Z"
   },
   {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/23/supertennis-awards-cobolli-miglior-giocatore-il-roland-garros-mi-ha-cambiato-vita_88adddd8-cce6-4907-9ca3-7e206678fddb.html",
-   "title": "SuperTennis Awards: Cobolli miglior giocatore, 'il Roland Garros mi ha cambiato vita'",
-   "summary": "Assegnati a Roma i premi del tennis italiano per il 2026",
-   "detail": "Assegnati a Roma i premi del tennis italiano per il 2026",
-   "image": "",
-   "date": "2026-12-23T20:04:57.000Z"
-  },
-  {
    "topic": "Mondo",
    "type": "notizia",
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
-   "title": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
+   "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
    "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
    "detail": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4598/live/0e6a4550-feb4-11f1-9254-ef00a0bb8b1e.jpg",
@@ -301,13 +477,13 @@
   {
    "topic": "Mondo",
    "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-   "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-   "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-   "detail": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
-   "date": "2026-12-23T18:43:15.000Z"
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/23/da-misty-a-bird-a-jersey-boys-il-legame-di-eastwood-con-la-musica_16a7b64e-e7b6-49dd-999c-9dbf595ff9ee.html",
+   "title": "Da Misty a Bird a Jersey Boys, il legame di Eastwood con la musica",
+   "summary": "Appassionato di jazz, ha fondato l'etichetta discografica Malpaso Records",
+   "detail": "Appassionato di jazz, ha fondato l'etichetta discografica Malpaso Records",
+   "image": "",
+   "date": "2026-12-23T18:47:55.000Z"
   },
   {
    "topic": "Tecnologia",
@@ -319,17 +495,6 @@
    "detail": "Without good prompts, AI writes too many words too quickly.",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg",
    "date": "2026-12-23T18:30:32.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/canale_scienza/notizie/libri/2026/12/23/il-gatto-a-gravita-zero-storie-di-scienza-eccentrica-anche-quotidiana_d85627fa-74bf-4374-a061-604b1659d80f.html",
-   "title": "Il gatto a gravità zero, storie di scienza eccentrica anche quotidiana",
-   "summary": "Dai felini che cadono in piedi, al potassio poco radioattivo di una banana",
-   "detail": "Dai felini che cadono in piedi, al potassio poco radioattivo di una banana",
-   "image": "",
-   "date": "2026-12-23T18:10:22.000Z"
   },
   {
    "topic": "Elettronica",
@@ -365,39 +530,6 @@
    "date": "2026-12-23T17:50:51.000Z"
   },
   {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/23/il-decreto-bollette-e-legge-price-cap-al-gas-per-la-produzione-elettrica_11c0b634-e0df-4ef5-92a2-08c519c74f6e.html",
-   "title": "Il Decreto Bollette è legge, price cap al gas per la produzione elettrica",
-   "summary": "Pichetto Fratin, 'prosegue l'azione per ridurre il costo dell'energia'",
-   "detail": "Pichetto Fratin, 'prosegue l'azione per ridurre il costo dell'energia'",
-   "image": "",
-   "date": "2026-12-23T17:50:08.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/23/borsa-rialzo-pre-natalizio-a-milano-11-balzo-di-stellantis_5ac47af7-a305-4428-a2c3-ff8cc8751f6c.html",
-   "title": "Borsa: rialzo pre-natalizio a Milano (+1,1%), balzo di Stellantis",
-   "summary": "Bene Unipol, Fincantieri e Cucinelli, deboli Nexi ed Eni, realizzi su Bff",
-   "detail": "Bene Unipol, Fincantieri e Cucinelli, deboli Nexi ed Eni, realizzi su Bff",
-   "image": "",
-   "date": "2026-12-23T17:27:32.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/23/lo-spread-tra-btp-e-bund-tedeschi-chiude-in-rialzo-a-1062-punti_a620b815-ac3d-4254-b51f-e2954d787bcc.html",
-   "title": "Lo spread tra Btp e Bund tedeschi chiude in rialzo a 106,2 punti",
-   "summary": "Il rendimento annuo italiano guadagna 3,8 punti al 4,32%",
-   "detail": "Il rendimento annuo italiano guadagna 3,8 punti al 4,32%",
-   "image": "",
-   "date": "2026-12-23T17:26:47.000Z"
-  },
-  {
    "topic": "Tecnologia",
    "type": "notizia",
    "source": "Ars Technica",
@@ -418,17 +550,6 @@
    "detail": "Users can opt out of recommendations.",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2024/03/Roku-TV-1152x648.jpg",
    "date": "2026-12-23T17:20:38.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/23/cirio-il-futuro-di-mirafiori-sara-al-centro-del-tavolo-automotive-del-22-gennaio_87403dc8-6b60-487d-bab7-9d91ddc398c9.html",
-   "title": "Cirio, il futuro di Mirafiori sarà al centro del Tavolo Automotive del 22 gennaio",
-   "summary": "'Sito centrale in Italia e Ue, fondamentale che con il governo si affronti il rilancio'",
-   "detail": "'Sito centrale in Italia e Ue, fondamentale che con il governo si affronti il rilancio'",
-   "image": "",
-   "date": "2026-12-23T17:10:18.000Z"
   },
   {
    "topic": "Scienza",
@@ -453,17 +574,6 @@
    "date": "2026-12-23T17:07:13.000Z"
   },
   {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/23/asta-terna-per-accumuli-cip-si-aggiudica-contratti-per-12-gw-di-potenza_1df34799-de52-43f5-a2d7-2a32759f0860.html",
-   "title": "Asta Terna per accumuli, Cip si aggiudica contratti per 1,2 Gw di potenza",
-   "summary": "Per dieci progetti a batterie nel Nord Italia",
-   "detail": "Per dieci progetti a batterie nel Nord Italia",
-   "image": "",
-   "date": "2026-12-23T17:00:12.000Z"
-  },
-  {
    "topic": "Spazio",
    "type": "notizia",
    "source": "NASA",
@@ -486,28 +596,6 @@
    "date": "2026-12-23T16:56:28.000Z"
   },
   {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-   "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-   "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
-   "detail": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4382/live/facc99a0-fee3-11f1-9f6b-0f12987c0a22.jpg",
-   "date": "2026-12-23T16:54:36.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/23/borsa-leuropa-sale-in-chiusura-parigi-107-londra-097_3a52c9cd-e6ae-4ba0-b70c-76d942dc491f.html",
-   "title": "Borsa: l'Europa sale in chiusura, Parigi +1,07%, Londra +0,97%",
-   "summary": "In rialzo anche Francoforte (+1,41%) e Madrid (+0,95%)",
-   "detail": "In rialzo anche Francoforte (+1,41%) e Madrid (+0,95%)",
-   "image": "",
-   "date": "2026-12-23T16:48:41.000Z"
-  },
-  {
    "topic": "Arte e cultura",
    "type": "notizia",
    "source": "ANSA Cultura",
@@ -519,17 +607,6 @@
    "date": "2026-12-23T16:43:14.000Z"
   },
   {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/23/borsa-milano-chiude-in-rialzo-prima-del-natale-11_f3c7cdbd-7f4c-43fd-9c2c-2ffc54d0fe89.html",
-   "title": "Borsa: Milano chiude in rialzo prima del Natale, +1,1%",
-   "summary": "Indice Ftse Mib a quota 51.191 punti",
-   "detail": "Indice Ftse Mib a quota 51.191 punti",
-   "image": "",
-   "date": "2026-12-23T16:37:36.000Z"
-  },
-  {
    "topic": "Sport",
    "type": "notizia",
    "source": "ANSA Sport",
@@ -539,17 +616,6 @@
    "detail": "N.1 Figc: \"Servono misure, anche premiali, per aumentare il minutaggio\"",
    "image": "",
    "date": "2026-12-23T16:36:04.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/23/borsa-europa-positiva-nel-finale-insieme-a-wall-street-milano-115_e1853f2a-f9ad-4e15-b35e-65f3c81d0933.html",
-   "title": "Borsa: Europa positiva nel finale insieme a Wall Street, Milano +1,15%",
-   "summary": "Greggio e calo in gas dopo le rassicurazioni di Trump sull'Iran",
-   "detail": "Greggio e calo in gas dopo le rassicurazioni di Trump sull'Iran",
-   "image": "",
-   "date": "2026-12-23T16:33:42.000Z"
   },
   {
    "topic": "Sport",
@@ -632,22 +698,22 @@
    "topic": "Spazio",
    "type": "notizia",
    "source": "Space.com",
-   "url": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes",
-   "title": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
-   "summary": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
-   "detail": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
-   "image": "https://cdn.mos.cms.futurecdn.net/xuUxmfYCVq5KCaksUHAdVZ-1920-80.png",
+   "url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
+   "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
+   "summary": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
+   "detail": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
+   "image": "https://cdn.mos.cms.futurecdn.net/SAfYWBuNTLGuyAvxGc4HkF-1920-80.png",
    "date": "2026-12-23T16:00:00.000Z"
   },
   {
    "topic": "Spazio",
    "type": "notizia",
    "source": "Space.com",
-   "url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
-   "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
-   "summary": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
-   "detail": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
-   "image": "https://cdn.mos.cms.futurecdn.net/SAfYWBuNTLGuyAvxGc4HkF-1920-80.png",
+   "url": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes",
+   "title": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
+   "summary": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
+   "detail": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
+   "image": "https://cdn.mos.cms.futurecdn.net/xuUxmfYCVq5KCaksUHAdVZ-1920-80.png",
    "date": "2026-12-23T16:00:00.000Z"
   },
   {
@@ -673,15 +739,48 @@
    "date": "2026-12-23T15:53:02.000Z"
   },
   {
-   "topic": "Economia",
+   "topic": "Mondo",
    "type": "notizia",
-   "source": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/23/contratti-a-termine-fino-a-24-mesi-con-causale-individuale-arriva-la-proroga_71fcdb14-ada7-40e3-965d-87b84703721a.html",
-   "title": "Contratti a termine fino a 24 mesi con causale individuale, arriva la proroga",
-   "summary": "La stessa scadenza resta nei casi previsti dagli accordi collettivi",
-   "detail": "La stessa scadenza resta nei casi previsti dagli accordi collettivi",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/23/terminate-le-riprese-della-nuova-fiction-rai-annabella-abbondante_fa645272-2e88-40bb-ac51-561a856b6a28.html",
+   "title": "Terminate le riprese della nuova fiction Rai 'Annabella Abbondante'",
+   "summary": "Pappi Corsicato racconta una donna abbondantemente fuori posto",
+   "detail": "Pappi Corsicato racconta una donna abbondantemente fuori posto",
    "image": "",
-   "date": "2026-12-23T15:40:46.000Z"
+   "date": "2026-12-23T15:42:11.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/cultura/serietv/2026/12/21/le-feste-in-tv-da-ultimo-al-nuovo-harry-potter_125b719d-bd23-4585-bb2c-f1ae9ca3bd11.html",
+   "title": "Le feste in tv da Ultimo al nuovo Harry Potter",
+   "summary": "Su tv generaliste e piattaforme, tra gli altri, La Bibbia di Cazzullo e Emily in Paris",
+   "detail": "Su tv generaliste e piattaforme, tra gli altri, La Bibbia di Cazzullo e Emily in Paris",
+   "image": "",
+   "date": "2026-12-23T15:41:15.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/23/da-sting-ai-take-that-fresu-scofield-la-grande-estate-di-musica-per-roma_ca163db2-0c65-4a71-9a5d-dc985d178f8a.html",
+   "title": "Da Sting ai Take That, Fresu, Scofield, la grande estate di Musica per Roma",
+   "summary": "Star e nuovi eroi nei 40 concerti già annuncati per Summer Fest e Summertime",
+   "detail": "Star e nuovi eroi nei 40 concerti già annuncati per Summer Fest e Summertime",
+   "image": "",
+   "date": "2026-12-23T15:39:14.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/22/lestranea-di-strippoli-tra-i-20-migliori-film-internazionali-del-2026-per-variety_4f48db5f-36c9-458e-abed-28d6d807605f.html",
+   "title": "L'estranea di Strippoli tra i 20 migliori film internazionali del 2026 per Variety",
+   "summary": "In lista anche la coproduzione La Gradiva, con All of a sudden, La bola negra, Fatherland",
+   "detail": "In lista anche la coproduzione La Gradiva, con All of a sudden, La bola negra, Fatherland",
+   "image": "",
+   "date": "2026-12-23T15:35:59.000Z"
   },
   {
    "topic": "Tecnologia",
@@ -726,6 +825,17 @@
    "detail": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1415215556-1152x648.jpg",
    "date": "2026-12-23T15:30:14.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/23/il-gatto-a-gravita-zero-storie-di-scienza-eccentrica-anche-quotidiana_a079e44d-c765-4743-a00a-d481ed34cac3.html",
+   "title": "Il gatto a gravità zero, storie di scienza eccentrica anche quotidiana",
+   "summary": "Dai felini che cadono in piedi, al potassio poco radioattivo di una banana",
+   "detail": "Dai felini che cadono in piedi, al potassio poco radioattivo di una banana",
+   "image": "",
+   "date": "2026-12-23T15:29:42.000Z"
   },
   {
    "topic": "Economia",
@@ -838,9 +948,9 @@
    "date": "2026-12-23T12:45:00.000Z"
   },
   {
-   "topic": "Mondo",
+   "topic": "Economia",
    "type": "notizia",
-   "source": "BBC News",
+   "source": "BBC Business",
    "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
    "title": "Anthropic's internal AI agents could cheat safety controls, report says",
    "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
@@ -871,17 +981,6 @@
    "date": "2026-12-23T12:17:45.000Z"
   },
   {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/23/a-flying-whale-some-strings-attached/",
-   "title": "A Flying Whale, Some Strings Attached",
-   "summary": "We expect animatronics to be machines that normally fit on the workbench, or at least beside the bench, but [uzupan] created a slick, sinuous cetacean 3.5 meters long. It’s mostly …read more",
-   "detail": "We expect animatronics to be machines that normally fit on the workbench, or at least beside the bench, but [uzupan] created a slick, sinuous cetacean 3.5 meters long. It’s mostly …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/painted-whale.jpg",
-   "date": "2026-12-23T12:00:20.000Z"
-  },
-  {
    "topic": "Scienza",
    "type": "notizia",
    "source": "ScienceDaily",
@@ -891,28 +990,6 @@
    "detail": "An enhanced Mediterranean diet combined with moderate exercise and professional support reduced the risk of type 2 diabetes by 31% in a major six-year clinical trial. The findings highlight how relatively modest lifestyle changes could help combat a growing global health crisis.",
    "image": "",
    "date": "2026-12-23T11:51:31.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/canale_lifestyle/notizie/design_giardino/2026/11/19/con-le-stelle-di-natale-lo-spirito-natalizio-in-ogni-angolo-della-casa_5dbce877-82ed-4367-a9e7-a42e0c82bf42.html",
-   "title": "Con le stelle di Natale, lo spirito natalizio in ogni angolo della casa",
-   "summary": "Dalle decorazioni per l'albero agli addobbi il grande classico reinterpretato",
-   "detail": "Dalle decorazioni per l'albero agli addobbi il grande classico reinterpretato",
-   "image": "",
-   "date": "2026-12-23T11:18:21.000Z"
-  },
-  {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "Space.com",
-   "url": "https://www.space.com/stargazing/christmas-eve-supermoon-the-closest-full-moon-since-2018-rises-tonight-heres-what-to-expect",
-   "title": "Christmas Eve supermoon: The closest full moon since 2018 rises tonight! Here's what to expect",
-   "summary": "The December full moon rises tonight as a spectacular supermoon — aka the ultimate Christmas bauble.",
-   "detail": "The December full moon rises tonight as a spectacular supermoon — aka the ultimate Christmas bauble.",
-   "image": "https://cdn.mos.cms.futurecdn.net/JDy8p2TZz37VN6RAUKtib5-1920-80.jpg",
-   "date": "2026-12-23T11:00:00.000Z"
   },
   {
    "topic": "Spazio",
@@ -926,6 +1003,17 @@
    "date": "2026-12-23T11:00:00.000Z"
   },
   {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "Space.com",
+   "url": "https://www.space.com/stargazing/christmas-eve-supermoon-the-closest-full-moon-since-2018-rises-tonight-heres-what-to-expect",
+   "title": "Christmas Eve supermoon: The closest full moon since 2018 rises tonight! Here's what to expect",
+   "summary": "The December full moon rises tonight as a spectacular supermoon — aka the ultimate Christmas bauble.",
+   "detail": "The December full moon rises tonight as a spectacular supermoon — aka the ultimate Christmas bauble.",
+   "image": "https://cdn.mos.cms.futurecdn.net/JDy8p2TZz37VN6RAUKtib5-1920-80.jpg",
+   "date": "2026-12-23T11:00:00.000Z"
+  },
+  {
    "topic": "Economia",
    "type": "notizia",
    "source": "BBC Business",
@@ -935,61 +1023,6 @@
    "detail": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg",
    "date": "2026-12-23T09:57:01.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/canale_legalita_scuola/notizie/universita_degli_studi_di_padova/2026/12/22/docente-universita-di-padova-tra-le-top-cento-scienziate-del-mondo-rpt_ad7161c2-331d-4e1e-ad24-2c54e2f3a77a.html",
-   "title": "Docente Università di Padova tra le top cento scienziate del mondo",
-   "summary": "Pubblicato il ranking di Ad Scientific Index, l'Italia seconda",
-   "detail": "Pubblicato il ranking di Ad Scientific Index, l'Italia seconda",
-   "image": "",
-   "date": "2026-12-23T09:18:04.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/responsabilmente/notizie/accessibilita/2026/12/22/autismo-e-scuola-il-crea-sperimenta-menu-piu-sani-e-inclusivi_a0e896c5-589d-4bea-94a0-745525b038f7.html",
-   "title": "Autismo e scuola, il Crea sperimenta menù più sani e inclusivi",
-   "summary": "Studio pilota, segnali positivi nell'accettazione di pasti e nella socialità a tavola",
-   "detail": "Studio pilota, segnali positivi nell'accettazione di pasti e nella socialità a tavola",
-   "image": "",
-   "date": "2026-12-23T09:15:48.000Z"
-  },
-  {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/23/crashing-the-bird-feeder-party/",
-   "title": "Crashing the Bird Feeder Party",
-   "summary": "In an effort to supply birds with the most palatable selection of bird seeds, [Georg] wants to know the bird visitors to his house (translated). He adapted a 3D printed …read more",
-   "detail": "In an effort to supply birds with the most palatable selection of bird seeds, [Georg] wants to know the bird visitors to his house (translated). He adapted a 3D printed …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/birdfeeder.jpg",
-   "date": "2026-12-23T09:00:31.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/native/ansacom/2026/12/23/cigni-neri-nella-storia-le-crisi-che-hanno-sconvolto-i-mercati-e-i-possibili_88a63053-3e9c-4c2d-b691-fe3603ca3538.html",
-   "title": "Cigni neri nella storia: le crisi che hanno sconvolto i mercati e i possibili rischi del 2027",
-   "summary": "Cigni neri nella storia: le crisi che hanno sconvolto i mercati e i possibili rischi del 2027",
-   "detail": "Cigni neri nella storia: le crisi che hanno sconvolto i mercati e i possibili rischi del 2027",
-   "image": "",
-   "date": "2026-12-23T08:17:25.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-   "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-   "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
-   "detail": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/31b9/live/90489140-fe36-11f1-b462-6bbda1ac84cb.jpg",
-   "date": "2026-12-23T08:03:46.000Z"
   },
   {
    "topic": "Spazio",
@@ -1067,17 +1100,6 @@
    "detail": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space […]",
    "image": "https://images-assets.nasa.gov/image/NHQ20260401_admin_0013/NHQ20260401_admin_0013~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
    "date": "2026-12-22T20:29:55.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/22/sempre-piu-bot-online-le-macchine-allungano-sulluomo-con-il-60-del-traffico_be935129-260e-4712-8340-c4f51a841b0f.html",
-   "title": "Sempre più bot online, le macchine allungano sull'uomo con il 60% del traffico web",
-   "summary": "Ricerca Cloudflare, Google primo tra i bot verificati, crescono Meta e Anthropic",
-   "detail": "Ricerca Cloudflare, Google primo tra i bot verificati, crescono Meta e Anthropic",
-   "image": "",
-   "date": "2026-12-22T19:17:44.000Z"
   },
   {
    "topic": "Spazio",
@@ -1226,34 +1248,12 @@
    "topic": "Economia",
    "type": "notizia",
    "source": "BBC Business",
-   "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-   "title": "Roblox sued for 'empty promises' over child safety",
-   "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-   "detail": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg",
-   "date": "2026-12-22T11:56:42.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "BBC Business",
    "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
    "title": "UK government borrows less than expected in November",
    "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
    "detail": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c3d5/live/ffde8720-fdce-11f1-9d23-63936650c656.png",
    "date": "2026-12-22T10:32:49.000Z"
-  },
-  {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "NASA",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
-   "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
-   "summary": "APODScienceAPODAPOD: 2026 December 22 –…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or…",
-   "detail": "APODScienceAPODAPOD: 2026 December 22 –…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Stars Dance and Sing with Gaia Explanation: How do stars move across the sky? ESA’s Gaia […]",
-   "image": "",
-   "date": "2026-12-22T05:05:00.000Z"
   },
   {
    "topic": "Salute",
@@ -1496,17 +1496,6 @@
    "detail": "We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else. Without electricity, people cannot live comfortably or work the way they do now. That’s why Wei Jen Lee says he became a power engineer. Wei Jen Lee Employer University of Texas at Arlington Title Electrical engineering professor and department chair Member grade Life Fellow Alma maters National Taiwan University in Taipei; University of Texas, Arlington “You can have all the fancy stuff, but nothing can be done without power,” says Lee, an IEEE Life Fellow. He is an electrical engineering professor at the University of Texas at Arlington , where he chairs the EE department.…",
    "image": "https://spectrum.ieee.org/media-library/an-older-man-in-a-tuxedo-speaking-on-stage-behind-a-podium.jpg?id=68925172&width=980",
    "date": "2026-12-18T19:00:01.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/canale_lifestyle/notizie/moda/2026/12/17/le-emissioni-dellindustria-della-moda-hanno-superato-1-miliardo-di-tonnellate_f731d107-a073-47cf-9938-81bc7a3bc13c.html",
-   "title": "Le emissioni dell'industria della moda hanno superato 1 miliardo di tonnellate",
-   "summary": "Tra le cause l'aumento dei volumi produttivi per l'ultra fast fashion e la produzione di poliestere",
-   "detail": "Tra le cause l'aumento dei volumi produttivi per l'ultra fast fashion e la produzione di poliestere",
-   "image": "",
-   "date": "2026-12-18T18:55:35.000Z"
   },
   {
    "topic": "Natura",
