@@ -1,38 +1,115 @@
 {
- "updated": "2026-12-24T21:56:34.971Z",
+ "updated": "2026-12-25T02:25:35.114Z",
  "items": [
   {
    "topic": "Storia",
    "type": "curiosità",
    "source": "Wikipedia · Accadde oggi",
-   "url": "https://it.wikipedia.org/wiki/Libia",
-   "title": "1951: La Libia diventa indipendente dall'Italia.",
-   "summary": "La Libia diventa indipendente dall'Italia.",
-   "detail": "La Libia diventa indipendente dall'Italia. — La Libia, ufficialmente Stato della Libia, è uno Stato del Nordafrica.",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Libya.svg/langit-960px-Flag_of_Libya.svg.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "date": "2026-12-24T21:56:32.425Z"
+   "url": "https://it.wikipedia.org/wiki/Michail_Gorba%C4%8D%C3%ABv",
+   "title": "1991: Michail Gorbačëv rassegna le proprie dimissioni da presidente dell'Unione Sovietica.",
+   "summary": "Michail Gorbačëv rassegna le proprie dimissioni da presidente dell'Unione Sovietica.",
+   "detail": "Michail Gorbačëv rassegna le proprie dimissioni da presidente dell'Unione Sovietica. — Michail Sergeevič Gorbačëv, spesso traslitterato anche come Mikhail Gorbachev o Gorbaciov, è stato un politico sovietico, dal 1991 russo.",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/RIAN_archive_850809_General_Secretary_of_the_CPSU_CC_M._Gorbachev_%28crop%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "date": "2026-12-25T02:25:35.112Z"
   },
   {
    "topic": "Storia",
    "type": "curiosità",
    "source": "Wikipedia · Accadde oggi",
-   "url": "https://it.wikipedia.org/wiki/Borsa_di_Roma",
-   "title": "1802: Viene istituita la Borsa di Roma.",
-   "summary": "Viene istituita la Borsa di Roma.",
-   "detail": "Viene istituita la Borsa di Roma. — La Borsa valori di Roma è stata una delle dieci borse valori italiane attive fino al 1997, quando vennero unificate nella Borsa Italiana. Istituita a Roma il 24 dicembre 1802 dallo Stato Pontificio ed è quindi la terza Borsa italiana in ordine cronologico, dopo quella di Venezia e quella di Trieste.",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Tempio_di_Adriano_-_esterno.jpg/3840px-Tempio_di_Adriano_-_esterno.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "date": "2026-12-24T21:56:32.425Z"
+   "url": "https://it.wikipedia.org/wiki/Guglielmo_I_d'Inghilterra",
+   "title": "1066: Guglielmo il Conquistatore viene incoronato re d'Inghilterra nell'abbazia di Westminster…",
+   "summary": "Guglielmo il Conquistatore viene incoronato re d'Inghilterra nell'abbazia di Westminster a Londra.",
+   "detail": "Guglielmo il Conquistatore viene incoronato re d'Inghilterra nell'abbazia di Westminster a Londra. — Guglielmo il Conquistatore, conosciuto come Guglielmo I d'Inghilterra e Guglielmo II di Normandia, è stato un condottiero normanno, duca di Normandia dal 1035 e re d'Inghilterra dal 1066 fino alla sua morte.",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Bayeux_Tapestry_William.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "date": "2026-12-25T02:25:35.112Z"
   },
   {
    "topic": "Mondo",
    "type": "notizia",
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-   "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+   "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
    "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
    "detail": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
-   "date": "2026-12-24T21:22:33.000Z"
+   "date": "2026-12-25T01:21:15.000Z"
+  },
+  {
+   "topic": "Salute",
+   "type": "notizia",
+   "source": "BBC Health",
+   "url": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss",
+   "title": "What it's like to work the Christmas shift - by those on the NHS front line",
+   "summary": "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.",
+   "detail": "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/44d9/live/e3e56c70-fa2a-11f1-89f2-4ff09550d950.jpg",
+   "date": "2026-12-25T00:06:55.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/24/c-portify-usb-b-replacement-that-fits/",
+   "title": "C-Portify: USB-B Replacement That Fits",
+   "summary": "We probably all have a handful of devices sitting around with that old USB-B port on them. For a good while it was the de facto way to connect to …read more",
+   "detail": "We probably all have a handful of devices sitting around with that old USB-B port on them. For a good while it was the de facto way to connect to …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/montage_800x-banner.png",
+   "date": "2026-12-25T00:00:03.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+   "title": "Australian mainland set for first white Christmas in 20 years",
+   "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+   "detail": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/aa32/live/d2333ba0-ffc1-11f1-857b-116d6e26972c.png",
+   "date": "2026-12-24T23:45:25.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/vaticano/notizie/2026/12/24/il-papa-alla-messa-di-natale-a-san-pietro-servire-lumanita-dove-e-ferita_d41bd0d7-768b-43ea-b5c8-b65bdaea948d.html",
+   "title": "Il Papa alla messa di Natale a San Pietro: 'Servire l'umanità dove è ferita e umiliata'",
+   "summary": "Leone XIV a sorpresa sul sagrato saluta i fedeli: 'Benvenuti!'. In processione con lui anche 10 bambini da tutto il mondo",
+   "detail": "Leone XIV a sorpresa sul sagrato saluta i fedeli: 'Benvenuti!'. In processione con lui anche 10 bambini da tutto il mondo",
+   "image": "",
+   "date": "2026-12-24T23:07:00.000Z"
+  },
+  {
+   "topic": "Musica",
+   "type": "notizia",
+   "source": "Pitchfork",
+   "url": "https://pitchfork.com/story/the-blue-niles-robert-bell-dies-at-74/",
+   "title": "The Blue Nile’s Robert Bell Dies at 74",
+   "summary": "The band’s co-founder and multi-instrumentalist met Paul Buchanan and Paul Joseph “PJ” Moore at the University of Glasgow",
+   "detail": "The band’s co-founder and multi-instrumentalist met Paul Buchanan and Paul Joseph “PJ” Moore at the University of Glasgow",
+   "image": "https://media.pitchfork.com/photos/6b2abf94b2d54d934073450c/master/pass/GettyImages-1327644938.jpg",
+   "date": "2026-12-24T22:45:07.000Z"
+  },
+  {
+   "topic": "Musica",
+   "type": "notizia",
+   "source": "Pitchfork",
+   "url": "https://pitchfork.com/story/jungle-brothers-dj-sammy-b-dies-at-59/",
+   "title": "Jungle Brothers’ DJ Sammy B Dies at 59",
+   "summary": "The co-founder of the Native Tongues rap trio fused hip-hop, jazz, funk, and house into his unmistakable sound",
+   "detail": "The co-founder of the Native Tongues rap trio fused hip-hop, jazz, funk, and house into his unmistakable sound",
+   "image": "https://media.pitchfork.com/photos/6b2d97289593ca232e5e184d/master/pass/GettyImages-1574907169.jpg",
+   "date": "2026-12-24T22:31:32.000Z"
+  },
+  {
+   "topic": "Salute",
+   "type": "notizia",
+   "source": "BBC Health",
+   "url": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss",
+   "title": "Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
+   "summary": "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday.",
+   "detail": "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2e59/live/7802c5b0-ffe4-11f1-857b-116d6e26972c.jpg",
+   "date": "2026-12-24T22:28:24.000Z"
   },
   {
    "topic": "Economia",
@@ -101,11 +178,11 @@
    "date": "2026-12-24T19:30:28.000Z"
   },
   {
-   "topic": "Economia",
+   "topic": "Mondo",
    "type": "notizia",
-   "source": "BBC Business",
+   "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-   "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+   "title": "Demand for cash jumps in Canada after cyber-attack warning",
    "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
    "detail": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
@@ -330,17 +407,6 @@
    "detail": "Su YouTube e sui social le prime immagini dal set.",
    "image": "",
    "date": "2026-12-24T16:29:30.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/duplice-femminicidio-la-madre-ha-rivelato-dove-viveva-la-figlia_01f926d1-f7b8-4cd0-98f2-6f422c7bc0c2.html",
-   "title": "Duplice femminicidio, la madre ha rivelato dove viveva la figlia",
-   "summary": "La ragazza ripeteva: 'Voglio stare lontana da lui'. La moglie colpita con diverse coltellate a torace e addome. Settimana prossima sarà fissata l'autopsia",
-   "detail": "La ragazza ripeteva: 'Voglio stare lontana da lui'. La moglie colpita con diverse coltellate a torace e addome. Settimana prossima sarà fissata l'autopsia",
-   "image": "",
-   "date": "2026-12-24T16:09:29.000Z"
   },
   {
    "topic": "Spazio",
@@ -574,17 +640,6 @@
    "date": "2026-12-24T13:00:00.000Z"
   },
   {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-   "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-   "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-   "detail": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
-   "date": "2026-12-24T12:52:12.000Z"
-  },
-  {
    "topic": "Economia",
    "type": "notizia",
    "source": "ANSA Economia",
@@ -693,17 +748,6 @@
    "detail": "See gorgeous photos of the December full moon captured from around the world.",
    "image": "https://cdn.mos.cms.futurecdn.net/8HfYucM9oLaLUXWjjpacvT-1920-80.jpg",
    "date": "2026-12-24T11:30:37.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-   "title": "Australian mainland set for first white Christmas in 20 years",
-   "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-   "detail": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/aa32/live/d2333ba0-ffc1-11f1-857b-116d6e26972c.png",
-   "date": "2026-12-24T11:29:05.000Z"
   },
   {
    "topic": "Economia",
@@ -836,17 +880,6 @@
    "detail": "One of the worst elements of traditional FDM 3D printing are the supports. Of course, the best way to get rid of this issue is to design around it and …read more",
    "image": "https://hackaday.com/wp-content/uploads/2026/12/Perfectly-smooth-prints-without-supports-or-glue-1-49-screenshot-1.png",
    "date": "2026-12-24T09:00:07.000Z"
-  },
-  {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/23/merry-christmascene/",
-   "title": "Merry Christmascene!",
-   "summary": "Christmascene is what you get when chemists from the International Iberian Nanotechnology Laboratory (INL), in Portugal, Empa in Switzerland, TU Dresden, and the Max Planck Institute of…",
-   "detail": "Christmascene is what you get when chemists from the International Iberian Nanotechnology Laboratory (INL), in Portugal, Empa in Switzerland, TU Dresden, and the Max Planck Institute of Microstructure Physics in …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/christmasene.jpg",
-   "date": "2026-12-24T06:00:38.000Z"
   },
   {
    "topic": "Spazio",
@@ -1410,28 +1443,6 @@
    "date": "2026-12-21T15:00:02.000Z"
   },
   {
-   "topic": "Musica",
-   "type": "notizia",
-   "source": "Pitchfork",
-   "url": "https://pitchfork.com/story/fievel-is-glauque-break-up/",
-   "title": "Fievel Is Glauque Break Up",
-   "summary": "The jazz pop duo are “extraordinarily sorry to say our large vault of unpublished music cannot be released, at least for now,”",
-   "detail": "The jazz pop duo are “extraordinarily sorry to say our large vault of unpublished music cannot be released, at least for now,”",
-   "image": "https://media.pitchfork.com/photos/5c4791006250af5b8085cd2f/master/pass/GenericNewsImage-3.jpg",
-   "date": "2026-12-21T14:55:23.000Z"
-  },
-  {
-   "topic": "Musica",
-   "type": "notizia",
-   "source": "Pitchfork",
-   "url": "https://pitchfork.com/story/frankie-valli-dies-at-92/",
-   "title": "Frankie Valli Dies at 92",
-   "summary": "The vaulting Four Seasons singer behind “Sherry,” “Beggin’,” and countless more hits kept touring until last year",
-   "detail": "The vaulting Four Seasons singer behind “Sherry,” “Beggin’,” and countless more hits kept touring until last year",
-   "image": "https://media.pitchfork.com/photos/6b2931970473aa93512921ae/master/pass/frankie-valli.jpg",
-   "date": "2026-12-21T14:54:22.000Z"
-  },
-  {
    "topic": "Salute",
    "type": "notizia",
    "source": "BBC Health",
@@ -1573,28 +1584,6 @@
    "detail": "You won’t see Cupid, Prancer, Vixen or Rudolph, but you’ll find many more of the ungulates as they wander their Arctic homelands",
    "image": "https://th-thumbnailer.cdn-si-edu.com/Ll8BOPZdHk4qBqm1GlT-sM7HW5U=/420x240/filters:focal(1000x667:1001x668)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/d9/d7/d9d78b84-cd46-4b60-a2a2-be1f5f3b28b8/1_-__-ffd3cae7-5212-443c-a633-9090a841aaf8.jpg",
    "date": "2026-12-18T13:00:00.000Z"
-  },
-  {
-   "topic": "Salute",
-   "type": "notizia",
-   "source": "BBC Health",
-   "url": "https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&at_campaign=rss",
-   "title": "Girlfriend will help choose my new eyes, says blind BBC journalist after surgery",
-   "summary": "The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.",
-   "detail": "The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/fbd9/live/535a2530-fab4-11f1-911a-e113cdce18ed.jpg",
-   "date": "2026-12-18T10:22:03.000Z"
-  },
-  {
-   "topic": "Salute",
-   "type": "notizia",
-   "source": "BBC Health",
-   "url": "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o?at_medium=RSS&at_campaign=rss",
-   "title": "Flu warning ahead of Christmas parties",
-   "summary": "Flu is continuing to circulate at high levels in England ahead of the busy festive season which can often drive a second spike in infections, the NHS has warned.",
-   "detail": "Flu is continuing to circulate at high levels in England ahead of the busy festive season which can often drive a second spike in infections, the NHS has warned.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/97e5/live/99a79860-fa19-11f1-a380-ff5aea4ad335.jpg",
-   "date": "2026-12-17T13:38:04.000Z"
   },
   {
    "topic": "Storia",
