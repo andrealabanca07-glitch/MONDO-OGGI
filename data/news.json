@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:25:35.114Z",
+ "updated": "2026-12-25T10:16:06.124Z",
  "items": [
   {
    "topic": "Storia",
@@ -10,7 +10,7 @@
    "summary": "Michail Gorbačëv rassegna le proprie dimissioni da presidente dell'Unione Sovietica.",
    "detail": "Michail Gorbačëv rassegna le proprie dimissioni da presidente dell'Unione Sovietica. — Michail Sergeevič Gorbačëv, spesso traslitterato anche come Mikhail Gorbachev o Gorbaciov, è stato un politico sovietico, dal 1991 russo.",
    "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/RIAN_archive_850809_General_Secretary_of_the_CPSU_CC_M._Gorbachev_%28crop%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "date": "2026-12-25T02:25:35.112Z"
+   "date": "2026-12-25T10:15:52.856Z"
   },
   {
    "topic": "Storia",
@@ -21,18 +21,106 @@
    "summary": "Guglielmo il Conquistatore viene incoronato re d'Inghilterra nell'abbazia di Westminster a Londra.",
    "detail": "Guglielmo il Conquistatore viene incoronato re d'Inghilterra nell'abbazia di Westminster a Londra. — Guglielmo il Conquistatore, conosciuto come Guglielmo I d'Inghilterra e Guglielmo II di Normandia, è stato un condottiero normanno, duca di Normandia dal 1035 e re d'Inghilterra dal 1066 fino alla sua morte.",
    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Bayeux_Tapestry_William.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "date": "2026-12-25T02:25:35.112Z"
+   "date": "2026-12-25T10:15:52.856Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+   "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+   "detail": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
+   "date": "2026-12-25T09:57:25.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/vaticano/notizie/2026/12/25/il-papa-in-basilica-presiede-la-messa-di-natale-del-giorno_58e2e95f-65c4-4d2a-962b-619938cca9a3.html",
+   "title": "Il Papa in basilica, presiede la messa di Natale del giorno",
+   "summary": "Leone indossa la casula bianca simbolo di luce, gioia e redenzione",
+   "detail": "Leone indossa la casula bianca simbolo di luce, gioia e redenzione",
+   "image": "",
+   "date": "2026-12-25T09:29:16.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/25/experimental-demonstration-of-electron-photon-entanglement/",
+   "title": "Experimental Demonstration of Electron–Photon Entanglement",
+   "summary": "In the world of transmission electron microscopy (TEM) beams of electrons are used to image an ultra-thin sample, which allows said sample’s structures to be captured in incredible levels of …read…",
+   "detail": "In the world of transmission electron microscopy (TEM) beams of electrons are used to image an ultra-thin sample, which allows said sample’s structures to be captured in incredible levels of …read more",
+   "image": "",
+   "date": "2026-12-25T09:00:01.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/pechino-agli-usa-cessi-le-minacce-di-ricorso-alla-forza-contro-cuba_d446ca55-bd2a-48a6-87df-1375163d8fa2.html",
+   "title": "Pechino agli Usa: \"Cessino le minacce di ricorso alla forza contro Cuba\"",
+   "summary": "Dopo le affermazioni di Trump sull'eventualità di avviare operazioni militari",
+   "detail": "Dopo le affermazioni di Trump sull'eventualità di avviare operazioni militari",
+   "image": "",
+   "date": "2026-12-25T08:28:30.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/24/clamshell-ibook-g3-gets-display-upgrade/",
+   "title": "Clamshell iBook G3 Gets Display Upgrade",
+   "summary": "Believe it or not, there was a time when consumer electronics from different brands were distinct in design and capability. Unlike the “black rectangle” era we’re currently in, the 90s …read more",
+   "detail": "Believe it or not, there was a time when consumer electronics from different brands were distinct in design and capability. Unlike the “black rectangle” era we’re currently in, the 90s …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/ibook-xga-main.png",
+   "date": "2026-12-25T06:00:03.000Z"
+  },
+  {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "NASA",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+   "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+   "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a…",
+   "detail": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&h=627&fit=clip",
+   "date": "2026-12-25T05:05:00.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/24/extracting-time-from-broadcast-tv/",
+   "title": "Extracting Time From Broadcast TV",
+   "summary": "Clocks and time are so ubiquitous in society and human existence that we often take for granted the amount of effort that goes into coordinating a worldwide time standard. From …read more",
+   "detail": "Clocks and time are so ubiquitous in society and human existence that we often take for granted the amount of effort that goes into coordinating a worldwide time standard. From …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/tv-wall-featured.jpg",
+   "date": "2026-12-25T03:00:25.000Z"
   },
   {
    "topic": "Mondo",
    "type": "notizia",
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-   "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+   "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
    "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
    "detail": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
    "date": "2026-12-25T01:21:15.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+   "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+   "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+   "detail": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4f34/live/43824a60-ffe2-11f1-857b-116d6e26972c.png",
+   "date": "2026-12-25T00:22:28.000Z"
   },
   {
    "topic": "Salute",
@@ -55,28 +143,6 @@
    "detail": "We probably all have a handful of devices sitting around with that old USB-B port on them. For a good while it was the de facto way to connect to …read more",
    "image": "https://hackaday.com/wp-content/uploads/2026/12/montage_800x-banner.png",
    "date": "2026-12-25T00:00:03.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-   "title": "Australian mainland set for first white Christmas in 20 years",
-   "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-   "detail": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/aa32/live/d2333ba0-ffc1-11f1-857b-116d6e26972c.png",
-   "date": "2026-12-24T23:45:25.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/vaticano/notizie/2026/12/24/il-papa-alla-messa-di-natale-a-san-pietro-servire-lumanita-dove-e-ferita_d41bd0d7-768b-43ea-b5c8-b65bdaea948d.html",
-   "title": "Il Papa alla messa di Natale a San Pietro: 'Servire l'umanità dove è ferita e umiliata'",
-   "summary": "Leone XIV a sorpresa sul sagrato saluta i fedeli: 'Benvenuti!'. In processione con lui anche 10 bambini da tutto il mondo",
-   "detail": "Leone XIV a sorpresa sul sagrato saluta i fedeli: 'Benvenuti!'. In processione con lui anche 10 bambini da tutto il mondo",
-   "image": "",
-   "date": "2026-12-24T23:07:00.000Z"
   },
   {
    "topic": "Musica",
@@ -156,17 +222,6 @@
    "date": "2026-12-24T20:54:43.000Z"
   },
   {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/24/meloni-in-bosnia-in-visita-al-contingente-italiano_894160c6-6980-47aa-a4f8-ad8f0b42c060.html",
-   "title": "Meloni in Bosnia dai militari italiani: 'La pace si difende anche con la forza'",
-   "summary": "La premier in visita al contingente: 'Da più di 30 anni l'Italia protagonista della pace in Bosnia-Erzegovina'",
-   "detail": "La premier in visita al contingente: 'Da più di 30 anni l'Italia protagonista della pace in Bosnia-Erzegovina'",
-   "image": "",
-   "date": "2026-12-24T20:29:53.000Z"
-  },
-  {
    "topic": "Elettronica",
    "type": "notizia",
    "source": "Hackaday",
@@ -242,17 +297,6 @@
    "detail": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With some waves capable of reaching shore in less than 10 minutes, European coastal communities are taking major steps to prepare for a potentially devastating disaster.",
    "image": "",
    "date": "2026-12-24T17:40:53.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-   "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-   "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
-   "detail": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
-   "date": "2026-12-24T17:14:35.000Z"
   },
   {
    "topic": "Musica",
@@ -398,9 +442,9 @@
    "date": "2026-12-24T16:30:24.000Z"
   },
   {
-   "topic": "Arte e cultura",
+   "topic": "Mondo",
    "type": "notizia",
-   "source": "ANSA Cultura",
+   "source": "ANSA",
    "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/24/follemente-capitolo-ii-di-paolo-genovese-al-cinema-dal-25-febbraio_13b4b56b-257d-40fa-8855-7524750bcc1b.html",
    "title": "'FolleMente Capitolo II' di Paolo Genovese al cinema dal 25 febbraio",
    "summary": "Su YouTube e sui social le prime immagini dal set.",
@@ -464,17 +508,6 @@
    "date": "2026-12-24T15:24:19.000Z"
   },
   {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/24/this-week-in-security-holiday-family-security-litellm-octoprint-signal-proofs/",
-   "title": "This Week In Security: Holiday Family Security, LiteLLM, OctoPrint, Signal Proofs",
-   "summary": "It’s that time of year again for the evergreen content gimmick: statistically speaking, you’re probably about to be home with family, and sooner or later someone is going to hand …read more",
-   "detail": "It’s that time of year again for the evergreen content gimmick: statistically speaking, you’re probably about to be home with family, and sooner or later someone is going to hand …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg",
-   "date": "2026-12-24T15:00:25.000Z"
-  },
-  {
    "topic": "Tecnologia",
    "type": "notizia",
    "source": "Ars Technica",
@@ -519,9 +552,9 @@
    "date": "2026-12-24T14:22:48.000Z"
   },
   {
-   "topic": "Arte e cultura",
+   "topic": "Mondo",
    "type": "notizia",
-   "source": "ANSA Cultura",
+   "source": "ANSA",
    "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/24/roberto-vecchioni-torna-a-teatro-dal-18-marzo-in-tour_68f3cc57-b9e0-4dc2-a3bb-3b1411a3d5a0.html",
    "title": "Roberto Vecchioni torna a teatro, dal 18 marzo in tour",
    "summary": "Il via da Modena, al centro il sogno come atto di resistenza, desiderio e condivisione",
@@ -695,17 +728,6 @@
    "date": "2026-12-24T12:08:05.000Z"
   },
   {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/24/the-voyager-1-spacecraft-returns-science-data-again/",
-   "title": "The Voyager 1 Spacecraft Returns Science Data Again",
-   "summary": "On November 14 of this year the Voyager 1 spacecraft abruptly ceased sending science and engineering data, leaving only the carrier signal as the sole sign that the spacecraft was still …read more",
-   "detail": "On November 14 of this year the Voyager 1 spacecraft abruptly ceased sending science and engineering data, leaving only the carrier signal as the sole sign that the spacecraft was still …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2022/05/voyager-featured.jpg",
-   "date": "2026-12-24T12:00:43.000Z"
-  },
-  {
    "topic": "Tecnologia",
    "type": "notizia",
    "source": "Ars Technica",
@@ -794,6 +816,17 @@
    "date": "2026-12-24T10:45:21.000Z"
   },
   {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/24/anthropic-introdurra-restrizioni-nella-ricerca-con-lintelligenza-artificiale_590a4061-8487-4376-92c8-c5ad12560593.html",
+   "title": "Anthropic introdurrà restrizioni nella ricerca con l'intelligenza artificiale",
+   "summary": "A partire dalla prossima versione del suo modello Opus",
+   "detail": "A partire dalla prossima versione del suo modello Opus",
+   "image": "",
+   "date": "2026-12-24T10:43:46.000Z"
+  },
+  {
    "topic": "Scienza",
    "type": "notizia",
    "source": "ScienceDaily",
@@ -852,34 +885,12 @@
    "topic": "Mondo",
    "type": "notizia",
    "source": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/24/tennis-sinner-buon-natale-a-tutti-ci-vediamo-in-campo-nel-2027_ed9a391c-fc7a-4062-b4cc-a75ba695d1b8.html",
-   "title": "Tennis, Sinner: 'Buon Natale a tutti, ci vediamo in campo nel 2027'",
-   "summary": "L'altoatesino trascorrerà le feste a Sesto Pusteria con la famiglia",
-   "detail": "L'altoatesino trascorrerà le feste a Sesto Pusteria con la famiglia",
-   "image": "",
-   "date": "2026-12-24T09:44:44.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
    "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/24/natale-con-la-superluna-piu-grandee-spettacolare-dal-2018-_864a169c-6a7d-478c-a436-81b1a8a02b30.html",
    "title": "Natale con la Superluna più spettacolare dal 2018",
    "summary": "Alle ore 02:28 del 24 dicembre la Luna piena alla distanza minima",
    "detail": "Alle ore 02:28 del 24 dicembre la Luna piena alla distanza minima",
    "image": "",
    "date": "2026-12-24T09:02:11.000Z"
-  },
-  {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/24/fixture-based-3d-printing-for-no-supports/",
-   "title": "Fixture Based 3D Printing for No Supports",
-   "summary": "One of the worst elements of traditional FDM 3D printing are the supports. Of course, the best way to get rid of this issue is to design around it and …read more",
-   "detail": "One of the worst elements of traditional FDM 3D printing are the supports. Of course, the best way to get rid of this issue is to design around it and …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/Perfectly-smooth-prints-without-supports-or-glue-1-49-screenshot-1.png",
-   "date": "2026-12-24T09:00:07.000Z"
   },
   {
    "topic": "Spazio",
@@ -1072,17 +1083,6 @@
    "topic": "Mondo",
    "type": "notizia",
    "source": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/23/terminate-le-riprese-della-nuova-fiction-rai-annabella-abbondante_fa645272-2e88-40bb-ac51-561a856b6a28.html",
-   "title": "Terminate le riprese della nuova fiction Rai 'Annabella Abbondante'",
-   "summary": "Pappi Corsicato racconta una donna abbondantemente fuori posto",
-   "detail": "Pappi Corsicato racconta una donna abbondantemente fuori posto",
-   "image": "",
-   "date": "2026-12-23T15:42:11.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
    "url": "https://www.ansa.it/sito/notizie/cultura/serietv/2026/12/21/le-feste-in-tv-da-ultimo-al-nuovo-harry-potter_125b719d-bd23-4585-bb2c-f1ae9ca3bd11.html",
    "title": "Le feste in tv da Ultimo al nuovo Harry Potter",
    "summary": "Su tv generaliste e piattaforme, tra gli altri, La Bibbia di Cazzullo e Emily in Paris",
@@ -1094,23 +1094,12 @@
    "topic": "Mondo",
    "type": "notizia",
    "source": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/23/da-sting-ai-take-that-fresu-scofield-la-grande-estate-di-musica-per-roma_ca163db2-0c65-4a71-9a5d-dc985d178f8a.html",
-   "title": "Da Sting ai Take That, Fresu, Scofield, la grande estate di Musica per Roma",
-   "summary": "Star e nuovi eroi nei 40 concerti già annuncati per Summer Fest e Summertime",
-   "detail": "Star e nuovi eroi nei 40 concerti già annuncati per Summer Fest e Summertime",
+   "url": "https://www.ansa.it/canale_viaggi/regione/umbria/2026/12/23/otto-appuntamenti-a-greccio-dove-nacque-il-primo-presepe-del-mondo_090104e0-5dd2-4e76-923d-23c79ddd7e24.html",
+   "title": "Otto appuntamenti a Greccio, dove nacque il primo presepe del mondo",
+   "summary": "Nel Natale degli 800 anni di San Francesco torna la storia che ha cambiato il Natale",
+   "detail": "Nel Natale degli 800 anni di San Francesco torna la storia che ha cambiato il Natale",
    "image": "",
-   "date": "2026-12-23T15:39:14.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/22/lestranea-di-strippoli-tra-i-20-migliori-film-internazionali-del-2026-per-variety_4f48db5f-36c9-458e-abed-28d6d807605f.html",
-   "title": "L'estranea di Strippoli tra i 20 migliori film internazionali del 2026 per Variety",
-   "summary": "In lista anche la coproduzione La Gradiva, con All of a sudden, La bola negra, Fatherland",
-   "detail": "In lista anche la coproduzione La Gradiva, con All of a sudden, La bola negra, Fatherland",
-   "image": "",
-   "date": "2026-12-23T15:35:59.000Z"
+   "date": "2026-12-23T15:18:32.000Z"
   },
   {
    "topic": "Economia",
@@ -1254,17 +1243,6 @@
    "detail": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown […]",
    "image": "https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
    "date": "2026-12-22T21:57:06.000Z"
-  },
-  {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "NASA",
-   "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
-   "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-   "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This…",
-   "detail": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space […]",
-   "image": "https://images-assets.nasa.gov/image/NHQ20260401_admin_0013/NHQ20260401_admin_0013~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
-   "date": "2026-12-22T20:29:55.000Z"
   },
   {
    "topic": "Scienza",
