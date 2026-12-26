@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:54:19.291Z",
+ "updated": "2026-12-26T09:44:13.903Z",
  "items": [
   {
    "topic": "Storia",
@@ -10,7 +10,7 @@
    "summary": "Uno tsunami sconvolge una vastissima area dell'Asia, con ripercussioni in Africa e Australia, causando almeno 230.000 vittime.",
    "detail": "Uno tsunami sconvolge una vastissima area dell'Asia, con ripercussioni in Africa e Australia, causando almeno 230.000 vittime. — Il maremoto dell'Oceano Indiano e della placca indo-asiatica del 26 dicembre 2004 è stato uno dei più catastrofici disastri naturali dell'epoca contemporanea, con il suo bilancio di 230.210 morti.",
    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/2004-tsunami.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "date": "2026-12-26T02:54:18.155Z"
+   "date": "2026-12-26T09:43:54.867Z"
   },
   {
    "topic": "Storia",
@@ -21,40 +21,216 @@
    "summary": "La Norma di Vincenzo Bellini debutta al Teatro alla Scala di Milano.",
    "detail": "La Norma di Vincenzo Bellini debutta al Teatro alla Scala di Milano. — Norma è un'opera lirica in due atti di Vincenzo Bellini su libretto di Felice Romani, tratto dalla tragedia Norma, ou L'infanticide di Alexandre Soumet (1786-1845).",
    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Norma_frontespizio_libretto.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "date": "2026-12-26T02:54:18.155Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/kiev-raid-russo-in-zaporizhzhia-nonostante-le-tregua-una-donna-uccisa_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html",
-   "title": "Conclusa la tregua in Ucraina, Kiev sotto attacco",
-   "summary": "Nella capitale colpita una infrastruttura, donna morta a Zaporizhzhia",
-   "detail": "Nella capitale colpita una infrastruttura, donna morta a Zaporizhzhia",
-   "image": "",
-   "date": "2026-12-26T02:51:38.000Z"
+   "date": "2026-12-26T09:43:54.867Z"
   },
   {
    "topic": "Mondo",
    "type": "notizia",
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-   "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
-   "detail": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
-   "date": "2026-12-26T02:03:46.000Z"
+   "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+   "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+   "detail": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
+   "date": "2026-12-26T09:35:19.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/26/tennis-the-six-sabalenka-rimonta-rybakina-e-va-in-finale_c1a5a915-800c-4a63-8a11-dcb5766e5b24.html",
+   "title": "Tennis: The Six, Sabalenka rimonta Rybakina e va in finale",
+   "summary": "Il montepremi annunciato è di 1,1 milioni di dollari",
+   "detail": "Il montepremi annunciato è di 1,1 milioni di dollari",
+   "image": "",
+   "date": "2026-12-26T09:33:12.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/26/cgia-meno-imprese-in-sofferenza-ma-il-problema-usura-non-e-superato_86cbe7d4-6ba9-44f8-a4be-e4b242869689.html",
+   "title": "Cgia, meno imprese in sofferenza ma il problema usura non è superato",
+   "summary": "A giugno oltre 115mila, +5,3% rispetto al 2025. Crescono i prestiti bancari",
+   "detail": "A giugno oltre 115mila, +5,3% rispetto al 2025. Crescono i prestiti bancari",
+   "image": "",
+   "date": "2026-12-26T09:31:05.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/juve-per-milik-vacanze-di-natale-a-dubai_a0eb5d6c-f410-42b6-ba52-1c7ad7a0d094.html",
+   "title": "Juve, per Milik vacanze di Natale a Dubai",
+   "summary": "Il polacco ha postato una foto in costume e con cappello da Babbo Natale",
+   "detail": "Il polacco ha postato una foto in costume e con cappello da Babbo Natale",
+   "image": "",
+   "date": "2026-12-26T09:20:11.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/25/atletica-morto-a-28-anni-il-velocista-sudafricano-clarence-munyai_31e90d2a-37ce-4542-9d73-784736b4f4a8.html",
+   "title": "Atletica: morto a 28 anni il velocista sudafricano Clarence Munyai",
+   "summary": "Prese parte anche ai Giochi olimpici del 2016 e del 2021",
+   "detail": "Prese parte anche ai Giochi olimpici del 2016 e del 2021",
+   "image": "",
+   "date": "2026-12-26T09:13:06.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/25/nba-san-antonio-sbanca-new-york-con-41-punti-wembanyama_d324ddb8-7b46-4b95-9b8d-572e7edbecd6.html",
+   "title": "Nba, San Antonio sbanca New York con 41 punti Wembanyama",
+   "summary": "Ai campioni in carica non bastano i 32 punti di Jalen Brunson",
+   "detail": "Ai campioni in carica non bastano i 32 punti di Jalen Brunson",
+   "image": "",
+   "date": "2026-12-26T09:12:29.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/25/bonucci-rifiuta-la-panchina-del-lecce-e-resta-in-nazionale_683a4c83-36b8-44df-b6cd-b0b20ae5f2b7.html",
+   "title": "Bonucci rifiuta la panchina del Lecce e resta in Nazionale",
+   "summary": "L'ex Juve ha deciso di proseguire il lavoro in azzurro come assistente del ct Mancini",
+   "detail": "L'ex Juve ha deciso di proseguire il lavoro in azzurro come assistente del ct Mancini",
+   "image": "",
+   "date": "2026-12-26T09:12:23.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/25/pugilatoterribile-ko-per-jake-paul-pugile-youtuber-steso-da-doumbe-al-sesto-round_7737ade7-0ed5-4c70-b223-4abac473ffbc.html",
+   "title": "Pugilato: terribile ko per Jake Paul, pugile youtuber steso da Doumbé al sesto round",
+   "summary": "Per il 29enne americano si tratta della seconda sconfitta consecutiva",
+   "detail": "Per il 29enne americano si tratta della seconda sconfitta consecutiva",
+   "image": "",
+   "date": "2026-12-26T09:11:34.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals/",
+   "title": "Investigating the Purpose of Vertical Pupils in Nocturnal Mammals",
+   "summary": "Although the pupil is often glossed over when considering eyes in animal species, it forms a crucial aspect of its functioning. In particular its shape would seem to be an …read more",
+   "detail": "Although the pupil is often glossed over when considering eyes in animal species, it forms a crucial aspect of its functioning. In particular its shape would seem to be an …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png",
+   "date": "2026-12-26T09:00:32.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/26/confcooperative-cibo-o-vestiti-quasi-un-italiano-su-due-ricicla-i-regali_342262c5-cc85-4c1e-ac10-9ea3a2b8a5fe.html",
+   "title": "Confcooperative, cibo o vestiti, quasi un italiano su due ricicla i regali",
+   "summary": "Una 'contro spesa' da 3,6 miliardi di euro",
+   "detail": "Una 'contro spesa' da 3,6 miliardi di euro",
+   "image": "",
+   "date": "2026-12-26T08:41:45.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+   "detail": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+   "date": "2026-12-26T08:34:20.000Z"
   },
   {
    "topic": "Mondo",
    "type": "notizia",
    "source": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/stubb-il-drone-abbattuto-la-notte-del-23-dicembre-era-un-missile-russo_ea1dbc12-445c-4a59-8fcf-7fe7288209f2.html",
-   "title": "Helsinki, 'Aereo militare russo sospettato di aver violato il nostro spazio aereo\"",
-   "summary": "Presidente Stubb: 'Era un missile di Mosca l'oggetto abbattuto la notte del 23 dicembre'. Nato: 'Ennesimo pericoloso incidente'",
-   "detail": "Presidente Stubb: 'Era un missile di Mosca l'oggetto abbattuto la notte del 23 dicembre'. Nato: 'Ennesimo pericoloso incidente'",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/padre-madre-e-figlio-di-8-anni-morti-intossicati-nel-cagliaritano_8839a765-3e80-47c6-a22e-9856f0753d61.html",
+   "title": "Padre, madre e figlio di 8 anni morti intossicati nel Cagliaritano",
+   "summary": "Incendio divampato nella loro abitazione. Tragedia nella notte a Maracalagonis",
+   "detail": "Incendio divampato nella loro abitazione. Tragedia nella notte a Maracalagonis",
    "image": "",
-   "date": "2026-12-26T00:12:04.000Z"
+   "date": "2026-12-26T07:45:00.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+   "title": "Al Jazeera network banned from operating in Pakistan",
+   "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+   "detail": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6144/live/3b3918f0-00f2-11f2-90a9-3de1c2e05833.jpg",
+   "date": "2026-12-26T07:05:51.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/conclusa-la-tregua-di-natale-tra-la-russia-e-lucraina-bombardata-kiev_d9c22943-32d4-4e66-8aa3-a6e06fd9b38d.html",
+   "title": "Conclusa la tregua di Natale tra la Russia e l'Ucraina, bombardata Kiev",
+   "summary": "Metà della capitale è senz'acqua a seguito degli attacchi. Nella regione di Zaporizhzhia una donna uccisa in un attacco",
+   "detail": "Metà della capitale è senz'acqua a seguito degli attacchi. Nella regione di Zaporizhzhia una donna uccisa in un attacco",
+   "image": "",
+   "date": "2026-12-26T06:28:42.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/",
+   "title": "Sunset Vibes with a Camper Van Night Light",
+   "summary": "We love projects that incorporate 3D printing, addressable LEDs, microcontrollers and are open-source. [Sentouka008] has created a beautiful project that is “farming aura” as the cool kids might say.…",
+   "detail": "We love projects that incorporate 3D printing, addressable LEDs, microcontrollers and are open-source. [Sentouka008] has created a beautiful project that is “farming aura” as the cool kids might say. This …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg",
+   "date": "2026-12-26T06:00:00.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+   "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+   "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+   "detail": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e610/live/1228ab80-00e6-11f2-9620-f7e23a01e4fb.png",
+   "date": "2026-12-26T05:23:39.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+   "title": "Japan's defence minister admits communication failures over soldier's death",
+   "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+   "detail": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5af8/live/7bf06a30-010e-11f2-854d-b36a61839c45.jpg",
+   "date": "2026-12-26T05:10:00.000Z"
+  },
+  {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "NASA",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+   "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+   "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a…",
+   "detail": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by […]",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=1920&h=1542&fit=clip",
+   "date": "2026-12-26T05:05:00.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/",
+   "title": "WeAreAllScrewed Is the Fallout Simulator You Wish We Didn’t Need",
+   "summary": "Have you ever wondered what would happen if a nuke went off near you? The math behind calculating the blast damage and fallout is pretty trivial for modern hardware, to …read more",
+   "detail": "Have you ever wondered what would happen if a nuke went off near you? The math behind calculating the blast damage and fallout is pretty trivial for modern hardware, to …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png",
+   "date": "2026-12-26T03:00:00.000Z"
   },
   {
    "topic": "Elettronica",
@@ -93,17 +269,6 @@
    "topic": "Sport",
    "type": "notizia",
    "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/25/nba-san-antonio-sbanca-new-york-con-41-punti-wembanyama_d324ddb8-7b46-4b95-9b8d-572e7edbecd6.html",
-   "title": "Nba, San Antonio sbanca New York con 41 punti Wembanyama",
-   "summary": "Ai campioni in carica non bastano i 32 punti di Jalen Brunson",
-   "detail": "Ai campioni in carica non bastano i 32 punti di Jalen Brunson",
-   "image": "",
-   "date": "2026-12-25T20:36:40.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
    "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/25/laugurio-di-galliani-alle-nazionali-azzurre-tranquilli-torniamo-nel-2027_f8bae0e8-eb44-4146-a53d-5f1f0ee5e8b7.html",
    "title": "L'augurio di Galliani alle Nazionali azzurre 'tranquilli torniamo nel 2027'",
    "summary": "Post motivazionale su Instagram nuovo presidente Figc indirizzato anche a Mancini e Soncin",
@@ -123,17 +288,6 @@
    "date": "2026-12-25T19:26:38.000Z"
   },
   {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/25/bonucci-rifiuta-la-panchina-del-lecce-e-resta-in-nazionale_683a4c83-36b8-44df-b6cd-b0b20ae5f2b7.html",
-   "title": "Bonucci rifiuta la panchina del Lecce e resta in Nazionale",
-   "summary": "L'ex Juve ha deciso di proseguire il lavoro in azzurro come assistente del ct Mancini",
-   "detail": "L'ex Juve ha deciso di proseguire il lavoro in azzurro come assistente del ct Mancini",
-   "image": "",
-   "date": "2026-12-25T18:21:40.000Z"
-  },
-  {
    "topic": "Elettronica",
    "type": "notizia",
    "source": "Hackaday",
@@ -145,26 +299,15 @@
    "date": "2026-12-25T18:00:25.000Z"
   },
   {
-   "topic": "Sport",
+   "topic": "Mondo",
    "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/25/atletica-morto-a-28-anni-il-velocista-sudafricano-clarence-munyai_31e90d2a-37ce-4542-9d73-784736b4f4a8.html",
-   "title": "Atletica: morto a 28 anni il velocista sudafricano Clarence Munyai",
-   "summary": "Prese parte anche ai Giochi olimpici del 2016 e del 2021",
-   "detail": "Prese parte anche ai Giochi olimpici del 2016 e del 2021",
-   "image": "",
-   "date": "2026-12-25T17:46:17.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/25/pugilatoterribile-ko-per-jake-paul-pugile-youtuber-steso-da-doumbe-al-sesto-round_7737ade7-0ed5-4c70-b223-4abac473ffbc.html",
-   "title": "Pugilato:terribile ko per Jake Paul, pugile youtuber steso da Doumbé al sesto round",
-   "summary": "Per il 29enne americano si tratta della seconda sconfitta consecutiva",
-   "detail": "Per il 29enne americano si tratta della seconda sconfitta consecutiva",
-   "image": "",
-   "date": "2026-12-25T17:34:53.000Z"
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+   "title": "Harry Potter fans and critics give their verdicts on new TV show",
+   "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
+   "detail": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/cebf/live/81b30830-00f8-11f2-83aa-1be806eb3ef7.jpg",
+   "date": "2026-12-25T17:42:42.000Z"
   },
   {
    "topic": "Economia",
@@ -187,17 +330,6 @@
    "detail": "Nel Natale degli 800 anni di San Francesco torna la storia che ha cambiato il Natale",
    "image": "",
    "date": "2026-12-25T17:18:58.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/25/calcio-marotta-sul-rinnovo-di-calhanoglu-vogliamo-proseguire-con-lui_4ba018b2-2b71-42b9-b917-1d0b1e656fa6.html",
-   "title": "Inter, Marotta: 'Non possiamo subire così tanti gol'",
-   "summary": "N.1 Inter: \"Scaroni ha disatteso un accordo. Presidenza Figc? Non mi interessa\"",
-   "detail": "N.1 Inter: \"Scaroni ha disatteso un accordo. Presidenza Figc? Non mi interessa\"",
-   "image": "",
-   "date": "2026-12-25T17:09:03.000Z"
   },
   {
    "topic": "Arte e cultura",
@@ -266,17 +398,6 @@
    "date": "2026-12-25T16:49:49.000Z"
   },
   {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-   "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-   "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
-   "detail": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg",
-   "date": "2026-12-25T16:09:00.000Z"
-  },
-  {
    "topic": "Spazio",
    "type": "notizia",
    "source": "Space.com",
@@ -321,17 +442,6 @@
    "date": "2026-12-25T15:00:49.000Z"
   },
   {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/25/stessa-fermata-auguri-di-natale-della-serie-b-femminile-diventano-un-cortometraggio_0efba526-f792-4dcf-a8a5-f6ad84411611.html",
-   "title": "'Stessa Fermata', auguri di Natale della Serie B Femminile diventano un cortometraggio",
-   "summary": "Storia due avversarie che alla fermata d'un autobus si confidano su sacrifici e passione",
-   "detail": "Storia due avversarie che alla fermata d'un autobus si confidano su sacrifici e passione",
-   "image": "",
-   "date": "2026-12-25T14:44:21.000Z"
-  },
-  {
    "topic": "Mondo",
    "type": "notizia",
    "source": "BBC News",
@@ -365,17 +475,6 @@
    "date": "2026-12-25T12:47:29.000Z"
   },
   {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/25/mass-ively-skeumorphic-interface-makes-digital-music-fun-again/",
-   "title": "MASS-ively Skeumorphic Interface Makes Digital Music Fun Again",
-   "summary": "There’s been an uptick in nostalgia for physical media lately, but what do you do if you already digitized and dumped all your old CDs years ago? If you miss …read more",
-   "detail": "There’s been an uptick in nostalgia for physical media lately, but what do you do if you already digitized and dumped all your old CDs years ago? If you miss …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/mass_feat.jpg",
-   "date": "2026-12-25T12:00:48.000Z"
-  },
-  {
    "topic": "Tecnologia",
    "type": "notizia",
    "source": "Ars Technica",
@@ -387,28 +486,6 @@
    "date": "2026-12-25T11:00:28.000Z"
   },
   {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/25/experimental-demonstration-of-electron-photon-entanglement/",
-   "title": "Experimental Demonstration of Electron–Photon Entanglement",
-   "summary": "In the world of transmission electron microscopy (TEM) beams of electrons are used to image an ultra-thin sample, which allows said sample’s structures to be captured in incredible levels of …read…",
-   "detail": "In the world of transmission electron microscopy (TEM) beams of electrons are used to image an ultra-thin sample, which allows said sample’s structures to be captured in incredible levels of …read more",
-   "image": "",
-   "date": "2026-12-25T09:00:01.000Z"
-  },
-  {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/24/clamshell-ibook-g3-gets-display-upgrade/",
-   "title": "Clamshell iBook G3 Gets Display Upgrade",
-   "summary": "Believe it or not, there was a time when consumer electronics from different brands were distinct in design and capability. Unlike the “black rectangle” era we’re currently in, the 90s …read more",
-   "detail": "Believe it or not, there was a time when consumer electronics from different brands were distinct in design and capability. Unlike the “black rectangle” era we’re currently in, the 90s …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/ibook-xga-main.png",
-   "date": "2026-12-25T06:00:03.000Z"
-  },
-  {
    "topic": "Spazio",
    "type": "notizia",
    "source": "NASA",
@@ -418,6 +495,17 @@
    "detail": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]",
    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&h=627&fit=clip",
    "date": "2026-12-25T05:05:00.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/canale_lifestyle/notizie/societa_diritti/2026/12/24/il-natale-comera-e-come-e-le-nuove-abitudini-di-festeggiarlo_0f339d3e-ed3c-4981-a322-5917fdcde51f.html",
+   "title": "Il Natale com'era e come è, le nuove abitudini di festeggiarlo",
+   "summary": "Regali, pranzi e decorazioni, tutti i trend",
+   "detail": "Regali, pranzi e decorazioni, tutti i trend",
+   "image": "",
+   "date": "2026-12-25T00:26:34.000Z"
   },
   {
    "topic": "Mondo",
@@ -440,17 +528,6 @@
    "detail": "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/44d9/live/e3e56c70-fa2a-11f1-89f2-4ff09550d950.jpg",
    "date": "2026-12-25T00:06:55.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-   "title": "DR Congo floods kill at least 115 in Kinshasa",
-   "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
-   "detail": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg",
-   "date": "2026-12-24T23:14:26.000Z"
   },
   {
    "topic": "Musica",
@@ -486,20 +563,9 @@
    "date": "2026-12-24T22:28:24.000Z"
   },
   {
-   "topic": "Mondo",
+   "topic": "Economia",
    "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-   "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-   "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-   "detail": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg",
-   "date": "2026-12-24T20:54:43.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
+   "source": "BBC Business",
    "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
    "title": "Demand for cash jumps in Canada after cyber-attack warning",
    "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
@@ -607,9 +673,9 @@
    "date": "2026-12-24T16:45:20.000Z"
   },
   {
-   "topic": "Mondo",
+   "topic": "Economia",
    "type": "notizia",
-   "source": "BBC News",
+   "source": "BBC Business",
    "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
    "title": "Sale of Meta smart glasses banned in Netherlands",
    "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
@@ -665,12 +731,12 @@
    "topic": "Mondo",
    "type": "notizia",
    "source": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/24/follemente-capitolo-ii-di-paolo-genovese-al-cinema-dal-25-febbraio_13b4b56b-257d-40fa-8855-7524750bcc1b.html",
-   "title": "'FolleMente Capitolo II' di Paolo Genovese al cinema dal 25 febbraio",
-   "summary": "Su YouTube e sui social le prime immagini dal set.",
-   "detail": "Su YouTube e sui social le prime immagini dal set.",
+   "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/24/il-capolavoro-danimazione-flow-con-il-suo-gatto-da-oscar-arriva-a-natale-su-rai_bf47f6dd-9227-482b-98a4-efed2b97056c.html",
+   "title": "Il capolavoro d'animazione Flow, con il suo gatto da Oscar arriva a Natale su Rai 3",
+   "summary": "In prima serata il film del lettone Gints Zilbalodis vincitore della statuetta nel 2025",
+   "detail": "In prima serata il film del lettone Gints Zilbalodis vincitore della statuetta nel 2025",
    "image": "",
-   "date": "2026-12-24T16:29:30.000Z"
+   "date": "2026-12-24T16:28:55.000Z"
   },
   {
    "topic": "Spazio",
@@ -706,6 +772,17 @@
    "date": "2026-12-24T15:00:23.000Z"
   },
   {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/24/corte-ordina-a-meta-di-interrompere-la-vendita-degli-occhiali-smart-nei-paesi_0a10a57d-fc3f-40f6-9d0d-5ae94b525692.html",
+   "title": "Tribunale ordina a Meta di interrompere la vendita degli occhiali smart nei Paesi Bassi",
+   "summary": "La società: \"Siamo in netto disaccordo, faremo ricorso\"",
+   "detail": "La società: \"Siamo in netto disaccordo, faremo ricorso\"",
+   "image": "",
+   "date": "2026-12-24T14:40:44.000Z"
+  },
+  {
    "topic": "Economia",
    "type": "notizia",
    "source": "BBC Business",
@@ -717,15 +794,26 @@
    "date": "2026-12-24T14:25:11.000Z"
   },
   {
-   "topic": "Mondo",
+   "topic": "Arte e cultura",
    "type": "notizia",
-   "source": "ANSA",
+   "source": "ANSA Cultura",
    "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/24/roberto-vecchioni-torna-a-teatro-dal-18-marzo-in-tour_68f3cc57-b9e0-4dc2-a3bb-3b1411a3d5a0.html",
    "title": "Roberto Vecchioni torna a teatro, dal 18 marzo in tour",
    "summary": "Il via da Modena, al centro il sogno come atto di resistenza, desiderio e condivisione",
    "detail": "Il via da Modena, al centro il sogno come atto di resistenza, desiderio e condivisione",
    "image": "",
    "date": "2026-12-24T14:19:08.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/24/shakira-annulla-due-concerti-del-suo-tour-in-brasile_a2370ac9-72bf-46cf-b7f7-f272b918276f.html",
+   "title": "Shakira annulla due concerti del suo tour in Brasile",
+   "summary": "Per 'problemi legati alle infrastrutture', secondo gli organizzatori",
+   "detail": "Per 'problemi legati alle infrastrutture', secondo gli organizzatori",
+   "image": "",
+   "date": "2026-12-24T14:12:32.000Z"
   },
   {
    "topic": "Elettronica",
@@ -814,17 +902,6 @@
    "detail": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
    "image": "",
    "date": "2026-12-24T11:11:57.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/24/anthropic-introdurra-restrizioni-nella-ricerca-con-lintelligenza-artificiale_590a4061-8487-4376-92c8-c5ad12560593.html",
-   "title": "Anthropic introdurrà restrizioni nella ricerca con l'intelligenza artificiale",
-   "summary": "A partire dalla prossima versione del suo modello Opus",
-   "detail": "A partire dalla prossima versione del suo modello Opus",
-   "image": "",
-   "date": "2026-12-24T10:43:46.000Z"
   },
   {
    "topic": "Scienza",
@@ -948,17 +1025,6 @@
    "date": "2026-12-23T19:00:10.000Z"
   },
   {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/23/da-misty-a-bird-a-jersey-boys-il-legame-di-eastwood-con-la-musica_16a7b64e-e7b6-49dd-999c-9dbf595ff9ee.html",
-   "title": "Da Misty a Bird a Jersey Boys, il legame di Eastwood con la musica",
-   "summary": "Appassionato di jazz, ha fondato l'etichetta discografica Malpaso Records",
-   "detail": "Appassionato di jazz, ha fondato l'etichetta discografica Malpaso Records",
-   "image": "",
-   "date": "2026-12-23T18:47:55.000Z"
-  },
-  {
    "topic": "Tecnologia",
    "type": "notizia",
    "source": "Ars Technica",
@@ -1025,17 +1091,6 @@
    "date": "2026-12-23T15:53:02.000Z"
   },
   {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/cultura/serietv/2026/12/21/le-feste-in-tv-da-ultimo-al-nuovo-harry-potter_125b719d-bd23-4585-bb2c-f1ae9ca3bd11.html",
-   "title": "Le feste in tv da Ultimo al nuovo Harry Potter",
-   "summary": "Su tv generaliste e piattaforme, tra gli altri, La Bibbia di Cazzullo e Emily in Paris",
-   "detail": "Su tv generaliste e piattaforme, tra gli altri, La Bibbia di Cazzullo e Emily in Paris",
-   "image": "",
-   "date": "2026-12-23T15:41:15.000Z"
-  },
-  {
    "topic": "Economia",
    "type": "notizia",
    "source": "BBC Business",
@@ -1045,17 +1100,6 @@
    "detail": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f1a9/live/6905c760-feb8-11f1-8616-5ba28c9fafb4.jpg",
    "date": "2026-12-23T15:14:00.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/canale_viaggi/notizie/arte/2026/12/23/le-mostre-di-natale-da-hayez-a-banksy-e-stampone_f60f8638-11fb-4d6b-92c1-bf23f5fd8925.html",
-   "title": "Le mostre di Natale, da Hayez a Banksy e Stampone",
-   "summary": "A Pescara il collettivo Claire Fontaine, a Napoli il dialogo tra Longobardi e Gemito",
-   "detail": "A Pescara il collettivo Claire Fontaine, a Napoli il dialogo tra Longobardi e Gemito",
-   "image": "",
-   "date": "2026-12-23T15:09:08.000Z"
   },
   {
    "topic": "Elettronica",
@@ -1157,17 +1201,6 @@
    "date": "2026-12-22T22:28:49.000Z"
   },
   {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "NASA",
-   "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
-   "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-   "summary": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore…",
-   "detail": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown […]",
-   "image": "https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
-   "date": "2026-12-22T21:57:06.000Z"
-  },
-  {
    "topic": "Scienza",
    "type": "notizia",
    "source": "ScienceDaily",
@@ -1188,6 +1221,17 @@
    "detail": "No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully.",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5d3a/live/79c24000-fe23-11f1-8a12-ff4890b186c7.jpg",
    "date": "2026-12-22T18:28:47.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/canale_viaggi/notizie/arte/2026/12/19/presepi-dautore-tra-arte-e-tradizione_af8125bc-3f93-4479-9794-de697bcf14d0.html",
+   "title": "Presepi d'autore, tra arte e tradizione",
+   "summary": "Alla scoperta delle Natività più belle, dalle grotte alle lagune, dai borghi alla sabbia",
+   "detail": "Alla scoperta delle Natività più belle, dalle grotte alle lagune, dai borghi alla sabbia",
+   "image": "",
+   "date": "2026-12-22T17:45:00.000Z"
   },
   {
    "topic": "Musica",
@@ -1432,17 +1476,6 @@
    "date": "2026-12-19T10:21:20.000Z"
   },
   {
-   "topic": "Salute",
-   "type": "notizia",
-   "source": "BBC Health",
-   "url": "https://www.bbc.co.uk/news/videos/crwy445pv089o?at_medium=RSS&at_campaign=rss",
-   "title": "'My vape is always in my hand'",
-   "summary": "Charley took up vaping four years ago, in an effort to stop smoking in social situations. Now she says she's addicted to her vape.",
-   "detail": "Charley took up vaping four years ago, in an effort to stop smoking in social situations. Now she says she's addicted to her vape.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c1ac/live/90c59520-fa33-11f1-83aa-1be806eb3ef7.jpg",
-   "date": "2026-12-19T06:26:25.000Z"
-  },
-  {
    "topic": "Elettronica",
    "type": "notizia",
    "source": "IEEE Spectrum",
@@ -1452,6 +1485,17 @@
    "detail": "We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else. Without electricity, people cannot live comfortably or work the way they do now. That’s why Wei Jen Lee says he became a power engineer. Wei Jen Lee Employer University of Texas at Arlington Title Electrical engineering professor and department chair Member grade Life Fellow Alma maters National Taiwan University in Taipei; University of Texas, Arlington “You can have all the fancy stuff, but nothing can be done without power,” says Lee, an IEEE Life Fellow. He is an electrical engineering professor at the University of Texas at Arlington , where he chairs the EE department.…",
    "image": "https://spectrum.ieee.org/media-library/an-older-man-in-a-tuxedo-speaking-on-stage-behind-a-podium.jpg?id=68925172&width=980",
    "date": "2026-12-18T19:00:01.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/canale_viaggi/notizie/itinerari/2026/12/16/sassonia-la-magia-del-natale-tra-antiche-miniere-castelli-e-capolavori-darte_9e236613-e61b-4364-9ddf-43a2f2946ab0.html",
+   "title": "Sassonia, la magia del Natale tra antiche miniere, castelli e capolavori d'arte",
+   "summary": "Dai borghi dei Monti Metalliferi al mercatino di Dresda, tra botteghe e spettacoli di luce",
+   "detail": "Dai borghi dei Monti Metalliferi al mercatino di Dresda, tra botteghe e spettacoli di luce",
+   "image": "",
+   "date": "2026-12-18T15:57:03.000Z"
   },
   {
    "topic": "Natura",
