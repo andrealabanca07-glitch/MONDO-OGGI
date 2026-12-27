@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:35:24.076Z",
+ "updated": "2026-12-27T07:01:47.707Z",
  "items": [
   {
    "topic": "Storia",
@@ -10,7 +10,7 @@
    "summary": "Un libro-bomba esplode, senza conseguenze, nell'abitazione bolognese di Romano Prodi, all'epoca presidente della Commissione europea.",
    "detail": "Un libro-bomba esplode, senza conseguenze, nell'abitazione bolognese di Romano Prodi, all'epoca presidente della Commissione europea. — Romano Prodi è un politico, economista e dirigente d'azienda italiano, Presidente della Commissione europea dal 1999 al 2004, Presidente del Consiglio dei ministri della Repubblica Italiana per due volte e una delle figure centrali della cosiddetta Seconda Repubblica.",
    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Romano_Prodi_2024_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "date": "2026-12-27T00:35:22.031Z"
+   "date": "2026-12-27T07:01:44.979Z"
   },
   {
    "topic": "Storia",
@@ -21,7 +21,106 @@
    "summary": "Nettuno viene osservato per la prima volta da Galileo Galilei, ma non è riconosciuto come pianeta.",
    "detail": "Nettuno viene osservato per la prima volta da Galileo Galilei, ma non è riconosciuto come pianeta. — Nettuno è l'ottavo e più lontano pianeta del Sistema solare partendo dal Sole. Si tratta del quarto pianeta più grande, considerando il suo diametro, e il terzo se si considera la sua massa. Nettuno ha 17 volte la massa della Terra ed è leggermente più massiccio del suo quasi-gemello Urano, la cui massa è uguale a 15 masse terrestri, ma è meno denso di Nettuno. Il nome del pianeta è dedicato al dio romano del mare (Nettuno); il suo simbolo è ♆, una versione stilizzata del tridente di Nettuno.",
    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Neptune_Voyager2_color_calibrated.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "date": "2026-12-27T00:35:22.031Z"
+   "date": "2026-12-27T07:01:44.979Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "title": "Hezbollah's top military commander killed in Israeli air strike",
+   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "detail": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg",
+   "date": "2026-12-27T06:48:17.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/diaz-canel-se-qualcuno-fa-un-passo-falso-con-cuba-trovera-linferno_86946c23-2558-4265-93bf-5d09b39f887d.html",
+   "title": "Lo spettro del blitz su Cuba, nave Usa avvistata al largo dell'isola",
+   "summary": "Nave avvistata al largo dell'isola. Il no Maga e il monito di Pechino. Diaz-Canel: 'Sarà l'inferno'",
+   "detail": "Nave avvistata al largo dell'isola. Il no Maga e il monito di Pechino. Diaz-Canel: 'Sarà l'inferno'",
+   "image": "",
+   "date": "2026-12-27T06:42:51.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/",
+   "title": "Portable 64 is Getting Real Hardware",
+   "summary": "About a year ago [Kevin Noki] built what he envisioned a laptop version of a Commodore 64 (Portable 64) might have looked like back in the 1980s. Since it needed …read more",
+   "detail": "About a year ago [Kevin Noki] built what he envisioned a laptop version of a Commodore 64 (Portable 64) might have looked like back in the 1980s. Since it needed …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg",
+   "date": "2026-12-27T06:00:29.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+   "title": "People killed in crush at Cameroon stadium before Tiakola concert",
+   "summary": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
+   "detail": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
+   "date": "2026-12-27T05:20:03.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/-mosca-loperazione-speciale-militare-continua-dopo-la-tregua.-bombardata-kiev-_d9c22943-32d4-4e66-8aa3-a6e06fd9b38d.html",
+   "title": "Tregua finita, Kiev torna sotto attacco. Mosca: 'La guerra va avanti'",
+   "summary": "Zelensky: 'Putin prepara massici raid prima di Capodanno'. In migliaia senza acqua e luce",
+   "detail": "Zelensky: 'Putin prepara massici raid prima di Capodanno'. In migliaia senza acqua e luce",
+   "image": "",
+   "date": "2026-12-27T05:18:38.000Z"
+  },
+  {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "NASA",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+   "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+   "summary": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a…",
+   "detail": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over […]",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg?w=2880&h=3840&fit=clip",
+   "date": "2026-12-27T05:05:00.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field/",
+   "title": "Almighty Magnet Leads The Field",
+   "summary": "Artist’s impression of Starburst-1 Credit: Portal Space Systems \" data-large-file=\"https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg?w=800\" /> Zenno Astronautics are putting a…",
+   "detail": "Artist’s impression of Starburst-1 Credit: Portal Space Systems \" data-large-file=\"https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg?w=800\" /> Zenno Astronautics are putting a new spin on satellite attitude control systems with their Almighty Magnet, the latest in their series of orbital superconducting testbeds [via IEEE Spectrum]. We’ve seen …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg",
+   "date": "2026-12-27T03:00:41.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+   "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+   "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+   "detail": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
+   "date": "2026-12-27T02:07:06.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+   "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+   "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+   "detail": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
+   "date": "2026-12-27T00:40:13.000Z"
   },
   {
    "topic": "Elettronica",
@@ -33,17 +132,6 @@
    "detail": "To a hardware hackers delight, microcontrollers, displays and batteries are available for free if you look in the right places. For [fernangus], a vapes board, display, battery and USB-C charging …read more",
    "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg",
    "date": "2026-12-27T00:00:23.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-   "title": "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
-   "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-   "detail": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d244/live/4299d980-017f-11f2-83aa-1be806eb3ef7.jpg",
-   "date": "2026-12-26T23:50:12.000Z"
   },
   {
    "topic": "Sport",
@@ -143,17 +231,6 @@
    "detail": "Calcio: al Hilal, Simone Inzaghi operato d'urgenza (2)",
    "image": "",
    "date": "2026-12-26T21:43:10.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-   "detail": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg",
-   "date": "2026-12-26T21:38:10.000Z"
   },
   {
    "topic": "Sport",
@@ -266,28 +343,6 @@
    "date": "2026-12-26T19:03:51.000Z"
   },
   {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/-mosca-loperazione-speciale-militare-continua-dopo-la-tregua.-bombardata-kiev-_d9c22943-32d4-4e66-8aa3-a6e06fd9b38d.html",
-   "title": "Tregua finita, Kiev torna sotto attacco. Mosca: 'La guerra va avanti'",
-   "summary": "Zelensky: 'Putin prepara massici raid prima di Capodanno'. In migliaia senza acqua e luce",
-   "detail": "Zelensky: 'Putin prepara massici raid prima di Capodanno'. In migliaia senza acqua e luce",
-   "image": "",
-   "date": "2026-12-26T18:49:57.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/diaz-canel-se-qualcuno-fa-un-passo-falso-con-cuba-trovera-linferno_86946c23-2558-4265-93bf-5d09b39f887d.html",
-   "title": "Lo spettro del blitz su Cuba, nave Usa avvistata al largo dell'isola",
-   "summary": "A bordo soldati e elicotteri. Il no Maga e il monito di Pechino. L'Avana: 'Sarà l'inferno'",
-   "detail": "A bordo soldati e elicotteri. Il no Maga e il monito di Pechino. L'Avana: 'Sarà l'inferno'",
-   "image": "",
-   "date": "2026-12-26T18:46:35.000Z"
-  },
-  {
    "topic": "Economia",
    "type": "notizia",
    "source": "BBC Business",
@@ -398,17 +453,6 @@
    "date": "2026-12-26T16:00:00.000Z"
   },
   {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-   "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-   "detail": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
-   "date": "2026-12-26T15:19:58.000Z"
-  },
-  {
    "topic": "Economia",
    "type": "notizia",
    "source": "ANSA Economia",
@@ -497,9 +541,9 @@
    "date": "2026-12-26T12:48:38.000Z"
   },
   {
-   "topic": "Mondo",
+   "topic": "Salute",
    "type": "notizia",
-   "source": "BBC News",
+   "source": "BBC Health",
    "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
    "title": "At least 14 elderly people killed in retirement home fire in Brazil",
    "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
@@ -596,17 +640,6 @@
    "date": "2026-12-26T09:31:05.000Z"
   },
   {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals/",
-   "title": "Investigating the Purpose of Vertical Pupils in Nocturnal Mammals",
-   "summary": "Although the pupil is often glossed over when considering eyes in animal species, it forms a crucial aspect of its functioning. In particular its shape would seem to be an …read more",
-   "detail": "Although the pupil is often glossed over when considering eyes in animal species, it forms a crucial aspect of its functioning. In particular its shape would seem to be an …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png",
-   "date": "2026-12-26T09:00:32.000Z"
-  },
-  {
    "topic": "Economia",
    "type": "notizia",
    "source": "ANSA Economia",
@@ -616,17 +649,6 @@
    "detail": "Una 'contro spesa' da 3,6 miliardi di euro",
    "image": "",
    "date": "2026-12-26T08:41:45.000Z"
-  },
-  {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/",
-   "title": "Sunset Vibes with a Camper Van Night Light",
-   "summary": "We love projects that incorporate 3D printing, addressable LEDs, microcontrollers and are open-source. [Sentouka008] has created a beautiful project that is “farming aura” as the cool kids might say.…",
-   "detail": "We love projects that incorporate 3D printing, addressable LEDs, microcontrollers and are open-source. [Sentouka008] has created a beautiful project that is “farming aura” as the cool kids might say. This …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg",
-   "date": "2026-12-26T06:00:00.000Z"
   },
   {
    "topic": "Spazio",
@@ -1265,17 +1287,6 @@
    "detail": "APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing Corpse in SNR G156.2+5.7 Explanation: What is at the center of this supernova […]",
    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/snr_g1562_57_original.png?w=2048&h=1737&fit=clip",
    "date": "2026-12-23T05:05:00.000Z"
-  },
-  {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "NASA",
-   "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-   "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-   "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in…",
-   "detail": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile […]",
-   "image": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
-   "date": "2026-12-22T22:28:49.000Z"
   },
   {
    "topic": "Scienza",
