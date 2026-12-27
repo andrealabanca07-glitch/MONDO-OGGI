@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:37:55.369Z",
+ "updated": "2026-12-27T23:42:32.237Z",
  "items": [
   {
    "topic": "Storia",
@@ -10,7 +10,7 @@
    "summary": "Un libro-bomba esplode, senza conseguenze, nell'abitazione bolognese di Romano Prodi, all'epoca presidente della Commissione europea.",
    "detail": "Un libro-bomba esplode, senza conseguenze, nell'abitazione bolognese di Romano Prodi, all'epoca presidente della Commissione europea. — Romano Prodi è un politico, economista e dirigente d'azienda italiano, Presidente della Commissione europea dal 1999 al 2004, Presidente del Consiglio dei ministri della Repubblica Italiana per due volte e una delle figure centrali della cosiddetta Seconda Repubblica.",
    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Romano_Prodi_2024_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "date": "2026-12-27T19:37:36.522Z"
+   "date": "2026-12-27T23:42:23.814Z"
   },
   {
    "topic": "Storia",
@@ -21,7 +21,150 @@
    "summary": "Nettuno viene osservato per la prima volta da Galileo Galilei, ma non è riconosciuto come pianeta.",
    "detail": "Nettuno viene osservato per la prima volta da Galileo Galilei, ma non è riconosciuto come pianeta. — Nettuno è l'ottavo e più lontano pianeta del Sistema solare partendo dal Sole. Si tratta del quarto pianeta più grande, considerando il suo diametro, e il terzo se si considera la sua massa. Nettuno ha 17 volte la massa della Terra ed è leggermente più massiccio del suo quasi-gemello Urano, la cui massa è uguale a 15 masse terrestri, ma è meno denso di Nettuno. Il nome del pianeta è dedicato al dio romano del mare (Nettuno); il suo simbolo è ♆, una versione stilizzata del tridente di Nettuno.",
    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Neptune_Voyager2_color_calibrated.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "date": "2026-12-27T19:37:36.522Z"
+   "date": "2026-12-27T23:42:23.814Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/27/e-morto-alessandro-falciai-lex-presidente-di-mps-si-e-tolto-la-vita-a-roma_e487069a-0392-48e0-af11-ed324b1d5847.html",
+   "title": "E' morto Alessandro Falciai, l'ex presidente di Mps si è tolto la vita a Roma",
+   "summary": "Manager 65enne aveva guidato la banca dal novembre 2016 a fine 2017",
+   "detail": "Manager 65enne aveva guidato la banca dal novembre 2016 a fine 2017",
+   "image": "",
+   "date": "2026-12-27T23:16:56.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "BBC Business",
+   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+   "detail": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+   "date": "2026-12-27T22:57:46.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+   "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+   "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+   "detail": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg",
+   "date": "2026-12-27T22:37:54.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/27/six-kings-slam-zverev-batte-ruud-in-semifinale-trova-djokovic_fa71a680-4f0a-4d22-9d52-bbeff5043ce6.html",
+   "title": "Six Kings Slam: Zverev batte Ruud, in semifinale trova Djokovic",
+   "summary": "Il norvegese sconfitto in due set dal numero 1 Atp",
+   "detail": "Il norvegese sconfitto in due set dal numero 1 Atp",
+   "image": "",
+   "date": "2026-12-27T21:57:31.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+   "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+   "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+   "detail": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
+   "date": "2026-12-27T21:55:31.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/27/premier-league-il-manchester-united-vince-ed-esce-dalla-zona-retrocessione_ab0c1ab8-5696-40dc-8136-df8f0946cd52.html",
+   "title": "In Premier League Manchester City e Brighton avvicinano l'Arsenal",
+   "summary": "Frenati sull'1-1 dal Crystal Palace i Gunners perdono 2 punti sugli inseguitori. Il Manchester United vince ed esce dalla zona retrocessione",
+   "detail": "Frenati sull'1-1 dal Crystal Palace i Gunners perdono 2 punti sugli inseguitori. Il Manchester United vince ed esce dalla zona retrocessione",
+   "image": "",
+   "date": "2026-12-27T21:32:29.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/27/in-premier-league-manchester-city-e-brighton-avvicinano-larsenal_4fd6e739-e813-4e7a-8102-916c692e9561.html",
+   "title": "In Premier League Manchester City e Brighton avvicinano l'Arsenal",
+   "summary": "Frenati sull'1-1 dal Crystal Palace i Gunners perdono 2 punti sugli inseguitori",
+   "detail": "Frenati sull'1-1 dal Crystal Palace i Gunners perdono 2 punti sugli inseguitori",
+   "image": "",
+   "date": "2026-12-27T21:28:40.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+   "title": "Serbia's student-led movement declares victory in presidential election",
+   "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+   "detail": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
+   "date": "2026-12-27T21:08:48.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings/",
+   "title": "Hidden in the Noise: DIY Motorcycle IMU Learnings",
+   "summary": "It’s well known that modern cars and motorcycles incorporate inertial measurement units (IMUs) — these precise near real-time measurements allow the vehicles computer to assist with traction control,…",
+   "detail": "It’s well known that modern cars and motorcycles incorporate inertial measurement units (IMUs) — these precise near real-time measurements allow the vehicles computer to assist with traction control, braking, power …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png",
+   "date": "2026-12-27T21:00:17.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/27/muore-ex-tenore-dario-meneghetti-era-malato-di-sla_3ab12f89-7742-432a-9fca-02be096c90db.html",
+   "title": "Muore ex tenore Dario Meneghetti, era malato di Sla",
+   "summary": "Cantava nel coro della Fenice, scrisse un romanzo e libri di poesia",
+   "detail": "Cantava nel coro della Fenice, scrisse un romanzo e libri di poesia",
+   "image": "",
+   "date": "2026-12-27T20:19:41.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/27/la-manovra-blindata-allesame-della-commissione-bilancio-al-via-i-lavori_7329ab16-c8ca-4aec-a794-82a8f2dfed7b.html",
+   "title": "La manovra approda al Senato, voto finale entro martedì In commissione",
+   "summary": "1.200 emendamenti delle opposizioni. Pd: 'È la legge della resa'",
+   "detail": "1.200 emendamenti delle opposizioni. Pd: 'È la legge della resa'",
+   "image": "",
+   "date": "2026-12-27T20:15:40.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/27/ucraina-putin-prima-arriva-la-pace-meglio-e-mi-fido-di-trump_bd8c5df4-4942-40fd-b553-31abfd2c42e3.html",
+   "title": "Ucraina: Putin non ferma i raid ma evoca la pace, 'mi fido di Trump'",
+   "summary": "Ancora 13 morti, Kiev al buio. Paura in Polonia per un allarme aereo",
+   "detail": "Ancora 13 morti, Kiev al buio. Paura in Polonia per un allarme aereo",
+   "image": "",
+   "date": "2026-12-27T19:43:29.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-colpisce-in-libano-ucciso-il-comandante-militare-di-hezbollah_df327c64-240b-4f9b-95a0-a5ee4fc8652f.html",
+   "title": "Eisenkot colpisce in Libano, ucciso il comandante militare di Hezbollah",
+   "summary": "Altri due morti nel raid, miliziani promettono vendetta. Lieberman: 'Nessuna pietà'",
+   "detail": "Altri due morti nel raid, miliziani promettono vendetta. Lieberman: 'Nessuna pietà'",
+   "image": "",
+   "date": "2026-12-27T19:41:39.000Z"
   },
   {
    "topic": "Sport",
@@ -44,17 +187,6 @@
    "detail": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
    "date": "2026-12-27T19:16:26.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/27/premier-league-il-manchester-united-vince-ed-esce-dalla-zona-retrocessione_ab0c1ab8-5696-40dc-8136-df8f0946cd52.html",
-   "title": "Premier League: il Manchester United vince ed esce dalla zona retrocessione",
-   "summary": "Nottingham Forest battuto 2-0, prima della partita proteste all'Old Trafford",
-   "detail": "Nottingham Forest battuto 2-0, prima della partita proteste all'Old Trafford",
-   "image": "",
-   "date": "2026-12-27T19:15:57.000Z"
   },
   {
    "topic": "Sport",
@@ -90,39 +222,6 @@
    "date": "2026-12-27T19:03:59.000Z"
   },
   {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-colpisce-in-libano-ucciso-il-comandante-militare-di-hezbollah_df327c64-240b-4f9b-95a0-a5ee4fc8652f.html",
-   "title": "Eisenkot colpisce in Libano, ucciso il comandante militare di Hezbollah",
-   "summary": "Altri due morti nel raid, miliziani promettono vendetta. Lieberman: 'Nessuna pietà'",
-   "detail": "Altri due morti nel raid, miliziani promettono vendetta. Lieberman: 'Nessuna pietà'",
-   "image": "",
-   "date": "2026-12-27T18:38:17.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-   "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-   "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-   "detail": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg",
-   "date": "2026-12-27T18:18:37.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/27/ucraina-putin-prima-arriva-la-pace-meglio-e-mi-fido-di-trump_bd8c5df4-4942-40fd-b553-31abfd2c42e3.html",
-   "title": "Ucraina: Putin non ferma i raid ma evoca la pace, 'mi fido di Trump'",
-   "summary": "Ancora 13 morti, Kiev al buio. Paura in Polonia per un allarme aereo",
-   "detail": "Ancora 13 morti, Kiev al buio. Paura in Polonia per un allarme aereo",
-   "image": "",
-   "date": "2026-12-27T18:17:38.000Z"
-  },
-  {
    "topic": "Elettronica",
    "type": "notizia",
    "source": "Hackaday",
@@ -154,17 +253,6 @@
    "detail": "111 autori colti in un momento di umanità fuori dei ritratti ufficiali",
    "image": "",
    "date": "2026-12-27T17:46:16.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/27/la-manovra-blindata-allesame-della-commissione-bilancio-al-via-i-lavori_7329ab16-c8ca-4aec-a794-82a8f2dfed7b.html",
-   "title": "La manovra blindata all'esame della commissione Bilancio, al via i lavori",
-   "summary": "Alle 17 il termine per la presentazione degli emendamenti",
-   "detail": "Alle 17 il termine per la presentazione degli emendamenti",
-   "image": "",
-   "date": "2026-12-27T17:44:46.000Z"
   },
   {
    "topic": "Sport",
@@ -225,17 +313,6 @@
    "topic": "Sport",
    "type": "notizia",
    "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/ciclismo/2026/12/27/pogacar-colnago-una-leggenda-con-lui-parlavo-la-lingua-del-ciclismo_2ac0de6b-aa70-4bc3-a84e-14c136da95e5.html",
-   "title": "Pogacar: 'Colnago una leggenda, con lui parlavo la lingua del ciclismo'",
-   "summary": "Il fuoriclasse sloveno: 'All'inizio della mia carriera ci sentivamo molto spesso'",
-   "detail": "Il fuoriclasse sloveno: 'All'inizio della mia carriera ci sentivamo molto spesso'",
-   "image": "",
-   "date": "2026-12-27T17:21:21.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
    "url": "https://www.ansa.it/sito/notizie/sport/ciclismo/2026/12/27/colnago-la-ferrari-pagina-della-nostra-storia-sempre-in-cerca-del-nuovo_4e87f637-7f7f-42fc-8da2-82a88d33a797.html",
    "title": "Colnago: la Ferrari, 'pagina della nostra storia, sempre in cerca del nuovo'",
    "summary": "L'omaggio di Maranello al costruttore di biciclette: 'comune passione per le competizioni'",
@@ -253,17 +330,6 @@
    "detail": "L'11 di Xabi Alonso si impone 3-1 a Coventry, contro la squadra dell'ex Lampard",
    "image": "",
    "date": "2026-12-27T17:18:49.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/2026/12/27/serie-a-tour-de-force-a-gennaio-lazio-sei-impegni-roma-e-milan-nove_fb801714-0905-4aee-8bac-4f5b1c7a1c06.html",
-   "title": "Serie A, Tour de force a gennaio: Lazio sei impegni, Roma e Milan nove",
-   "summary": "Partenza sprint per capolista con Inter e Como. 15 big match in un mese",
-   "detail": "Partenza sprint per capolista con Inter e Como. 15 big match in un mese",
-   "image": "",
-   "date": "2026-12-27T17:15:19.000Z"
   },
   {
    "topic": "Spazio",
@@ -330,17 +396,6 @@
    "detail": "Dal bollo auto al credito d'imposta per l'Ia, dal bonus Maroni ai fondi per l'Alzheimer",
    "image": "",
    "date": "2026-12-27T15:41:54.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-   "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-   "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-   "detail": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
-   "date": "2026-12-27T15:37:15.000Z"
   },
   {
    "topic": "Economia",
@@ -451,17 +506,6 @@
    "detail": "Fintech lancia servizio online per semplificare apertura Srl o società",
    "image": "",
    "date": "2026-12-27T12:26:09.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/moda/2026/12/27/la-supermodella-bella-hadid-oltre-le-passerelle-la-vita-privata-in-un-memoir-per-rizzoli_86613c91-cbb6-43ef-aef4-72a3fd965907.html",
-   "title": "La supermodella Bella Hadid oltre le passerelle, la vita privata in un memoir per Rizzoli",
-   "summary": "Scatti dell'amica d'infanzia Yasmine Diba, appunti scritti a mano della top model",
-   "detail": "Scatti dell'amica d'infanzia Yasmine Diba, appunti scritti a mano della top model",
-   "image": "",
-   "date": "2026-12-27T12:16:57.000Z"
   },
   {
    "topic": "Mondo",
@@ -627,28 +671,6 @@
    "detail": "Scientists have found that blocking a single protein can reprogram immune cells, dramatically enhancing their ability to recognize and destroy cancer. The discovery could lead to powerful new treatments that supercharge the body’s natural defenses against tumors.",
    "image": "",
    "date": "2026-12-27T01:41:20.000Z"
-  },
-  {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/26/vape-breathes-new-life-as-metronome/",
-   "title": "Vape breathes New Life as Metronome",
-   "summary": "To a hardware hackers delight, microcontrollers, displays and batteries are available for free if you look in the right places. For [fernangus], a vapes board, display, battery and USB-C charging…",
-   "detail": "To a hardware hackers delight, microcontrollers, displays and batteries are available for free if you look in the right places. For [fernangus], a vapes board, display, battery and USB-C charging …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg",
-   "date": "2026-12-27T00:00:23.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-   "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-   "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-   "detail": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
-   "date": "2026-12-26T20:45:16.000Z"
   },
   {
    "topic": "Mondo",
@@ -847,17 +869,6 @@
    "detail": "From Orion's festive Christmas package to the Three Kings and the Shepherd's Star, the December sky is brimming with seasonal celestial treasures.",
    "image": "https://cdn.mos.cms.futurecdn.net/diGs6ymssvZe3N7rcySFTZ-1920-80.jpg",
    "date": "2026-12-25T15:56:46.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "BBC Business",
-   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-   "title": "China warns of global economic chaos over US chip law",
-   "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-   "detail": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
-   "date": "2026-12-25T14:01:20.000Z"
   },
   {
    "topic": "Tecnologia",
