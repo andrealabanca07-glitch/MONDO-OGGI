@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:50:09.402Z",
+ "updated": "2026-12-31T23:26:23.451Z",
  "items": [
   {
    "topic": "Storia",
@@ -10,7 +10,7 @@
    "summary": "In Cina viene inaugurato il primo tratto ferroviario servito da un treno a levitazione magnetica, che raggiunge i 430 km/h.",
    "detail": "In Cina viene inaugurato il primo tratto ferroviario servito da un treno a levitazione magnetica, che raggiunge i 430 km/h. — La Cina, ufficialmente la Repubblica Popolare Cinese, è uno Stato dell'Asia orientale. La Repubblica Popolare Cinese è stata in passato indicata come Cina popolare o Cina comunista, al fine di distinguerla dalla Repubblica di Cina, lo Stato che l'ha preceduta e della quale ha ereditato quasi l'intero territorio, indicata invece come Cina Nazionalista o, dal 1949, Taiwan : ambedue le entità statali reclamano il controllo sul territorio della Cina continentale non essendo stato concordato un patto politico dopo la pluridecennale guerra civile cinese. La R.P.C. con oltre 1 miliardo e 414 milioni di abitanti è il secondo Stato più popoloso del mondo, dopo l'India.",
    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/langit-960px-Flag_of_the_People%27s_Republic_of_China.svg.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "date": "2026-12-31T17:49:59.037Z"
+   "date": "2026-12-31T23:26:23.449Z"
   },
   {
    "topic": "Storia",
@@ -21,18 +21,172 @@
    "summary": "Il presidente degli Stati Uniti d'America Harry Truman proclama ufficialmente la fine delle ostilità della seconda guerra mondiale (per quanto riguarda gli Stati Uniti).",
    "detail": "Il presidente degli Stati Uniti d'America Harry Truman proclama ufficialmente la fine delle ostilità della seconda guerra mondiale (per quanto riguarda gli Stati Uniti). — Il presidente degli Stati Uniti d'America è il capo di Stato e il capo del governo degli Stati Uniti d'America. Il presidente è responsabile delle funzioni esecutive del governo federale ed è anche il comandante in capo delle Forze armate statunitensi.",
    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Seal_of_the_President_of_the_United_States.svg/langit-3840px-Seal_of_the_President_of_the_United_States.svg.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "date": "2026-12-31T17:49:59.037Z"
+   "date": "2026-12-31T23:26:23.449Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+   "detail": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+   "date": "2026-12-31T23:21:48.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+   "title": "Trump says US working to get stranded Americans out of Cuba",
+   "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+   "detail": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
+   "date": "2026-12-31T21:46:27.000Z"
   },
   {
    "topic": "Mondo",
    "type": "notizia",
    "source": "ANSA",
-   "url": "https://www.ansa.it/vaticano/notizie/2026/12/31/il-papa-guardiamo-il-mondo-dal-basso-con-gli-occhi-di-chi-soffre_1d8d7ce4-95e2-4c32-b427-996c774c5aad.html",
-   "title": "Il Papa: 'Guardiamo il mondo dal basso, con gli occhi di chi soffre'",
-   "summary": "Leone XIV prega per Roma: 'Possiamo diventare tessitori di speranza'. A San Pietro anche il sindaco Gualtieri",
-   "detail": "Leone XIV prega per Roma: 'Possiamo diventare tessitori di speranza'. A San Pietro anche il sindaco Gualtieri",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/31/mattarella-non-dimentichiamo-chi-soffre-chi-e-solo-chi-non-puo_d851b6a1-4175-44dd-b6d4-e6a8e8ccd298.html",
+   "title": "L'allarme di Mattarella: 'Mondo in frantumi e tornano le cannoniere'",
+   "summary": "Chiede \"umanità\". Ai giovani, c'è bisogno dei vostri sogni. 'Scenari allarmanti dall'Ia'",
+   "detail": "Chiede \"umanità\". Ai giovani, c'è bisogno dei vostri sogni. 'Scenari allarmanti dall'Ia'",
    "image": "",
-   "date": "2026-12-31T17:22:27.000Z"
+   "date": "2026-12-31T21:24:52.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+   "title": "'The toughest year for Cubans' - BBC reports from Havana",
+   "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+   "detail": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg",
+   "date": "2026-12-31T21:09:02.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/31/hey-claude-make-this-abandoned-hardware-useful-again/",
+   "title": "Hey Claude, Make This Abandoned Hardware Useful Again",
+   "summary": "It’s nice to see tools actually being put to a productive use, like AIs helping make old, abandoned IoT hardware run again. [Joe Rice-Jones] rounds up a bunch of examples …read more",
+   "detail": "It’s nice to see tools actually being put to a productive use, like AIs helping make old, abandoned IoT hardware run again. [Joe Rice-Jones] rounds up a bunch of examples …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg",
+   "date": "2026-12-31T21:00:40.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/crans-montana-rimossi-i-teli-bianchi-che-coprivano-il-memoriale.-meloni-ai-familiari_d9784403-4224-4af2-a245-d76e7d1d9c11.html",
+   "title": "Crans-Montana, rimossi i teli bianchi che coprivano il memoriale. Meloni ai familiari: 'L'Italia si stringe a voi, non siete soli'",
+   "summary": "I familiari delle vittime si raccoglieranno davanti al Constellation. Domani la cerimonia ufficiale. Il capo dei pompieri si dimette in polemica con il Comune",
+   "detail": "I familiari delle vittime si raccoglieranno davanti al Constellation. Domani la cerimonia ufficiale. Il capo dei pompieri si dimette in polemica con il Comune",
+   "image": "",
+   "date": "2026-12-31T20:42:37.000Z"
+  },
+  {
+   "topic": "Natura",
+   "type": "notizia",
+   "source": "Smithsonian",
+   "url": "https://www.smithsonianmag.com/science-nature/americas-wild-horses-embody-the-spirit-of-the-west-these-incredible-photographs-bring-their-beauty-and-ways-of-life-to-light-180990131/",
+   "title": "America's Wild Horses Embody the Spirit of the West. These Incredible Photographs Bring Their Beauty and Ways of Life to Light",
+   "summary": "Most Americans likely won't get to directly observe a wild horse. The artists who take pictures of the equines reveal the splendor of these animals to the world and document the challenges they face",
+   "detail": "Most Americans likely won't get to directly observe a wild horse. The artists who take pictures of the equines reveal the splendor of these animals to the world and document the challenges they face",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/20FUakh2uGBOxhgBJnWAupExqYA=/420x240/filters:focal(746x377:747x378)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/e5/6e/e56ea337-8b25-465d-abf1-13aeb0e15e2b/jamiebaldanza_trnp31.jpg",
+   "date": "2026-12-31T20:25:07.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+   "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+   "detail": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+   "date": "2026-12-31T20:15:31.000Z"
+  },
+  {
+   "topic": "Musica",
+   "type": "notizia",
+   "source": "Pitchfork",
+   "url": "https://pitchfork.com/story/watch-sza-bug-out-in-aerobics-class-in-new-scorsese-baby-daddy-video/",
+   "title": "Watch SZA Bug Out in Aerobics Class in New “Scorsese Baby Daddy” Video",
+   "summary": "The R&B star keeps rolling out visuals for SOS Deluxe: Lana tracks before this year ends",
+   "detail": "The R&B star keeps rolling out visuals for SOS Deluxe: Lana tracks before this year ends",
+   "image": "https://media.pitchfork.com/photos/6b36ae5a1e2641f889178a24/master/pass/SZA%20in%20%22Scorsese%20Baby%20Daddy%22.png",
+   "date": "2026-12-31T19:37:03.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "IEEE Spectrum",
+   "url": "https://spectrum.ieee.org/computer-science-board-game",
+   "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
+   "summary": "Around 2002, Allan Pincus wanted to play a computer game with his young son, Jared . The family PC would allow only one person to play at a time, though, so Pincus made an offhand wish. ALLAN PINCUS…",
+   "detail": "Around 2002, Allan Pincus wanted to play a computer game with his young son, Jared . The family PC would allow only one person to play at a time, though, so Pincus made an offhand wish. ALLAN PINCUS EMPLOYER: Bank of America in Hopewell, N.J. JOB TITLE: Vice president of global technology MEMBER GRADE: Member ALMA MATERS: Drexel University, Philadelphia National Technological University, Fort Collins, Colo. “I wish there were a computer-type game that wasn’t on the computer that we could all play around the table,” he recalls saying. Then an idea hit him: Why couldn’t there be a board game about computers? That idea became the inspiration for the Computer Junkyard game he invented, in which…",
+   "image": "https://spectrum.ieee.org/media-library/man-in-a-black-t-shirt-has-his-hand-on-a-board-game-box.jpg?id=69028595&width=980",
+   "date": "2026-12-31T19:00:02.000Z"
+  },
+  {
+   "topic": "Musica",
+   "type": "notizia",
+   "source": "Pitchfork",
+   "url": "https://pitchfork.com/story/watch-underscores-dance-in-a-hotel-lobby-in-new-innuendo-i-get-u-video/",
+   "title": "Watch Underscores Dance in a Hotel Lobby in New “Innuendo (I Get U)” Video",
+   "summary": "New year, more U",
+   "detail": "New year, more U",
+   "image": "https://media.pitchfork.com/photos/6b36a30216aadd1c7d2f4192/master/pass/Underscores%20in%20%E2%80%9CInnuendo%20(I%20Get%20U)%E2%80%9D%20(YouTube).png",
+   "date": "2026-12-31T18:50:35.000Z"
+  },
+  {
+   "topic": "Musica",
+   "type": "notizia",
+   "source": "Pitchfork",
+   "url": "https://pitchfork.com/story/lana-del-rey-announces-new-albums-stove-and-youve-got-a-friend/",
+   "title": "Lana Del Rey Announces New Albums Stove and You’ve Got a Friend",
+   "summary": "Ring in the new year by marking your calendars for April 16",
+   "detail": "Ring in the new year by marking your calendars for April 16",
+   "image": "https://media.pitchfork.com/photos/6b36d21b8e9ae2716b3baa28/master/pass/20250111_CG_LDR_ALBUM_COVER_03_0217_edit.jpg",
+   "date": "2026-12-31T18:17:27.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/31/christmas-tree-evades-cat-uses-its-motors-to-travel-the-world/",
+   "title": "Christmas Tree Evades Cat, Uses its Motors to Travel the World",
+   "summary": "Screenshot \" data-large-file=\"https://hackaday.com/wp-content/uploads/2026/12/christmas_tree_robot_cat.jpg?w=800\" /> With a cat that wreaks havoc on Christmas trees by climbing everywhere, [yesotech]…",
+   "detail": "Screenshot \" data-large-file=\"https://hackaday.com/wp-content/uploads/2026/12/christmas_tree_robot_cat.jpg?w=800\" /> With a cat that wreaks havoc on Christmas trees by climbing everywhere, [yesotech] set out to protect the tree by making it into a mobile robot. Complete with simultaneous location …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/christmas_tree_robot_cat.jpg",
+   "date": "2026-12-31T18:00:07.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+   "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+   "detail": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg",
+   "date": "2026-12-31T17:53:40.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+   "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+   "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
+   "detail": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8687/live/e8f144a0-0538-11f2-8e14-a1e28a27d465.png",
+   "date": "2026-12-31T17:09:13.000Z"
   },
   {
    "topic": "Musica",
@@ -46,15 +200,15 @@
    "date": "2026-12-31T17:07:08.000Z"
   },
   {
-   "topic": "Mondo",
+   "topic": "Spazio",
    "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/crans-montana-rimossi-i-teli-bianchi-che-coprivano-il-memoriale_d9784403-4224-4af2-a245-d76e7d1d9c11.html",
-   "title": "Crans-Montana, rimossi i teli bianchi che coprivano il memoriale. Meloni ai familiari: 'L'Italia si stringe a voi, non siete soli'",
-   "summary": "I familiari delle vittime si raccoglieranno davanti al Constellation. Domani la cerimonia ufficiale",
-   "detail": "I familiari delle vittime si raccoglieranno davanti al Constellation. Domani la cerimonia ufficiale",
-   "image": "",
-   "date": "2026-12-31T17:02:52.000Z"
+   "source": "NASA",
+   "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+   "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+   "summary": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke!…",
+   "detail": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights Transcript Venus shines near the crescent Moon before dawn, the first meteors of the new year, a supermoon, and […]",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/skywatching/2027/january/Quadrantid%20fireball_New%20Mexico_20200103_Mike%20Lewinski%20via%20Flickr_CC%20BY.jpg?w=2048&h=2048&fit=clip",
+   "date": "2026-12-31T17:00:05.000Z"
   },
   {
    "topic": "Sport",
@@ -255,17 +409,6 @@
    "date": "2026-12-31T15:00:58.000Z"
   },
   {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-   "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
-   "detail": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
-   "date": "2026-12-31T14:55:56.000Z"
-  },
-  {
    "topic": "Sport",
    "type": "notizia",
    "source": "ANSA Sport",
@@ -330,17 +473,6 @@
    "detail": "Confermati i dati dell'anno precedente, grande successo per la mostra sui dinosauri",
    "image": "",
    "date": "2026-12-31T13:48:44.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-   "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-   "detail": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f470/live/ad91b410-0526-11f2-857b-116d6e26972c.jpg",
-   "date": "2026-12-31T13:29:33.000Z"
   },
   {
    "topic": "Economia",
@@ -618,17 +750,6 @@
    "date": "2026-12-31T10:50:55.000Z"
   },
   {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-   "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-   "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
-   "detail": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4f63/live/00411a80-0517-11f2-b462-6bbda1ac84cb.jpg",
-   "date": "2026-12-31T10:11:44.000Z"
-  },
-  {
    "topic": "Economia",
    "type": "notizia",
    "source": "BBC Business",
@@ -636,7 +757,7 @@
    "title": "Household energy bills forecast to fall in spring - but by just 1%",
    "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
    "detail": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e568/live/f3333160-04ef-11f2-b114-f7f97bf34b2c.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f288/live/4f7732b0-0549-11f2-b462-6bbda1ac84cb.jpg",
    "date": "2026-12-31T09:21:59.000Z"
   },
   {
@@ -649,17 +770,6 @@
    "detail": "These days, a malicious piece of software isn’t earth-shattering news. But in 1988, [Robert Morris] made big news. His self-replicating “worm” was made for less-than-nefarious purposes. It was to measure …read more",
    "image": "https://hackaday.com/wp-content/uploads/2026/12/worm.png",
    "date": "2026-12-31T09:00:12.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-   "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-   "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-   "detail": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg",
-   "date": "2026-12-31T08:35:33.000Z"
   },
   {
    "topic": "Economia",
@@ -693,17 +803,6 @@
    "detail": "E’ un cubetto spesso come un capello, può aiutare a capire gli effetti della gravità",
    "image": "",
    "date": "2026-12-31T07:10:17.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
-   "title": "Former Liberia vice-president ordered back to prison over drug charges",
-   "summary": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
-   "detail": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4c91/live/811c7d20-04e0-11f2-8a76-153b45d63ab9.png",
-   "date": "2026-12-31T06:48:52.000Z"
   },
   {
    "topic": "Elettronica",
@@ -761,9 +860,9 @@
    "date": "2026-12-31T02:10:25.000Z"
   },
   {
-   "topic": "Mondo",
+   "topic": "Economia",
    "type": "notizia",
-   "source": "BBC News",
+   "source": "BBC Business",
    "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
    "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
    "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
@@ -781,17 +880,6 @@
    "detail": "Questions are being raised about Britain's energy security and the system's increasing cost.",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/41e2/live/2e0bedd0-fdf3-11f1-83aa-1be806eb3ef7.jpg",
    "date": "2026-12-31T00:07:05.000Z"
-  },
-  {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/",
-   "title": "FPGA Tetris Does It All Without a CPU",
-   "summary": "Most video games exist as code running on some sort of processor, but the original Pong was implemented entirely in hardwired digital logic. [Dilshan]’s Tetris on a field-programmable gate array…",
-   "detail": "Most video games exist as code running on some sort of processor, but the original Pong was implemented entirely in hardwired digital logic. [Dilshan]’s Tetris on a field-programmable gate array …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png",
-   "date": "2026-12-31T00:00:21.000Z"
   },
   {
    "topic": "Musica",
@@ -814,17 +902,6 @@
    "detail": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/spinal1-1152x648.jpg",
    "date": "2026-12-30T21:07:58.000Z"
-  },
-  {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/30/can-you-imagine-a-more-exciting-ps2-game-than-windows-nt/",
-   "title": "Can You Imagine a More Exciting PS2 Game Than Windows NT?",
-   "summary": "Despite decades-long grumbling about the “win-tel monopoly”, Windows isn’t wedded entirely to the x86 architecture — or if it is, they’re in something of an open marriage. Long before Windows-on-ARM…",
-   "detail": "Despite decades-long grumbling about the “win-tel monopoly”, Windows isn’t wedded entirely to the x86 architecture — or if it is, they’re in something of an open marriage. Long before Windows-on-ARM …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/ps2-NT-feat.jpg",
-   "date": "2026-12-30T21:00:37.000Z"
   },
   {
    "topic": "Spazio",
@@ -1179,17 +1256,6 @@
    "date": "2026-12-29T23:09:36.000Z"
   },
   {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "NASA",
-   "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
-   "title": "NASA Awards Program Analysis, Support Services Contract",
-   "summary": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with…",
-   "detail": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, […]",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/04/nasa-meatball-1.webp?w=1920",
-   "date": "2026-12-29T21:05:59.000Z"
-  },
-  {
    "topic": "Tecnologia",
    "type": "notizia",
    "source": "Ars Technica",
@@ -1421,17 +1487,6 @@
    "date": "2026-12-27T14:39:56.000Z"
   },
   {
-   "topic": "Musica",
-   "type": "notizia",
-   "source": "Pitchfork",
-   "url": "https://pitchfork.com/story/frank-ocean-debuts-new-song/",
-   "title": "Frank Ocean Debuts New Song",
-   "summary": "The sparse, currently untitled track features actress Taylor Russell",
-   "detail": "The sparse, currently untitled track features actress Taylor Russell",
-   "image": "https://media.pitchfork.com/photos/6b255f31895cb77a87305598/master/pass/frank-ocean-new-album.jpg",
-   "date": "2026-12-27T13:51:38.000Z"
-  },
-  {
    "topic": "Elettronica",
    "type": "notizia",
    "source": "IEEE Spectrum",
@@ -1465,28 +1520,6 @@
    "date": "2026-12-25T00:06:55.000Z"
   },
   {
-   "topic": "Musica",
-   "type": "notizia",
-   "source": "Pitchfork",
-   "url": "https://pitchfork.com/story/the-blue-niles-robert-bell-dies-at-74/",
-   "title": "The Blue Nile’s Robert Bell Dies at 74",
-   "summary": "The band’s co-founder and multi-instrumentalist met Paul Buchanan and Paul Joseph “PJ” Moore at the University of Glasgow",
-   "detail": "The band’s co-founder and multi-instrumentalist met Paul Buchanan and Paul Joseph “PJ” Moore at the University of Glasgow",
-   "image": "https://media.pitchfork.com/photos/6b2abf94b2d54d934073450c/master/pass/GettyImages-1327644938.jpg",
-   "date": "2026-12-24T22:45:07.000Z"
-  },
-  {
-   "topic": "Musica",
-   "type": "notizia",
-   "source": "Pitchfork",
-   "url": "https://pitchfork.com/story/jungle-brothers-dj-sammy-b-dies-at-59/",
-   "title": "Jungle Brothers’ DJ Sammy B Dies at 59",
-   "summary": "The co-founder of the Native Tongues rap trio fused hip-hop, jazz, funk, and house into his unmistakable sound",
-   "detail": "The co-founder of the Native Tongues rap trio fused hip-hop, jazz, funk, and house into his unmistakable sound",
-   "image": "https://media.pitchfork.com/photos/6b2d97289593ca232e5e184d/master/pass/GettyImages-1574907169.jpg",
-   "date": "2026-12-24T22:31:32.000Z"
-  },
-  {
    "topic": "Salute",
    "type": "notizia",
    "source": "BBC Health",
@@ -1496,17 +1529,6 @@
    "detail": "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday.",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2e59/live/7802c5b0-ffe4-11f1-857b-116d6e26972c.jpg",
    "date": "2026-12-24T22:28:24.000Z"
-  },
-  {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "IEEE Spectrum",
-   "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
-   "title": "IEEE Commemorates 150 Years of the Telephone",
-   "summary": "You might not think twice about calling your distant friends and family to share news. But someone who wanted to do so before the invention of the telephone 150 years ago would have had to send a…",
-   "detail": "You might not think twice about calling your distant friends and family to share news. But someone who wanted to do so before the invention of the telephone 150 years ago would have had to send a letter, which might have taken weeks or months to be delivered. It wasn’t until 1876 that Alexander Graham Bell made the first phone call using his harmonic telegraph. To celebrate the 150th anniversary of Bell’s achievement, IEEE cohosted an event marking the anniversary of his foundational patent being granted. The event was held at the U.S. Patent and Trademark Office ’s (USPTO) headquarters in Washington, D.C. IEEE collaborated with descendents of Bell, AT&T , the U.S. Library of Congress ,…",
-   "image": "https://spectrum.ieee.org/media-library/a-replica-of-alexander-graham-bells-liquid-transmitter-which-consists-of-a-funnel-shaped-diaphragm-with-a-needle-at-the-bottom.jpg?id=68992396&width=980",
-   "date": "2026-12-24T19:00:03.000Z"
   },
   {
    "topic": "Salute",
@@ -1716,17 +1738,6 @@
    "detail": "Countries at this month’s United Nations Climate Change Conference could not reach consensus, after clashes over fossil fuel phase-out and climate finance derailed negotiations",
    "image": "https://th-thumbnailer.cdn-si-edu.com/olVsQmyH9FoiHqMgFzn25jmH5GI=/420x240/filters:focal(355x237:356x238)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/df/18/df187712-e67d-4a10-8629-782b11326887/gettyimages-2305334274.jpg",
    "date": "2026-11-24T17:35:08.000Z"
-  },
-  {
-   "topic": "Natura",
-   "type": "notizia",
-   "source": "Smithsonian",
-   "url": "https://www.smithsonianmag.com/science-nature/the-search-for-a-top-dark-matter-candidate-was-losing-hope-then-came-a-potential-signal-will-it-be-enough-to-energize-the-struggling-field-180989923/",
-   "title": "The Search for a Top Dark Matter Candidate Was Losing Hope. Then Came a Potential Signal. Will It Be Enough to Energize the Struggling Field?",
-   "summary": "Physicists were growing weary with WIMPs, one proposed contender for the particles that make up dark matter. Despite their new cautious optimism, many challenges remain",
-   "detail": "Physicists were growing weary with WIMPs, one proposed contender for the particles that make up dark matter. Despite their new cautious optimism, many challenges remain",
-   "image": "https://th-thumbnailer.cdn-si-edu.com/p2im_76E7upKmMHONuqz2w2AEtA=/420x240/filters:focal(1368x912:1369x913)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/b9/fb/b9fbbcf1-9c5a-4a52-9688-1a24f8954445/laboratori_nazionali_del_gran_sasso_infn_tqb1_2014-02.jpg",
-   "date": "2026-11-20T20:50:38.000Z"
   },
   {
    "topic": "Tecnologia",
