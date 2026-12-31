@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:16:21.822Z",
+ "updated": "2026-12-31T17:50:09.402Z",
  "items": [
   {
    "topic": "Storia",
@@ -10,7 +10,7 @@
    "summary": "In Cina viene inaugurato il primo tratto ferroviario servito da un treno a levitazione magnetica, che raggiunge i 430 km/h.",
    "detail": "In Cina viene inaugurato il primo tratto ferroviario servito da un treno a levitazione magnetica, che raggiunge i 430 km/h. — La Cina, ufficialmente la Repubblica Popolare Cinese, è uno Stato dell'Asia orientale. La Repubblica Popolare Cinese è stata in passato indicata come Cina popolare o Cina comunista, al fine di distinguerla dalla Repubblica di Cina, lo Stato che l'ha preceduta e della quale ha ereditato quasi l'intero territorio, indicata invece come Cina Nazionalista o, dal 1949, Taiwan : ambedue le entità statali reclamano il controllo sul territorio della Cina continentale non essendo stato concordato un patto politico dopo la pluridecennale guerra civile cinese. La R.P.C. con oltre 1 miliardo e 414 milioni di abitanti è il secondo Stato più popoloso del mondo, dopo l'India.",
    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/langit-960px-Flag_of_the_People%27s_Republic_of_China.svg.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "date": "2026-12-31T09:16:13.856Z"
+   "date": "2026-12-31T17:49:59.037Z"
   },
   {
    "topic": "Storia",
@@ -21,29 +21,623 @@
    "summary": "Il presidente degli Stati Uniti d'America Harry Truman proclama ufficialmente la fine delle ostilità della seconda guerra mondiale (per quanto riguarda gli Stati Uniti).",
    "detail": "Il presidente degli Stati Uniti d'America Harry Truman proclama ufficialmente la fine delle ostilità della seconda guerra mondiale (per quanto riguarda gli Stati Uniti). — Il presidente degli Stati Uniti d'America è il capo di Stato e il capo del governo degli Stati Uniti d'America. Il presidente è responsabile delle funzioni esecutive del governo federale ed è anche il comandante in capo delle Forze armate statunitensi.",
    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Seal_of_the_President_of_the_United_States.svg/langit-3840px-Seal_of_the_President_of_the_United_States.svg.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "date": "2026-12-31T09:16:13.856Z"
+   "date": "2026-12-31T17:49:59.037Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/vaticano/notizie/2026/12/31/il-papa-guardiamo-il-mondo-dal-basso-con-gli-occhi-di-chi-soffre_1d8d7ce4-95e2-4c32-b427-996c774c5aad.html",
+   "title": "Il Papa: 'Guardiamo il mondo dal basso, con gli occhi di chi soffre'",
+   "summary": "Leone XIV prega per Roma: 'Possiamo diventare tessitori di speranza'. A San Pietro anche il sindaco Gualtieri",
+   "detail": "Leone XIV prega per Roma: 'Possiamo diventare tessitori di speranza'. A San Pietro anche il sindaco Gualtieri",
+   "image": "",
+   "date": "2026-12-31T17:22:27.000Z"
+  },
+  {
+   "topic": "Musica",
+   "type": "notizia",
+   "source": "Pitchfork",
+   "url": "https://pitchfork.com/story/groupers-liz-harris-surprise-releases-new-album-engine/",
+   "title": "Grouper’s Liz Harris Surprise Releases New Album Engine",
+   "summary": "Operating as Nivhek, the ambient musician puts on an auto mechanic’s jumpsuit for a collection of revs, vrooms, and clangs",
+   "detail": "Operating as Nivhek, the ambient musician puts on an auto mechanic’s jumpsuit for a collection of revs, vrooms, and clangs",
+   "image": "https://media.pitchfork.com/photos/6b368b1eefece07707008914/master/pass/Grouper,%20photo%20by%20Nina%20Corcoran.png",
+   "date": "2026-12-31T17:07:08.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/crans-montana-rimossi-i-teli-bianchi-che-coprivano-il-memoriale_d9784403-4224-4af2-a245-d76e7d1d9c11.html",
+   "title": "Crans-Montana, rimossi i teli bianchi che coprivano il memoriale. Meloni ai familiari: 'L'Italia si stringe a voi, non siete soli'",
+   "summary": "I familiari delle vittime si raccoglieranno davanti al Constellation. Domani la cerimonia ufficiale",
+   "detail": "I familiari delle vittime si raccoglieranno davanti al Constellation. Domani la cerimonia ufficiale",
+   "image": "",
+   "date": "2026-12-31T17:02:52.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/calcio-il-real-perde-coutois-per-tre-settimane-infortunio-alla-caviglia_f91409c5-d783-455f-8940-d54945ef5d5d.html",
+   "title": "Calcio: il Real perde Coutois per tre settimane, infortunio alla caviglia",
+   "summary": "Il portiere potrebbe saltare sette partite tra Liga, Coppa del Re e Champions",
+   "detail": "Il portiere potrebbe saltare sette partite tra Liga, Coppa del Re e Champions",
+   "image": "",
+   "date": "2026-12-31T16:25:26.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/31/atletica-battocletti-cala-il-poker-e-vince-la-sua-quarta-boclassic_2fdf3c3a-80eb-4272-90fe-2efd44da062a.html",
+   "title": "Atletica: Battocletti cala il poker e vince la sua quarta BOclassic",
+   "summary": "Guerra eccezionale secondo, Crippa quinto dopo una caduta",
+   "detail": "Guerra eccezionale secondo, Crippa quinto dopo una caduta",
+   "image": "",
+   "date": "2026-12-31T16:23:34.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/calcio-lecce-berisha-e-pierotti-migliorano-per-la-partita-a-como_367aeed7-b135-4d16-a07d-c5ba6e8ac404.html",
+   "title": "Calcio: Lecce, Berisha e Pierotti migliorano per la partita a Como",
+   "summary": "Ancora fuori Ilic e Gandelman. Calabrò conferma il 4-3-3",
+   "detail": "Ancora fuori Ilic e Gandelman. Calabrò conferma il 4-3-3",
+   "image": "",
+   "date": "2026-12-31T16:20:09.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/calcio-frosinone-oyono-si-ferma-per-infortunio_f0678e8f-4115-4964-a268-b9a47e11031c.html",
+   "title": "Calcio: Frosinone, Oyono si ferma per infortunio",
+   "summary": "Il terzino ha un problema alla caviglia destra. Tempi di recupero incerti",
+   "detail": "Il terzino ha un problema alla caviglia destra. Tempi di recupero incerti",
+   "image": "",
+   "date": "2026-12-31T16:18:04.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/31/djokovic-dopo-la-sconfitta-al-six-kings-musetti-ha-giocato-in-modo-incredibile_f3a6b3f4-ee5d-40d4-b052-2daf079af6f3.html",
+   "title": "Djokovic dopo la sconfitta al Six Kings: 'Musetti ha giocato in modo incredibile'",
+   "summary": "Il serbo: \"Ho dato tutto, si sarà visto. Voglio tornare l'anno prossimo\"",
+   "detail": "Il serbo: \"Ho dato tutto, si sarà visto. Voglio tornare l'anno prossimo\"",
+   "image": "",
+   "date": "2026-12-31T16:17:26.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/genoa-primo-allenamento-per-lucca-gia-a-disposizione-a-cagliari_cea250da-07ef-4f17-a07c-aa8ff02d0f5b.html",
+   "title": "Genoa: primo allenamento per Lucca, già a disposizione a Cagliari",
+   "summary": "Out Colombo, Messias e Nuredini. Vitinha verso cessione proprio al club sardo",
+   "detail": "Out Colombo, Messias e Nuredini. Vitinha verso cessione proprio al club sardo",
+   "image": "",
+   "date": "2026-12-31T16:09:47.000Z"
+  },
+  {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "Space.com",
+   "url": "https://www.space.com/astronomy/earth/nasas-osiris-apex-probe-used-earth-as-a-stand-in-to-practice-hunting-for-habitable-planets",
+   "title": "NASA's OSIRIS-APEX probe used Earth as a stand-in to practice hunting for habitable planets",
+   "summary": "NASA's OSIRIS-APEX studied Earth as if it were a distant exoplanet, using sunlight glinting off the oceans to help scientists search for habitable worlds.",
+   "detail": "NASA's OSIRIS-APEX studied Earth as if it were a distant exoplanet, using sunlight glinting off the oceans to help scientists search for habitable worlds.",
+   "image": "https://cdn.mos.cms.futurecdn.net/ootgM6q9HhePJ7jhSXHbv8-1920-80.png",
+   "date": "2026-12-31T16:00:00.000Z"
+  },
+  {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "Space.com",
+   "url": "https://www.space.com/space-exploration/artemis/party-at-the-artemis-launch-pad-space-photo-of-the-day-for-dec-31-2026",
+   "title": "Party at the Artemis launch pad | Space photo of the day for Dec. 31, 2026",
+   "summary": "NASA's employees and their families came out to celebrate the Artemis team’s accomplishments in 2026 on Tuesday, Dec. 29 at the Kennedy Space Center Launch Complex 39B in Florida.",
+   "detail": "NASA's employees and their families came out to celebrate the Artemis team’s accomplishments in 2026 on Tuesday, Dec. 29 at the Kennedy Space Center Launch Complex 39B in Florida.",
+   "image": "https://cdn.mos.cms.futurecdn.net/aPctXRhVV6RR6og4RcHZV-1920-80.jpg",
+   "date": "2026-12-31T15:52:16.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/31/vasco-rossi-saluto-un-anno-supervissuto-l8-gennaio-2027-prima-folata-di-musica_fc26a499-c399-4ade-bd98-a1b63cb0263a.html",
+   "title": "Vasco Rossi, 'saluto un anno supervissuto, l'8 gennaio 2027 prima folata di musica'",
+   "summary": "Il bilancio sui social: \"Vado al massimo, vado a gonfie vele!\"",
+   "detail": "Il bilancio sui social: \"Vado al massimo, vado a gonfie vele!\"",
+   "image": "",
+   "date": "2026-12-31T15:49:37.000Z"
+  },
+  {
+   "topic": "Musica",
+   "type": "notizia",
+   "source": "Pitchfork",
+   "url": "https://pitchfork.com/story/atlanta-rapper-lil-tony-arrested-on-murder-charge/",
+   "title": "Atlanta Rapper Lil Tony Arrested on Murder Charge",
+   "summary": "Police have linked the rapper to a 2025 shooting in his hometown",
+   "detail": "Police have linked the rapper to a 2025 shooting in his hometown",
+   "image": "https://media.pitchfork.com/photos/6a18bfeb67b26820db61de2b/master/pass/Pitchfork%20News%20Banner.png",
+   "date": "2026-12-31T15:44:06.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/manchester-united-mainoo-i-metodi-di-pochettino-cominciano-a-dare-frutti_bcc6ad51-d37a-4232-9bb5-d289cac53471.html",
+   "title": "Manchester United: Mainoo, \"i metodi di Pochettino cominciano a dare frutti\"",
+   "summary": "Con nuovo allenatore due vittorie nelle ultime due partite",
+   "detail": "Con nuovo allenatore due vittorie nelle ultime due partite",
+   "image": "",
+   "date": "2026-12-31T15:43:29.000Z"
+  },
+  {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "NASA",
+   "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+   "title": "Artemis III SLS Short Stack Rolls Out",
+   "summary": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at…",
+   "detail": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s core stage and twin solid rocket boosters, […]",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261228-admin-0011orig.jpg?w=1365",
+   "date": "2026-12-31T15:38:20.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/31/la-venaria-reale-piu-di-600mila-visitatori-nel-2026_593f3e9f-e3a4-4588-b4f3-fdac4cd9a0e9.html",
+   "title": "La Venaria Reale, più di 600mila visitatori nel 2026",
+   "summary": "Nel 2027 venti anni dalla riapertura della Reggia e 30 dal riconoscimento Unesco",
+   "detail": "Nel 2027 venti anni dalla riapertura della Reggia e 30 dal riconoscimento Unesco",
+   "image": "",
+   "date": "2026-12-31T15:35:27.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/31/al-museo-egizio-12-milioni-di-ingressi-anche-nel-2026_371edd2a-6c61-4844-a053-3a4d0c8bff18.html",
+   "title": "Al Museo Egizio +1,2 milioni di ingressi anche nel 2026",
+   "summary": "Crescono gli ingressi dei giovani (+8%) e delle persone con disabilità (+10%)",
+   "detail": "Crescono gli ingressi dei giovani (+8%) e delle persone con disabilità (+10%)",
+   "image": "",
+   "date": "2026-12-31T15:18:14.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "BBC Business",
+   "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+   "title": "Why has the US banned Chinese cars?",
+   "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+   "detail": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg",
+   "date": "2026-12-31T15:16:36.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/calcio-il-napoli-ufficializza-lacquisto-di-andre_79afe1ea-f0bf-43f7-a6b1-5ad77acc9001.html",
+   "title": "Calcio: il Napoli ufficializza l'acquisto di André",
+   "summary": "Le prime parole del brasiliano, \"Mi piace questo ambiente, spero di fare bene\"",
+   "detail": "Le prime parole del brasiliano, \"Mi piace questo ambiente, spero di fare bene\"",
+   "image": "",
+   "date": "2026-12-31T15:12:27.000Z"
+  },
+  {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "Space.com",
+   "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-31-2026",
+   "title": "On this day in space! Dec. 31, 2004: NASA's Cassini spacecraft flies by Saturn's walnut moon Iapetus",
+   "summary": "On Dec. 31, 2004, NASA's Cassini spacecraft flew by Iapetus, Saturn's third largest moon. Here's why the flyby mattered.",
+   "detail": "On Dec. 31, 2004, NASA's Cassini spacecraft flew by Iapetus, Saturn's third largest moon. Here's why the flyby mattered.",
+   "image": "https://cdn.mos.cms.futurecdn.net/mSFbQZis6rbsGLNVd5AiZb-1920-80.jpg",
+   "date": "2026-12-31T15:07:30.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/31/paper-cup-holds-a-tune/",
+   "title": "Paper Cup Holds a Tune",
+   "summary": "Many of us may remember suspending a taut string between two paper cups or tin cans to make a string telephone. The back-and-forth motion of the transmitting cup’s base is …read more",
+   "detail": "Many of us may remember suspending a taut string between two paper cups or tin cans to make a string telephone. The back-and-forth motion of the transmitting cup’s base is …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/stringraphy_3_pane.png",
+   "date": "2026-12-31T15:00:58.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+   "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+   "detail": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+   "date": "2026-12-31T14:55:56.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/calcio-cagliari-in-emergenza-con-il-genoa-tra-infortuni-e-mercato_91ace35e-dea0-408f-95d5-35080002d0ac.html",
+   "title": "Calcio: Cagliari in emergenza con il Genoa tra infortuni e mercato",
+   "summary": "In uscita Mina, Kevin Carlos e Nzola. Pisacane recupera Mendy",
+   "detail": "In uscita Mina, Kevin Carlos e Nzola. Pisacane recupera Mendy",
+   "image": "",
+   "date": "2026-12-31T14:52:45.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/calcio-udinese-napoli-vietata-ai-residenti-nella-provincia-partenopea_74af49a1-4816-4b11-80c0-caec5dbb9fa7.html",
+   "title": "Calcio: Udinese-Napoli vietata ai residenti nella provincia partenopea",
+   "summary": "Il prefetto ha anche disposto vendita settore ospiti solo con tessera tifoso",
+   "detail": "Il prefetto ha anche disposto vendita settore ospiti solo con tessera tifoso",
+   "image": "",
+   "date": "2026-12-31T14:42:19.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/borsa-europa-contrastata-a-fine-anno-parigi-032-londra-005_0e24732e-825d-4647-920b-20d548aa42ad.html",
+   "title": "Borsa: Europa contrastata a fine anno, Parigi -0,32%, Londra +0,05%",
+   "summary": "Il balzo del greggio spinge i petroliferi e frena le compagnie aeree",
+   "detail": "Il balzo del greggio spinge i petroliferi e frena le compagnie aeree",
+   "image": "",
+   "date": "2026-12-31T14:25:09.000Z"
+  },
+  {
+   "topic": "Scienza",
+   "type": "notizia",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261230080903.htm",
+   "title": "A tiny chip reveals a hidden weakness in a rare kidney cancer",
+   "summary": "Tiny tumor-on-a-chip models have revealed that two genetically similar cancers use surprisingly different strategies to secure their blood supply. The discovery exposes a hidden dependency in a rare…",
+   "detail": "Tiny tumor-on-a-chip models have revealed that two genetically similar cancers use surprisingly different strategies to secure their blood supply. The discovery exposes a hidden dependency in a rare kidney cancer that could point to new treatment opportunities.",
+   "image": "",
+   "date": "2026-12-31T14:14:30.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "IEEE Spectrum",
+   "url": "https://spectrum.ieee.org/weird-times-in-tech",
+   "title": "Here’s to a Year of Innovating Interestingly",
+   "summary": "I’ve been seeing a lot of live comedy lately. By “a lot,” I mean three shows in the last two months, which is more than the sum total in my life up to now. Why comedy? Because these are weird, often…",
+   "detail": "I’ve been seeing a lot of live comedy lately. By “a lot,” I mean three shows in the last two months, which is more than the sum total in my life up to now. Why comedy? Because these are weird, often troubling times, and I’m choosing to laugh instead of cry, or collapse, or binge-watch whatever. At last night’s show, generational rifts were a rich source of humor. Alpha, Z, millennials, X. As a late baby boomer, I’m pretty sure I was the oldest person in the room. I laughed at the jokes, because they were funny, even if I don’t really buy into antipathy based on sweeping generalizations about age. (OK, I’m a boomer, and memes are not my love language. But that’s all I will concede.) This…",
+   "image": "https://spectrum.ieee.org/media-library/photo-illustration-of-a-glass-of-water-overlaid-with-a-graph-showing-levels-of-optimism-from-2025-to-2027.png?id=68993448&width=980",
+   "date": "2026-12-31T14:00:03.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/31/il-museo-del-cinema-uno-dei-piu-visitati-in-piemonte-760mila-ingressi_95def03f-8015-40fc-a2ff-c45244c5dda9.html",
+   "title": "Il Museo del Cinema uno dei più visitati in Piemonte, 760mila ingressi nel 2026",
+   "summary": "Confermati i dati dell'anno precedente, grande successo per la mostra sui dinosauri",
+   "detail": "Confermati i dati dell'anno precedente, grande successo per la mostra sui dinosauri",
+   "image": "",
+   "date": "2026-12-31T13:48:44.000Z"
   },
   {
    "topic": "Mondo",
    "type": "notizia",
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-   "title": "Dozens feared dead after avalanche buries Kashmir village",
-   "summary": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
-   "detail": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg",
-   "date": "2026-12-31T09:06:05.000Z"
+   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+   "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+   "detail": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f470/live/ad91b410-0526-11f2-857b-116d6e26972c.jpg",
+   "date": "2026-12-31T13:29:33.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/prosegue-il-balzo-del-greggio-e-del-gas-dopo-gli-incidenti-di-hormuz_3e38defc-a071-4806-acc9-35bac0dfee46.html",
+   "title": "Prosegue il balzo del greggio e del gas dopo gli incidenti di Hormuz",
+   "summary": "Il Brent sopra quota 89 dollari mentre il metano supera i 66,5 euro",
+   "detail": "Il Brent sopra quota 89 dollari mentre il metano supera i 66,5 euro",
+   "image": "",
+   "date": "2026-12-31T13:23:46.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/31/al-via-la-stagione-sinfonica-2027-del-petruzzelli-dedicata-a-beethoven_2a7dd8a7-2fdc-4526-b2da-6a0b8ccd994d.html",
+   "title": "Al via la stagione sinfonica 2027 del Petruzzelli dedicata a Beethoven",
+   "summary": "Il 3 gennaio concerto del coro e dell'orchestra del teatro diretto da Giulio Cilona",
+   "detail": "Il 3 gennaio concerto del coro e dell'orchestra del teatro diretto da Giulio Cilona",
+   "image": "",
+   "date": "2026-12-31T13:23:24.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/uilm-fismic-licenziati-via-email-40-lavoratori-della-logitech-di-melfi_a2168cd9-9e90-4d10-813c-098af87eca2f.html",
+   "title": "Uilm-Fismic, licenziati via email 40 lavoratori della Logitech di Melfi",
+   "summary": "'Un atto di inaudita gravità e di totale irresponsabilità sociale'",
+   "detail": "'Un atto di inaudita gravità e di totale irresponsabilità sociale'",
+   "image": "",
+   "date": "2026-12-31T13:02:11.000Z"
+  },
+  {
+   "topic": "Tecnologia",
+   "type": "notizia",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+   "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+   "summary": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
+   "detail": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1486128235-1152x648.jpg",
+   "date": "2026-12-31T13:00:55.000Z"
+  },
+  {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "Space.com",
+   "url": "https://www.space.com/stargazing/15-must-see-skywatching-events-in-2027-from-supermoons-to-the-eclipse-of-the-century",
+   "title": "15 must-see skywatching events in 2027, from supermoons to the 'eclipse of the century'",
+   "summary": "Two solar eclipses, a brilliant Mars and Jupiter, two supermoons and meteor showers under dark skies will make 2027 an exceptional year for skywatchers. Here are the dates you need to know.",
+   "detail": "Two solar eclipses, a brilliant Mars and Jupiter, two supermoons and meteor showers under dark skies will make 2027 an exceptional year for skywatchers. Here are the dates you need to know.",
+   "image": "https://cdn.mos.cms.futurecdn.net/DRNMzyLJ434QQJbabnrgKk-1920-80.jpg",
+   "date": "2026-12-31T13:00:00.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/31/dal-teatro-a-rai3-francesco-il-folle-che-aveva-ragione-con-giorgio_0404b2ba-d7a0-4850-b191-ae311fd35497.html",
+   "title": "Dal teatro a Rai3, \"Francesco, il folle che aveva ragione\" con Giorgio Pasotti",
+   "summary": "Il 3 gennaio. Con Angelica Bove, Amara, Giovanni Caccamo, Mario Incudine",
+   "detail": "Il 3 gennaio. Con Angelica Bove, Amara, Giovanni Caccamo, Mario Incudine",
+   "image": "",
+   "date": "2026-12-31T12:43:09.000Z"
   },
   {
    "topic": "Mondo",
    "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/ucraina-bombe-prima-della-tregua.-trump-sente-putin-nuovo-round_d349c7be-9b49-461c-b05e-a16477fa78b5.html",
-   "title": "Ucraina, bombe prima della tregua. Trump sente Putin: 'Nuovo round di negoziati a gennaio'",
-   "summary": "Nel colloquio telefonico il presidente russo ha sottolineato che 'Mosca non vuole un breve armistizio ma una pace solida'",
-   "detail": "Nel colloquio telefonico il presidente russo ha sottolineato che 'Mosca non vuole un breve armistizio ma una pace solida'",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+   "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+   "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+   "detail": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg",
+   "date": "2026-12-31T12:33:17.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/termespa-nel-2027-attese-nuove-acquisizioni_9644b16a-8035-4331-a8f2-0cadd1afedd7.html",
+   "title": "Terme&Spa, nel 2027 attese nuove acquisizioni",
+   "summary": "Del Regno: 'Vogliamo essere punto di riferimento europeo di wellness e healthy longevity'",
+   "detail": "Del Regno: 'Vogliamo essere punto di riferimento europeo di wellness e healthy longevity'",
    "image": "",
-   "date": "2026-12-31T09:04:18.000Z"
+   "date": "2026-12-31T12:31:54.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/caregiver-familiari-da-lunedi-4-gennaio-al-via-le-domande-di-riconoscimento-allinps_e99d2767-fc82-49a6-b03c-911e501ed515.html",
+   "title": "Caregiver familiari, da lunedì 4 gennaio al via le domande di riconoscimento all'Inps",
+   "summary": "'Non è un clic day', chiarisce l'Istituto nel fornire spiegazioni in una circolare",
+   "detail": "'Non è un clic day', chiarisce l'Istituto nel fornire spiegazioni in una circolare",
+   "image": "",
+   "date": "2026-12-31T12:27:59.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/31/morto-andrea-messuti-uno-dei-registi-del-day-time-di-amici_74d16920-d32c-48fc-bcd4-920ef9d60ede.html",
+   "title": "Morto Andrea Messuti, uno dei registi del day time di Amici",
+   "summary": "L'annuncio sui social: \"Ci manchi già tanto. Grazie per la passione e la strada fatta insieme\"",
+   "detail": "L'annuncio sui social: \"Ci manchi già tanto. Grazie per la passione e la strada fatta insieme\"",
+   "image": "",
+   "date": "2026-12-31T12:21:02.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/31/camera-torino-chiude-il-2026-con-101mila-visitatori-il-terzo-miglior-risultato_1cf608d9-cf02-45ad-84cc-dac50412e71f.html",
+   "title": "Camera Torino chiude il 2026 con 101mila visitatori, il terzo miglior risultato",
+   "summary": "Migliaia di visitatori anche per le iniziative in altre città e a Parigi",
+   "detail": "Migliaia di visitatori anche per le iniziative in altre città e a Parigi",
+   "image": "",
+   "date": "2026-12-31T12:10:16.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/31/emily-blunt-cosi-abbiamo-creato-con-spielberg-la-voce-degli-alieni_a85bf2fc-84a8-473a-b1cb-18956ef1f686.html",
+   "title": "Emily Blunt, 'così abbiamo creato con Spielberg la voce degli alieni senza l'IA'",
+   "summary": "Protagonista di Disclosure Day per cui è candidata ai Critics Choice e ai Golden Globe",
+   "detail": "Protagonista di Disclosure Day per cui è candidata ai Critics Choice e ai Golden Globe",
+   "image": "",
+   "date": "2026-12-31T12:08:49.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/libri/2026/12/31/il-vecchione-di-altan-aspetta-il-conto-alla-rovescia-in-piazza-maggiore_64613be3-c025-4749-93a0-c9fdb3d6ee57.html",
+   "title": "Il Vecchione di Altan aspetta il conto alla rovescia in piazza Maggiore",
+   "summary": "Tanti residenti e turisti in posa per un selfie prima del tradizionale incendio",
+   "detail": "Tanti residenti e turisti in posa per un selfie prima del tradizionale incendio",
+   "image": "",
+   "date": "2026-12-31T12:07:12.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "BBC Business",
+   "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+   "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+   "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
+   "detail": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9853/live/28b6cd60-0509-11f2-83aa-1be806eb3ef7.jpg",
+   "date": "2026-12-31T12:06:55.000Z"
+  },
+  {
+   "topic": "Tecnologia",
+   "type": "notizia",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+   "title": "The best cars Ars Technica drove in 2026",
+   "summary": "Here are the vehicles that pushed our buttons this year—in a good way.",
+   "detail": "Here are the vehicles that pushed our buttons this year—in a good way.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-cars-2026-1152x648.jpg",
+   "date": "2026-12-31T12:00:03.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/31/found-on-a-cd-the-source-for-microsoft-windows-3-1/",
+   "title": "Found on a CD: The Source For Microsoft Windows 3.1",
+   "summary": "Over Christmas, the source code for Microsoft Windows 3.1 was put up as a torrent on archive.org by a user called [cysjunk]. It’s purported to be the version shipped with …read more",
+   "detail": "Over Christmas, the source code for Microsoft Windows 3.1 was put up as a torrent on archive.org by a user called [cysjunk]. It’s purported to be the version shipped with …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/win31-leak-featured.jpg",
+   "date": "2026-12-31T12:00:01.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/bankitalia-celebra-i-25-anni-delleuro-installazione-su-palazzo-koch_8070d2e7-519b-42c6-a342-92da4e8c4645.html",
+   "title": "Bankitalia celebra i 25 anni dell'euro, installazione su Palazzo Koch",
+   "summary": "Altre iniziative celebrative in programma per tutto il 2027",
+   "detail": "Altre iniziative celebrative in programma per tutto il 2027",
+   "image": "",
+   "date": "2026-12-31T11:49:27.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/borsa-europa-debole-nellultima-ora-di-scambi-parigi-06_d6bb1011-fb4a-49b5-b819-bed88add67b0.html",
+   "title": "Borsa: Europa debole nell'ultima ora di scambi, Parigi -0,6%",
+   "summary": "Seduta a ranghi ridotti, aperte anche Londra, Madrid e Amsterdam",
+   "detail": "Seduta a ranghi ridotti, aperte anche Londra, Madrid e Amsterdam",
+   "image": "",
+   "date": "2026-12-31T11:43:24.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/il-petrolio-corre-del-5-a-80-dollari-al-barile-con-le-nuove-tensioni-sulliran_f043c44a-cab3-4d80-bb46-93be91e4d47f.html",
+   "title": "Il petrolio corre, +5% a 88 dollari al barile con le nuove tensioni sull'Iran",
+   "summary": "Il Wti supera quota 80 dollari",
+   "detail": "Il Wti supera quota 80 dollari",
+   "image": "",
+   "date": "2026-12-31T11:12:01.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+   "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+   "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+   "detail": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4bdb/live/096f76c0-0502-11f2-b462-6bbda1ac84cb.jpg",
+   "date": "2026-12-31T11:08:35.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/il-bitcoin-su-51mila-dollari-con-segnali-consenso-su-sicurezza-quantistica_e9d24a92-2093-4050-84ed-cf5b673ee3a6.html",
+   "title": "Il Bitcoin su 51mila dollari con segnali consenso su sicurezza quantistica",
+   "summary": "Per la principale cripto rialzo del 4 per cento. Bene anche l'Ethereum",
+   "detail": "Per la principale cripto rialzo del 4 per cento. Bene anche l'Ethereum",
+   "image": "",
+   "date": "2026-12-31T11:04:48.000Z"
+  },
+  {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "Space.com",
+   "url": "https://www.space.com/astronomy/travel-through-cosmic-time-with-the-best-astronomy-images-of-2026",
+   "title": "Travel through cosmic time with the best astronomy images of 2026",
+   "summary": "Let's take a cosmic walk down memory lane.",
+   "detail": "Let's take a cosmic walk down memory lane.",
+   "image": "https://cdn.mos.cms.futurecdn.net/bqKnPxQD6oioxKGpGUdf7H-1920-80.jpg",
+   "date": "2026-12-31T11:00:00.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/battelli-risposta-agli-attacchi-cyber-non-puo-essere-solo-difensiva_453d9aea-3927-4552-98bf-1df7234b2e13.html",
+   "title": "Battelli, risposta agli attacchi cyber non può essere solo difensiva",
+   "summary": "Esperto Deloitte, 'siamo dentro tempesta perfetta, tema non riguarda solo la finanza'",
+   "detail": "Esperto Deloitte, 'siamo dentro tempesta perfetta, tema non riguarda solo la finanza'",
+   "image": "",
+   "date": "2026-12-31T10:58:56.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+   "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+   "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+   "detail": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/fa00/live/deace920-04cc-11f2-9537-e3c511590280.jpg",
+   "date": "2026-12-31T10:52:37.000Z"
+  },
+  {
+   "topic": "Salute",
+   "type": "notizia",
+   "source": "BBC Health",
+   "url": "https://www.bbc.co.uk/news/articles/cqx220kzwj7ro?at_medium=RSS&at_campaign=rss",
+   "title": "New year flu surge possible after Christmas meet-ups, despite fall in cases",
+   "summary": "Fewer people were in hospital with flu last week in England but cases could pick up again after the festive celebrations, say experts.",
+   "detail": "Fewer people were in hospital with flu last week in England but cases could pick up again after the festive celebrations, say experts.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9aad/live/83e000c0-051e-11f2-83aa-1be806eb3ef7.jpg",
+   "date": "2026-12-31T10:50:55.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+   "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+   "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
+   "detail": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4f63/live/00411a80-0517-11f2-b462-6bbda1ac84cb.jpg",
+   "date": "2026-12-31T10:11:44.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "BBC Business",
+   "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+   "title": "Household energy bills forecast to fall in spring - but by just 1%",
+   "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+   "detail": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e568/live/f3333160-04ef-11f2-b114-f7f97bf34b2c.jpg",
+   "date": "2026-12-31T09:21:59.000Z"
   },
   {
    "topic": "Elettronica",
@@ -57,59 +651,15 @@
    "date": "2026-12-31T09:00:12.000Z"
   },
   {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "BBC Business",
-   "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-   "title": "Household energy bills forecast to fall in spring - but by just 1%",
-   "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-   "detail": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e568/live/f3333160-04ef-11f2-b114-f7f97bf34b2c.jpg",
-   "date": "2026-12-31T08:58:57.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/uomo-trovato-morto-a-firenze-ipotesi-omicidio_3bc43ab1-7c29-45d9-8c29-5b8955e6b2f3.html",
-   "title": "Uomo trovato morto in strada a Firenze, per la polizia potrebbe essere un omicidio",
-   "summary": "Vittima era in strada, indaga la polizia",
-   "detail": "Vittima era in strada, indaga la polizia",
-   "image": "",
-   "date": "2026-12-31T08:46:28.000Z"
-  },
-  {
    "topic": "Mondo",
    "type": "notizia",
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-   "title": "Exhausted Cubans want lives to improve but question whether US strikes will help",
+   "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
    "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
    "detail": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d5da/live/3dc6fd60-04f0-11f2-b114-f7f97bf34b2c.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg",
    "date": "2026-12-31T08:35:33.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-   "title": "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage",
-   "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-   "detail": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7572/live/28a70310-0452-11f2-b858-7d969661e661.jpg",
-   "date": "2026-12-31T08:27:19.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/borsa-leuropa-apre-incerta-londra-01_393bff1d-abe4-4017-a151-20e4f1b0a433.html",
-   "title": "Borsa: l'Europa apre incerta, Londra +0,1%",
-   "summary": "Deboli Parigi, Amsterdam e Madrid. Chiuse Milano, Francoforte e i mercati dei bond",
-   "detail": "Deboli Parigi, Amsterdam e Madrid. Chiuse Milano, Francoforte e i mercati dei bond",
-   "image": "",
-   "date": "2026-12-31T08:12:57.000Z"
   },
   {
    "topic": "Economia",
@@ -123,50 +673,6 @@
    "date": "2026-12-31T08:11:04.000Z"
   },
   {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/il-prezzo-del-rame-corre-8-dopo-nuove-tariffe-usa-e-crollo-produzione_4bcb77cc-7b96-4ed6-a233-00f1e89c39ec.html",
-   "title": "Il prezzo del rame corre (+8%) dopo nuove tariffe Usa e crollo produzione in Cile",
-   "summary": "Negli Stati Uniti aumenti anche a due cifre",
-   "detail": "Negli Stati Uniti aumenti anche a due cifre",
-   "image": "",
-   "date": "2026-12-31T07:54:23.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/il-gas-parte-in-rialzo-27-a-656-euro-al-megawattora_0468d750-d57b-4e74-b954-0d9ecdbc344d.html",
-   "title": "Il gas parte in rialzo (+2,7%) a 65,6 euro al Megawattora",
-   "summary": "Sul mercato di Amsterdam di riferimento per l'Europa",
-   "detail": "Sul mercato di Amsterdam di riferimento per l'Europa",
-   "image": "",
-   "date": "2026-12-31T07:34:16.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/-petrolio-in-forte-rialzo-4-_6d8e6cbb-17ea-4499-a37a-2fb53ca677d8.html",
-   "title": "++ Petrolio in forte rialzo, +4% ++",
-   "summary": "Wti a 79,88 dollari al barile, Brent a 87,97",
-   "detail": "Wti a 79,88 dollari al barile, Brent a 87,97",
-   "image": "",
-   "date": "2026-12-31T07:32:59.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/borsa-lasia-tiene-dopo-i-verbali-fed-bene-i-listini-cinesi_895e2805-cd01-4d1d-b58a-5cbd63e13eda.html",
-   "title": "Borsa: l'Asia tiene dopo i verbali Fed, bene i listini cinesi",
-   "summary": "In Europa future incerti, chiuse per tutta la giornata Milano e Francoforte",
-   "detail": "In Europa future incerti, chiuse per tutta la giornata Milano e Francoforte",
-   "image": "",
-   "date": "2026-12-31T07:32:44.000Z"
-  },
-  {
    "topic": "Mondo",
    "type": "notizia",
    "source": "BBC News",
@@ -178,37 +684,15 @@
    "date": "2026-12-31T07:20:23.000Z"
   },
   {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/prezzo-delloro-in-rialzo-spot-scambiato-a-3.57216-dollari_0316fd3d-05a5-4803-a2e2-cb3ebbf0d258.html",
-   "title": "Prezzo dell'oro in rialzo, Spot scambiato a 3.572,16 dollari",
-   "summary": "Quotazione sale dell'1,33%",
-   "detail": "Quotazione sale dell'1,33%",
-   "image": "",
-   "date": "2026-12-31T07:11:43.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/euro-in-lieve-calo-scambiato-a-1.0588-dollari_0f9f8416-33a2-4bce-9b5e-39bb223b7cb2.html",
-   "title": "Euro in lieve calo, scambiato a 1.0588 dollari",
-   "summary": "Moneta unica passa di mano a 172.0300 yen",
-   "detail": "Moneta unica passa di mano a 172.0300 yen",
-   "image": "",
-   "date": "2026-12-31T07:08:23.000Z"
-  },
-  {
    "topic": "Mondo",
    "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "title": "New year ceasefire between Russia and Ukraine appears to be holding",
-   "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-   "detail": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
-   "date": "2026-12-31T06:49:42.000Z"
+   "source": "ANSA",
+   "url": "https://www.ansa.it/canale_scienza/notizie/fisica_matematica/2026/12/31/trasportato-ai-confini-del-mondo-quantistico-il-piu-grande-oggetto-di-sempre_1badc233-fbcf-474e-aee9-7f4895103d08.html",
+   "title": "Trasportato ai confini del mondo quantistico il più grande oggetto di sempre",
+   "summary": "E’ un cubetto spesso come un capello, può aiutare a capire gli effetti della gravità",
+   "detail": "E’ un cubetto spesso come un capello, può aiutare a capire gli effetti della gravità",
+   "image": "",
+   "date": "2026-12-31T07:10:17.000Z"
   },
   {
    "topic": "Mondo",
@@ -220,28 +704,6 @@
    "detail": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4c91/live/811c7d20-04e0-11f2-8a76-153b45d63ab9.png",
    "date": "2026-12-31T06:48:52.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/canale_scienza/notizie/ricerca_istituzioni/2026/12/31/mondiali-di-calcio-guerre-e-sanremo-i-bluff-delle-profezie-2026_3d748e89-fb95-4070-8e08-aa37cb4fb315.html",
-   "title": "Mondiali di calcio, guerre e Sanremo, i bluff delle profezie 2026",
-   "summary": "Il Cicap controlla le previsioni di astrologi e veggenti",
-   "detail": "Il Cicap controlla le previsioni di astrologi e veggenti",
-   "image": "",
-   "date": "2026-12-31T06:38:36.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-   "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-   "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-   "detail": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/fa00/live/deace920-04cc-11f2-9537-e3c511590280.jpg",
-   "date": "2026-12-31T06:32:41.000Z"
   },
   {
    "topic": "Elettronica",
@@ -275,17 +737,6 @@
    "detail": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--one/countdownone_oli_20240907.jpg?w=1440&h=1600&fit=clip",
    "date": "2026-12-31T05:00:00.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/borsa-hong-kong-in-lieve-rialzo-ma-chiude-lanno-in-calo-di-oltre-l11_72503dab-c46f-478d-9d41-bef25c857a8f.html",
-   "title": "Borsa: Hong Kong in lieve rialzo, ma chiude l'anno in calo di oltre l'11%",
-   "summary": "Pesano le tensioni Cina-Usa e la crisi geopolitica",
-   "detail": "Pesano le tensioni Cina-Usa e la crisi geopolitica",
-   "image": "",
-   "date": "2026-12-31T04:26:36.000Z"
   },
   {
    "topic": "Elettronica",
@@ -323,17 +774,6 @@
   {
    "topic": "Economia",
    "type": "notizia",
-   "source": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/anthropic-annuncia-di-aver-impedito-un-attacco-hacker-contro-lazienda_e745bdb7-73e1-4e88-94bf-697860a17db8.html",
-   "title": "Anthropic annuncia di aver impedito un attacco hacker contro l'azienda",
-   "summary": "Il ceo Amodei: rafforzeremo ulteriormente la nostra sicurezza interna",
-   "detail": "Il ceo Amodei: rafforzeremo ulteriormente la nostra sicurezza interna",
-   "image": "",
-   "date": "2026-12-31T00:41:08.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
    "source": "BBC Business",
    "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
    "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
@@ -354,50 +794,6 @@
    "date": "2026-12-31T00:00:21.000Z"
   },
   {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/tennis-musetti-batte-djokovic-e-vince-il-six-kings-slam_194202da-b0e2-4e17-8725-35c00b149a09.html",
-   "title": "Tennis: Musetti piega Djokovic e vince il Six Kings Slam",
-   "summary": "Maratona di 3 set a Riad, l'azzurro succede a Sinner. \"Gran finale di anno per me\"",
-   "detail": "Maratona di 3 set a Riad, l'azzurro succede a Sinner. \"Gran finale di anno per me\"",
-   "image": "",
-   "date": "2026-12-30T23:13:42.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/30/premier-larsenal-allunga-in-testa-lo-united-vince-ancora_99a58cf2-6786-4a09-8f46-05ea91e03555.html",
-   "title": "Premier: l'Arsenal allunga in testa, lo United vince ancora",
-   "summary": "I Gunners vanno a +6 sul City. Il Liverpool batte l'Aston Villa, in gol Chiesa",
-   "detail": "I Gunners vanno a +6 sul City. Il Liverpool batte l'Aston Villa, in gol Chiesa",
-   "image": "",
-   "date": "2026-12-30T22:45:25.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/djokovic-lorenzo-ha-giocato-in-modo-incredibile-meritava-di-vincere_f3a6b3f4-ee5d-40d4-b052-2daf079af6f3.html",
-   "title": "Djokovic \"Lorenzo ha giocato in modo incredibile, meritava di vincere\"",
-   "summary": "Il serbo \"ho dato tutto, si sarà visto. Voglio tornare al Six Kings Slam l'anno prossimo\"",
-   "detail": "Il serbo \"ho dato tutto, si sarà visto. Voglio tornare al Six Kings Slam l'anno prossimo\"",
-   "image": "",
-   "date": "2026-12-30T22:21:21.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/30/eurolega-virtus-bologna-olimpia-milano-84-100_40708859-6b56-4c4c-9bbd-fb02be36ff22.html",
-   "title": "Eurolega: Virtus Bologna-Olimpia Milano 84-100",
-   "summary": "Nono successo di fila dei lombardi, avanti per tutto l'incontro",
-   "detail": "Nono successo di fila dei lombardi, avanti per tutto l'incontro",
-   "image": "",
-   "date": "2026-12-30T22:14:00.000Z"
-  },
-  {
    "topic": "Musica",
    "type": "notizia",
    "source": "Pitchfork",
@@ -407,17 +803,6 @@
    "detail": "“The longer you’re in the game, the more the pressure builds to compete with what you’ve done, to beat your old shit, to do something new”",
    "image": "https://media.pitchfork.com/photos/6b357184d0f1a84f5ab56628/master/pass/tinashemakingvideo.png",
    "date": "2026-12-30T21:27:25.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/musetti-batte-djokovic-e-vince-il-six-kings-slam_1946f4bc-52d1-423c-9888-d07e302bf458.html",
-   "title": "Musetti batte Djokovic e vince il Six Kings Slam",
-   "summary": "L'italiano si impone in tre set per 6-2, 5-7, 7-6.",
-   "detail": "L'italiano si impone in tre set per 6-2, 5-7, 7-6.",
-   "image": "",
-   "date": "2026-12-30T21:19:12.000Z"
   },
   {
    "topic": "Tecnologia",
@@ -464,17 +849,6 @@
    "date": "2026-12-30T20:12:33.000Z"
   },
   {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/sorrento-accende-il-2027-nel-mito-di-lucio-dalla-tra-cinema-e-alta_1c6f733b-8675-4930-8376-17bd39b7b60f.html",
-   "title": "Sorrento accende il 2027 nel mito di Lucio Dalla tra cinema e alta cucina",
-   "summary": "Dal 1 al 6 gennaio al Teatro Tasso il V Film Festival con film da Nolan a Iñárritu",
-   "detail": "Dal 1 al 6 gennaio al Teatro Tasso il V Film Festival con film da Nolan a Iñárritu",
-   "image": "",
-   "date": "2026-12-30T19:39:22.000Z"
-  },
-  {
    "topic": "Spazio",
    "type": "notizia",
    "source": "NASA",
@@ -484,72 +858,6 @@
    "detail": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting […]",
    "image": "https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
    "date": "2026-12-30T19:21:39.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/30/serie-a-fiorentina-lazio-in-campo-il-2-gennaio-alle-15-diretta_ed461db2-a7ca-40cc-a74e-e4567fd5e46d.html",
-   "title": "Serie A: Fiorentina-Lazio in campo il 2 gennaio alle 15 DIRETTA",
-   "summary": "'Tanti meriti a Gattuso. Noi dobbiamo andare più forte, priorità è il bene della squadra'",
-   "detail": "'Tanti meriti a Gattuso. Noi dobbiamo andare più forte, priorità è il bene della squadra'",
-   "image": "",
-   "date": "2026-12-30T19:20:10.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/2026/12/30/calcio-giocare-10-contro-10.-provocazione-di-del-piero-fa-discutere_1ae39d35-69d8-488e-b54d-aeac0a1ef398.html",
-   "title": "Calcio: 'Giocare 10 contro 10'. Provocazione di Del Piero fa discutere",
-   "summary": "Beretta non è convinto: 'Cambia poco'. Albertini: 'Capisco ma è bello anche 11 contro 11'",
-   "detail": "Beretta non è convinto: 'Cambia poco'. Albertini: 'Capisco ma è bello anche 11 contro 11'",
-   "image": "",
-   "date": "2026-12-30T19:14:57.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/quasi-tutti-i-membri-della-fed-ritengono-necessari-ulteriori-rialzi-dei_0eec98a3-425d-4cf7-bccc-6f57b1f7bd0a.html",
-   "title": "Quasi tutti i membri della Fed ritengono necessari ulteriori rialzi dei tassi",
-   "summary": "Quasi tutti i membri della Fed ritengono necessari ulteriori rialzi dei tassi",
-   "detail": "Quasi tutti i membri della Fed ritengono necessari ulteriori rialzi dei tassi",
-   "image": "",
-   "date": "2026-12-30T19:12:59.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/2026/12/30/calciomercato-andre-raggiunge-il-napoli-roma-idea-chiesa_4095df78-654e-4694-9d26-23569e15a108.html",
-   "title": "Calciomercato: Andrè raggiunge il Napoli, Roma idea Chiesa",
-   "summary": "Varela sempre al centro delle trattative: ora si fa sotto anche il Tottenham",
-   "detail": "Varela sempre al centro delle trattative: ora si fa sotto anche il Tottenham",
-   "image": "",
-   "date": "2026-12-30T19:12:07.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/2026/12/30/il-napoli-comincia-la-rivoluzione-dinverno-arrivato-il-brasiliano-andre-luiz_171ea9b8-eee8-4e1e-8d9e-261135facc34.html",
-   "title": "Il Napoli comincia la rivoluzione d'inverno, arrivato il brasiliano André Luiz",
-   "summary": "Dalla prossima settimana Allegri ritrova anche Buongiorno, Lucca si è trasferito al Genoa",
-   "detail": "Dalla prossima settimana Allegri ritrova anche Buongiorno, Lucca si è trasferito al Genoa",
-   "image": "",
-   "date": "2026-12-30T19:11:39.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/30/umbria-jazz-winter-al-via-orvieto-si-accende-di-musica_d55b8c75-4644-4a49-b160-a8a12a16b692.html",
-   "title": "Umbria Jazz Winter al via, Orvieto si accende di musica",
-   "summary": "Pagnotta: 'Un successo sin dall'inizio'",
-   "detail": "Pagnotta: 'Un successo sin dall'inizio'",
-   "image": "",
-   "date": "2026-12-30T19:09:35.000Z"
   },
   {
    "topic": "Spazio",
@@ -583,94 +891,6 @@
    "detail": "Cibi e trucchi, accostamenti sbagliati e giusti",
    "image": "",
    "date": "2026-12-30T19:02:57.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/30/genoa-ufficiale-lucca-spero-di-trascinare-i-tifosi_ec6690d2-d964-4dfd-91fa-d24d269bc7c2.html",
-   "title": "Genoa: ufficiale Lucca, \"spero di trascinare i tifosi\"",
-   "summary": "I dirigenti Modesto e Melissano 'lo inseguivamo da tempo, felici di accoglierlo'",
-   "detail": "I dirigenti Modesto e Melissano 'lo inseguivamo da tempo, felici di accoglierlo'",
-   "image": "",
-   "date": "2026-12-30T19:02:19.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/teatro/2026/12/30/riprende-lattivita-del-teatro-quirino-di-roma_5be25e49-cc7e-4f11-ad3b-10d7eb326102.html",
-   "title": "Riprende l'attività del teatro Quirino di Roma",
-   "summary": "L'annuncio dell'assessore Smeriglio, \"ok dalla Commissione vigilanza, sicurezza garantita\"",
-   "detail": "L'annuncio dell'assessore Smeriglio, \"ok dalla Commissione vigilanza, sicurezza garantita\"",
-   "image": "",
-   "date": "2026-12-30T19:00:51.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/le-stelle-del-cinema-al-capodanno-di-capri-hollywood_ecd315e3-41a3-444c-af78-c1b188198035.html",
-   "title": "Le stelle del cinema al Capodanno di 'Capri, Hollywood'",
-   "summary": "Anche Phil Palmer e Moustapha Mbengue con Lembo, al festival Hardwicke a Bae Doo-na",
-   "detail": "Anche Phil Palmer e Moustapha Mbengue con Lembo, al festival Hardwicke a Bae Doo-na",
-   "image": "",
-   "date": "2026-12-30T18:49:35.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/canale_lifestyle/notizie/tempo_libero/2026/12/30/nel-segno-di-giove-gli-astri-2027-segno-per-segno_ac9e4baa-943c-44cc-ab16-a2c1f9d1ad72.html",
-   "title": "Nel segno di Giove, gli astri 2027 segno per segno",
-   "summary": "Barbanera interpreta i movimenti dei pianeti e delle loco influenze",
-   "detail": "Barbanera interpreta i movimenti dei pianeti e delle loco influenze",
-   "image": "",
-   "date": "2026-12-30T18:41:02.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/pupi-avati-lascio-lincarico-di-consigliere-del-centro-sperimentale_f6089f9f-7645-4b10-86f6-ef6ea6817a3a.html",
-   "title": "Pupi Avati, 'lascio l'incarico di consigliere del Centro Sperimentale'",
-   "summary": "\"Motivi di salute e anagrafici mi impediscono di proseguire\"",
-   "detail": "\"Motivi di salute e anagrafici mi impediscono di proseguire\"",
-   "image": "",
-   "date": "2026-12-30T18:10:18.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-   "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-   "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-   "detail": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg",
-   "date": "2026-12-30T18:02:06.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/30/barbanera-e-il-cielo-del-nuovo-anno-ecco-cosa-ci-aspetta-nel-2027_88a7f59a-2221-42c1-8b91-18789be4f04b.html",
-   "title": "Barbanera e il cielo del nuovo anno, ecco cosa ci aspetta nel 2027",
-   "summary": "\"La fortuna premierà chi sa ritrovare la misura\"",
-   "detail": "\"La fortuna premierà chi sa ritrovare la misura\"",
-   "image": "",
-   "date": "2026-12-30T17:46:59.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/libri/2026/12/30/barbanera-e-il-cielo-del-nuovo-anno-ecco-cosa-ci-aspetta-nel-2027_de50d2eb-b7b2-476a-934f-553536a6f9a9.html",
-   "title": "Barbanera e il cielo del nuovo anno, ecco cosa ci aspetta nel 2027",
-   "summary": "\"La fortuna premierà chi sa ritrovare la misura\"",
-   "detail": "\"La fortuna premierà chi sa ritrovare la misura\"",
-   "image": "",
-   "date": "2026-12-30T17:46:59.000Z"
   },
   {
    "topic": "Mondo",
@@ -728,20 +948,9 @@
    "date": "2026-12-30T16:33:12.000Z"
   },
   {
-   "topic": "Elettronica",
+   "topic": "Economia",
    "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/30/three-years-of-looking-up-visualized/",
-   "title": "Three Years of Looking Up, Visualized",
-   "summary": "Telescopes bring the night sky it closer, and cameras capture it. But to get a really good look takes time. We usually think of that in terms of longer exposures, …read more",
-   "detail": "Telescopes bring the night sky it closer, and cameras capture it. But to get a really good look takes time. We usually think of that in terms of longer exposures, …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/allsky2-featured.jpg",
-   "date": "2026-12-30T16:30:08.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
+   "source": "BBC Business",
    "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
    "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
    "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
@@ -783,17 +992,6 @@
    "date": "2026-12-30T16:00:00.000Z"
   },
   {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/30/a-corto-di-fondi-gli-usa-lasciano-le-opere-alla-biennale-di-venezia_f0755444-40cf-4d64-81c6-1d9769fceb0e.html",
-   "title": "A corto di fondi gli Usa lasciano le opere alla Biennale di Venezia",
-   "summary": "Le sculture non sono state rimosse, a rischio gli spazi per la Biennale Architettura",
-   "detail": "Le sculture non sono state rimosse, a rischio gli spazi per la Biennale Architettura",
-   "image": "",
-   "date": "2026-12-30T15:51:32.000Z"
-  },
-  {
    "topic": "Scienza",
    "type": "notizia",
    "source": "ScienceDaily",
@@ -814,50 +1012,6 @@
    "detail": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg",
    "date": "2026-12-30T15:32:19.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/30/beatrice-rana-nominata-artista-in-residenza-stabile-del-teatro-petruzzelli_37d4609c-0e6f-4f8a-9948-86efd1dc5a4a.html",
-   "title": "Beatrice Rana nominata artista in residenza stabile del Teatro Petruzzelli",
-   "summary": "La consegna della pergamena e dell'omaggio floreale durante il concerto diretto da Mengoli",
-   "detail": "La consegna della pergamena e dell'omaggio floreale durante il concerto diretto da Mengoli",
-   "image": "",
-   "date": "2026-12-30T15:24:46.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/anica-grazie-a-giuli-e-borgonzoni-per-averci-ascoltato-sulle-risorse_796bf689-4591-4072-8f9f-306738f5a44a.html",
-   "title": "Anica, grazie a Giuli e Borgonzoni per averci ascoltato sulle risorse",
-   "summary": "Assegnazione altri 50 milioni del Fondo cinema e audiovisivo 2026 'è una bella notizia'",
-   "detail": "Assegnazione altri 50 milioni del Fondo cinema e audiovisivo 2026 'è una bella notizia'",
-   "image": "",
-   "date": "2026-12-30T15:23:44.000Z"
-  },
-  {
-   "topic": "Scienza",
-   "type": "notizia",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
-   "title": "Tiny magnetic whirlwinds reveal hidden flaws in quantum devices",
-   "summary": "Physicists have discovered that tiny magnetic whirlwinds can expose hidden imperfections inside quantum devices without taking them apart. The unexpected discovery could lead to better computer…",
-   "detail": "Physicists have discovered that tiny magnetic whirlwinds can expose hidden imperfections inside quantum devices without taking them apart. The unexpected discovery could lead to better computer memory and more powerful sensors at a fraction of the cost of traditional inspection methods.",
-   "image": "",
-   "date": "2026-12-30T15:20:12.000Z"
-  },
-  {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/30/even-a-pile-of-matchboxes-can-learn/",
-   "title": "Even a Pile of Matchboxes Can Learn",
-   "summary": "As capable as the current crop of large language models are, there is one thing that they cannot do: learn. Massive quantities of information are baked into their network weights, …read more",
-   "detail": "As capable as the current crop of large language models are, there is one thing that they cannot do: learn. Massive quantities of information are baked into their network weights, …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2021/07/the-thinker-featured.jpg",
-   "date": "2026-12-30T15:00:18.000Z"
   },
   {
    "topic": "Elettronica",
@@ -959,17 +1113,6 @@
    "date": "2026-12-30T12:00:04.000Z"
   },
   {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "Space.com",
-   "url": "https://www.space.com/astronomy/from-hubble-to-roman-to-webb-2026-was-the-year-of-the-space-telescope",
-   "title": "From Hubble to Roman to Webb, 2026 was the year of the space telescope",
-   "summary": "The failed Swift reboost mission, Hubble's 200,000th orbit, and Roman's spectacular first photos are some of the telescope highlights in 2026",
-   "detail": "The failed Swift reboost mission, Hubble's 200,000th orbit, and Roman's spectacular first photos are some of the telescope highlights in 2026",
-   "image": "https://cdn.mos.cms.futurecdn.net/uJDeX7VWjJjQFRq93rDqFd-1920-80.png",
-   "date": "2026-12-30T11:00:00.000Z"
-  },
-  {
    "topic": "Economia",
    "type": "notizia",
    "source": "BBC Business",
@@ -1012,17 +1155,6 @@
    "detail": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353.jpg?w=1440&h=1600&fit=clip",
    "date": "2026-12-30T05:00:00.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "BBC Business",
-   "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-   "title": "The end of the world? Why some experts are worried - and others aren't",
-   "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
-   "detail": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1ce4/live/97d80ec0-fe1a-11f1-857b-116d6e26972c.jpg",
-   "date": "2026-12-30T01:03:49.000Z"
   },
   {
    "topic": "Scienza",
@@ -1069,17 +1201,6 @@
    "date": "2026-12-29T20:41:40.000Z"
   },
   {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "Space.com",
-   "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-29-2026",
-   "title": "On this day in space! Dec. 29, 1777: Captain James Cook observes an annular solar eclipse while searching for the Northwest Passage",
-   "summary": "On Dec. 29, 1777, Captain James Cook observed an annular solar eclipse, also known as a ring of fire in the sky. Here's why it mattered.",
-   "detail": "On Dec. 29, 1777, Captain James Cook observed an annular solar eclipse, also known as a ring of fire in the sky. Here's why it mattered.",
-   "image": "https://cdn.mos.cms.futurecdn.net/orF5taD8wvqrjFwGEwgnx7-1920-80.jpg",
-   "date": "2026-12-29T20:11:35.000Z"
-  },
-  {
    "topic": "Musica",
    "type": "notizia",
    "source": "Pitchfork",
@@ -1124,26 +1245,15 @@
    "date": "2026-12-29T18:08:57.000Z"
   },
   {
-   "topic": "Economia",
+   "topic": "Mondo",
    "type": "notizia",
-   "source": "BBC Business",
-   "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-   "title": "Discount retailer Poundstretcher on brink of administration",
-   "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
-   "detail": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/cc69/live/c4e5d310-02bc-11f2-8f7a-674c63c71558.jpg",
-   "date": "2026-12-29T16:18:28.000Z"
-  },
-  {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "NASA",
-   "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
-   "title": "Dramatic, Colorful Scene in Orion A",
-   "summary": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray…",
-   "detail": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out […]",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg?w=2048",
-   "date": "2026-12-29T15:23:02.000Z"
+   "source": "ANSA",
+   "url": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/29/nasce-freenet-1.0-lalternativa-a-internet-gestita-dagli-utenti_2d8de038-a04d-4bca-b1e7-1191b6c5afb3.html",
+   "title": "Nasce Freenet 1.0, l'alternativa a internet gestita dagli utenti",
+   "summary": "La piattaforma creata da Ian Clarke funziona senza server e raccoglie oltre 180 servizi",
+   "detail": "La piattaforma creata da Ian Clarke funziona senza server e raccoglie oltre 180 servizi",
+   "image": "",
+   "date": "2026-12-29T17:41:52.000Z"
   },
   {
    "topic": "Elettronica",
@@ -1157,28 +1267,6 @@
    "date": "2026-12-29T15:00:03.000Z"
   },
   {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "Space.com",
-   "url": "https://www.space.com/space-exploration/artemis/birds-of-a-different-feather-space-photo-of-the-day-for-dec-29-2026",
-   "title": "Birds of a different feather | Space photo of the day for Dec. 29, 2026",
-   "summary": "An osprey rests in the grass as NASA's Artemis III SLS (Space Launch System) \"short stack\" rocket rolls out to Kennedy Space Center's Launch Pad 39B in Florida on Dec. 28, 2026.",
-   "detail": "An osprey rests in the grass as NASA's Artemis III SLS (Space Launch System) \"short stack\" rocket rolls out to Kennedy Space Center's Launch Pad 39B in Florida on Dec. 28, 2026.",
-   "image": "https://cdn.mos.cms.futurecdn.net/LqDA66AUw3hsxHgnuQwZQP-1920-80.jpg",
-   "date": "2026-12-29T14:47:07.000Z"
-  },
-  {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "Space.com",
-   "url": "https://www.space.com/entertainment/space-movies-shows/the-10-best-sci-fi-tv-shows-of-2026-star-trek-fallout-for-all-mankind-and-more",
-   "title": "The 10 best sci-fi TV shows of 2026: Star Trek, Fallout, For All Mankind & more",
-   "summary": "Blast into the new year with our roundup of 2026's science fiction favorites and see who heads the list!",
-   "detail": "Blast into the new year with our roundup of 2026's science fiction favorites and see who heads the list!",
-   "image": "https://cdn.mos.cms.futurecdn.net/LfoVFGePJaTywHjSYnt3fQ-1920-80.jpg",
-   "date": "2026-12-29T14:00:00.000Z"
-  },
-  {
    "topic": "Tecnologia",
    "type": "notizia",
    "source": "Ars Technica",
@@ -1188,17 +1276,6 @@
    "detail": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305778434-1152x648.jpg",
    "date": "2026-12-29T13:00:18.000Z"
-  },
-  {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "Space.com",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026",
-   "title": "What has SpaceX become? How Elon Musk's company changed in a transformative 2026",
-   "summary": "In 2026, SpaceX caught both stages of its Starship megarocket, went public and made more money from AI than from rockets and satellites.",
-   "detail": "In 2026, SpaceX caught both stages of its Starship megarocket, went public and made more money from AI than from rockets and satellites.",
-   "image": "https://cdn.mos.cms.futurecdn.net/pcyXAuvMqimhzD5t4bbwRa-1920-80.jpg",
-   "date": "2026-12-29T13:00:00.000Z"
   },
   {
    "topic": "Storia",
@@ -1245,6 +1322,17 @@
    "date": "2026-12-29T08:02:30.000Z"
   },
   {
+   "topic": "Scienza",
+   "type": "notizia",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
+   "title": "Tiny magnetic whirlwinds reveal hidden flaws in quantum devices",
+   "summary": "Physicists have discovered that tiny magnetic whirlwinds can expose hidden imperfections inside quantum devices without taking them apart. The unexpected discovery could lead to better computer…",
+   "detail": "Physicists have discovered that tiny magnetic whirlwinds can expose hidden imperfections inside quantum devices without taking them apart. The unexpected discovery could lead to better computer memory and more powerful sensors at a fraction of the cost of traditional inspection methods.",
+   "image": "",
+   "date": "2026-12-29T07:06:19.000Z"
+  },
+  {
    "topic": "Salute",
    "type": "notizia",
    "source": "BBC Health",
@@ -1254,28 +1342,6 @@
    "detail": "NHS warns festive period seems to increase risk - and sets out the signs to look out for.",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0aaa/live/d25d2d20-0377-11f2-857b-116d6e26972c.jpg",
    "date": "2026-12-29T03:21:17.000Z"
-  },
-  {
-   "topic": "Tecnologia",
-   "type": "notizia",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
-   "title": "Trump's attempts to prop up coal aren't working",
-   "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
-   "detail": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2210570481-1152x648.jpg",
-   "date": "2026-12-28T21:06:04.000Z"
-  },
-  {
-   "topic": "Tecnologia",
-   "type": "notizia",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-   "title": "Scientists turned fish cells into lasers",
-   "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
-   "detail": "No word on whether the fish were ill-tempered, before or after the lasers.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-1152x648-1797692179.jpg",
-   "date": "2026-12-28T19:35:02.000Z"
   },
   {
    "topic": "Musica",
@@ -1443,28 +1509,6 @@
    "date": "2026-12-24T19:00:03.000Z"
   },
   {
-   "topic": "Musica",
-   "type": "notizia",
-   "source": "Pitchfork",
-   "url": "https://pitchfork.com/story/listen-to-dj-sabrina-the-teenage-djs-new-three-hour-album/",
-   "title": "Listen to DJ Sabrina the Teenage DJ’s New Three-Hour Album",
-   "summary": "“I have, like, a whole other album of tracks we did this year that need mixing so here’s to more new music in 2027!!”",
-   "detail": "“I have, like, a whole other album of tracks we did this year that need mixing so here’s to more new music in 2027!!”",
-   "image": "https://media.pitchfork.com/photos/6b2d5002a6ec2832f9c7888c/master/pass/dj-sabrina-new-album.jpg",
-   "date": "2026-12-24T17:09:26.000Z"
-  },
-  {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "IEEE Spectrum",
-   "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
-   "title": "Humanoid Robots Take a Step Back From Legs",
-   "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized.…",
-   "detail": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy, high-profile demonstrations, humanoid robots have yet to be deployed in any large-scale commercial setting. Cost, complexity, and the fundamental risk of a robot that has to constantly balance itself are all factors working against legged humanoids . Anywhere a legged robot is working around humans, it presents a potential danger of falling on them, which has made prospective customers wary. Some robotics companies are therefore taking a different approach: robots with humanlike…",
-   "image": "https://spectrum.ieee.org/media-library/a-large-silver-and-black-robot-with-a-humanoid-upper-torso-and-a-wheeled-base-drives-through-a-modern-industrial-workspace.jpg?id=68933859&width=980",
-   "date": "2026-12-24T14:00:03.000Z"
-  },
-  {
    "topic": "Salute",
    "type": "notizia",
    "source": "BBC Health",
@@ -1498,28 +1542,6 @@
    "date": "2026-12-23T22:54:43.000Z"
   },
   {
-   "topic": "Musica",
-   "type": "notizia",
-   "source": "Pitchfork",
-   "url": "https://pitchfork.com/story/listen-to-dijons-new-compilation-album-unfinished-bizness-2023ish-2025/",
-   "title": "Listen to Dijon’s New Compilation Unfinished Bizness (2023ish-2025)",
-   "summary": "Featuring 14 previously unreleased tracks",
-   "detail": "Featuring 14 previously unreleased tracks",
-   "image": "https://media.pitchfork.com/photos/6b2c4c48a217324af873238c/master/pass/GettyImages-2271876253.jpg",
-   "date": "2026-12-23T22:44:32.000Z"
-  },
-  {
-   "topic": "Scienza",
-   "type": "notizia",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
-   "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
-   "summary": "A study of nearly 20,000 high-risk adults under 40 linked regular statin use to a lower risk of major cardiovascular events over five years. The findings suggest that starting cholesterol-lowering…",
-   "detail": "A study of nearly 20,000 high-risk adults under 40 linked regular statin use to a lower risk of major cardiovascular events over five years. The findings suggest that starting cholesterol-lowering treatment earlier in life could offer meaningful heart protection.",
-   "image": "",
-   "date": "2026-12-23T17:09:57.000Z"
-  },
-  {
    "topic": "Storia",
    "type": "notizia",
    "source": "Smithsonian",
@@ -1540,17 +1562,6 @@
    "detail": "Emanuel Leutze's famous painting doesn't tell the full story of the Battle of Trenton. Far more was at stake than a little town in New Jersey. The success or failure of the American Revolution hung in the balance",
    "image": "https://th-thumbnailer.cdn-si-edu.com/SaJnhuAji2Y1Y4KcHN7uxWjz8A4=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/ad/99/ad99cdec-0506-458b-a8e2-8c102c780dd7/wash.png",
    "date": "2026-12-23T12:45:00.000Z"
-  },
-  {
-   "topic": "Salute",
-   "type": "notizia",
-   "source": "BBC Health",
-   "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
-   "title": "Source of Mers virus cases in China remains unexplained",
-   "summary": "No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully.",
-   "detail": "No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5d3a/live/79c24000-fe23-11f1-8a12-ff4890b186c7.jpg",
-   "date": "2026-12-22T18:28:47.000Z"
   },
   {
    "topic": "Natura",
