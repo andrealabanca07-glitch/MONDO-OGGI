@@ -1,27 +1,82 @@
 {
- "updated": "2026-12-30T20:42:09.699Z",
+ "updated": "2026-12-31T01:38:26.702Z",
  "items": [
   {
    "topic": "Storia",
    "type": "curiosità",
    "source": "Wikipedia · Accadde oggi",
-   "url": "https://it.wikipedia.org/wiki/Saddam_Hussein",
-   "title": "2006: Saddam Hussein viene impiccato per crimini contro l'umanità.",
-   "summary": "Saddam Hussein viene impiccato per crimini contro l'umanità.",
-   "detail": "Saddam Hussein viene impiccato per crimini contro l'umanità. — Ṣaddām Ḥusayn ʿAbd al-Majīd al-Tikrītī è stato un politico e militare iracheno, presidente dell'Iraq dal 1979 al 2003.",
-   "image": "https://upload.wikimedia.org/wikipedia/commons/5/56/Saddam_Hussein_1979.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "date": "2026-12-30T20:41:50.988Z"
+   "url": "https://it.wikipedia.org/wiki/Cina",
+   "title": "2002: In Cina viene inaugurato il primo tratto ferroviario servito da un treno a levitazione…",
+   "summary": "In Cina viene inaugurato il primo tratto ferroviario servito da un treno a levitazione magnetica, che raggiunge i 430 km/h.",
+   "detail": "In Cina viene inaugurato il primo tratto ferroviario servito da un treno a levitazione magnetica, che raggiunge i 430 km/h. — La Cina, ufficialmente la Repubblica Popolare Cinese, è uno Stato dell'Asia orientale. La Repubblica Popolare Cinese è stata in passato indicata come Cina popolare o Cina comunista, al fine di distinguerla dalla Repubblica di Cina, lo Stato che l'ha preceduta e della quale ha ereditato quasi l'intero territorio, indicata invece come Cina Nazionalista o, dal 1949, Taiwan : ambedue le entità statali reclamano il controllo sul territorio della Cina continentale non essendo stato concordato un patto politico dopo la pluridecennale guerra civile cinese. La R.P.C. con oltre 1 miliardo e 414 milioni di abitanti è il secondo Stato più popoloso del mondo, dopo l'India.",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/langit-960px-Flag_of_the_People%27s_Republic_of_China.svg.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "date": "2026-12-31T01:38:09.772Z"
   },
   {
    "topic": "Storia",
    "type": "curiosità",
    "source": "Wikipedia · Accadde oggi",
-   "url": "https://it.wikipedia.org/wiki/Frank_Sinatra",
-   "title": "1968: Frank Sinatra incide My Way.",
-   "summary": "Frank Sinatra incide My Way.",
-   "detail": "Frank Sinatra incide My Way. — Francis Albert Sinatra, detto Frank, è stato un cantante e attore statunitense.",
-   "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Frank_Sinatra_%281957_studio_portrait_close-up%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "date": "2026-12-30T20:41:50.988Z"
+   "url": "https://it.wikipedia.org/wiki/Presidente_degli_Stati_Uniti_d'America",
+   "title": "1946: Il presidente degli Stati Uniti d'America Harry Truman proclama ufficialmente la fine…",
+   "summary": "Il presidente degli Stati Uniti d'America Harry Truman proclama ufficialmente la fine delle ostilità della seconda guerra mondiale (per quanto riguarda gli Stati Uniti).",
+   "detail": "Il presidente degli Stati Uniti d'America Harry Truman proclama ufficialmente la fine delle ostilità della seconda guerra mondiale (per quanto riguarda gli Stati Uniti). — Il presidente degli Stati Uniti d'America è il capo di Stato e il capo del governo degli Stati Uniti d'America. Il presidente è responsabile delle funzioni esecutive del governo federale ed è anche il comandante in capo delle Forze armate statunitensi.",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Seal_of_the_President_of_the_United_States.svg/langit-3840px-Seal_of_the_President_of_the_United_States.svg.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "date": "2026-12-31T01:38:09.772Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+   "title": "California's Rose Parade postponed for first time ever over relentless storm",
+   "summary": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
+   "detail": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
+   "date": "2026-12-31T01:34:18.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+   "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+   "summary": "The latest attacks have drawn condemnation from countries around the world.",
+   "detail": "The latest attacks have drawn condemnation from countries around the world.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6c55/live/e3aab9b0-0478-11f2-b462-6bbda1ac84cb.jpg",
+   "date": "2026-12-31T01:16:09.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/anthropic-annuncia-di-aver-impedito-un-attacco-hacker-contro-lazienda_e745bdb7-73e1-4e88-94bf-697860a17db8.html",
+   "title": "Anthropic annuncia di aver impedito un attacco hacker contro l'azienda",
+   "summary": "Il ceo Amodei: rafforzeremo ulteriormente la nostra sicurezza interna",
+   "detail": "Il ceo Amodei: rafforzeremo ulteriormente la nostra sicurezza interna",
+   "image": "",
+   "date": "2026-12-31T00:41:08.000Z"
+  },
+  {
+   "topic": "Economia",
+   "type": "notizia",
+   "source": "BBC Business",
+   "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+   "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+   "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+   "detail": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/41e2/live/2e0bedd0-fdf3-11f1-83aa-1be806eb3ef7.jpg",
+   "date": "2026-12-31T00:07:05.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/",
+   "title": "FPGA Tetris Does It All Without a CPU",
+   "summary": "Most video games exist as code running on some sort of processor, but the original Pong was implemented entirely in hardwired digital logic. [Dilshan]’s Tetris on a field-programmable gate array…",
+   "detail": "Most video games exist as code running on some sort of processor, but the original Pong was implemented entirely in hardwired digital logic. [Dilshan]’s Tetris on a field-programmable gate array …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png",
+   "date": "2026-12-31T00:00:21.000Z"
   },
   {
    "topic": "Mondo",
@@ -32,7 +87,106 @@
    "summary": "Nel colloquio telefonico il presidente russo ha sottolineato che 'Mosca non vuole un breve armistizio ma una pace solida'",
    "detail": "Nel colloquio telefonico il presidente russo ha sottolineato che 'Mosca non vuole un breve armistizio ma una pace solida'",
    "image": "",
-   "date": "2026-12-30T20:25:49.000Z"
+   "date": "2026-12-30T23:39:15.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/tennis-musetti-batte-djokovic-e-vince-il-six-kings-slam_194202da-b0e2-4e17-8725-35c00b149a09.html",
+   "title": "Tennis: Musetti piega Djokovic e vince il Six Kings Slam",
+   "summary": "Maratona di 3 set a Riad, l'azzurro succede a Sinner. \"Gran finale di anno per me\"",
+   "detail": "Maratona di 3 set a Riad, l'azzurro succede a Sinner. \"Gran finale di anno per me\"",
+   "image": "",
+   "date": "2026-12-30T23:13:42.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/30/premier-larsenal-allunga-in-testa-lo-united-vince-ancora_99a58cf2-6786-4a09-8f46-05ea91e03555.html",
+   "title": "Premier: l'Arsenal allunga in testa, lo United vince ancora",
+   "summary": "I Gunners vanno a +6 sul City. Il Liverpool batte l'Aston Villa, in gol Chiesa",
+   "detail": "I Gunners vanno a +6 sul City. Il Liverpool batte l'Aston Villa, in gol Chiesa",
+   "image": "",
+   "date": "2026-12-30T22:45:25.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/djokovic-lorenzo-ha-giocato-in-modo-incredibile-meritava-di-vincere_f3a6b3f4-ee5d-40d4-b052-2daf079af6f3.html",
+   "title": "Djokovic \"Lorenzo ha giocato in modo incredibile, meritava di vincere\"",
+   "summary": "Il serbo \"ho dato tutto, si sarà visto. Voglio tornare al Six Kings Slam l'anno prossimo\"",
+   "detail": "Il serbo \"ho dato tutto, si sarà visto. Voglio tornare al Six Kings Slam l'anno prossimo\"",
+   "image": "",
+   "date": "2026-12-30T22:21:21.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/30/eurolega-virtus-bologna-olimpia-milano-84-100_40708859-6b56-4c4c-9bbd-fb02be36ff22.html",
+   "title": "Eurolega: Virtus Bologna-Olimpia Milano 84-100",
+   "summary": "Nono successo di fila dei lombardi, avanti per tutto l'incontro",
+   "detail": "Nono successo di fila dei lombardi, avanti per tutto l'incontro",
+   "image": "",
+   "date": "2026-12-30T22:14:00.000Z"
+  },
+  {
+   "topic": "Musica",
+   "type": "notizia",
+   "source": "Pitchfork",
+   "url": "https://pitchfork.com/story/watch-tinashe-make-popstar-in-new-mini-documentary/",
+   "title": "Watch Tinashe Make Popstar in New Mini-Documentary",
+   "summary": "“The longer you’re in the game, the more the pressure builds to compete with what you’ve done, to beat your old shit, to do something new”",
+   "detail": "“The longer you’re in the game, the more the pressure builds to compete with what you’ve done, to beat your old shit, to do something new”",
+   "image": "https://media.pitchfork.com/photos/6b357184d0f1a84f5ab56628/master/pass/tinashemakingvideo.png",
+   "date": "2026-12-30T21:27:25.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/musetti-batte-djokovic-e-vince-il-six-kings-slam_1946f4bc-52d1-423c-9888-d07e302bf458.html",
+   "title": "Musetti batte Djokovic e vince il Six Kings Slam",
+   "summary": "L'italiano si impone in tre set per 6-2, 5-7, 7-6.",
+   "detail": "L'italiano si impone in tre set per 6-2, 5-7, 7-6.",
+   "image": "",
+   "date": "2026-12-30T21:19:12.000Z"
+  },
+  {
+   "topic": "Tecnologia",
+   "type": "notizia",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+   "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+   "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
+   "detail": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/spinal1-1152x648.jpg",
+   "date": "2026-12-30T21:07:58.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+   "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+   "detail": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+   "date": "2026-12-30T21:03:27.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/30/can-you-imagine-a-more-exciting-ps2-game-than-windows-nt/",
+   "title": "Can You Imagine a More Exciting PS2 Game Than Windows NT?",
+   "summary": "Despite decades-long grumbling about the “win-tel monopoly”, Windows isn’t wedded entirely to the x86 architecture — or if it is, they’re in something of an open marriage. Long before Windows-on-ARM…",
+   "detail": "Despite decades-long grumbling about the “win-tel monopoly”, Windows isn’t wedded entirely to the x86 architecture — or if it is, they’re in something of an open marriage. Long before Windows-on-ARM …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/ps2-NT-feat.jpg",
+   "date": "2026-12-30T21:00:37.000Z"
   },
   {
    "topic": "Spazio",
@@ -55,17 +209,6 @@
    "detail": "The administration's approach to science is even more confused than it needs to be.",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fourpanel-1152x648.jpg",
    "date": "2026-12-30T20:12:33.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/tennis-six-kings-slam-alcaraz-batte-zverev-e-chiude-al-terzo-posto_194202da-b0e2-4e17-8725-35c00b149a09.html",
-   "title": "Tennis: Six Kings Slam, Alcaraz batte Zverev e chiude al terzo posto",
-   "summary": "Lo spagnolo si impone sul tedesco con il punteggio di 6-3 6-1",
-   "detail": "Lo spagnolo si impone sul tedesco con il punteggio di 6-3 6-1",
-   "image": "",
-   "date": "2026-12-30T19:57:40.000Z"
   },
   {
    "topic": "Arte e cultura",
@@ -269,17 +412,6 @@
    "topic": "Mondo",
    "type": "notizia",
    "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-   "title": "California reels from another winter storm as New Year's parade faces uncertainty",
-   "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
-   "detail": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
-   "date": "2026-12-30T18:09:22.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
    "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
    "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
@@ -310,17 +442,6 @@
    "date": "2026-12-30T17:46:59.000Z"
   },
   {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-   "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-   "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-   "detail": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg",
-   "date": "2026-12-30T17:46:28.000Z"
-  },
-  {
    "topic": "Economia",
    "type": "notizia",
    "source": "ANSA Economia",
@@ -330,17 +451,6 @@
    "detail": "Ad Amsterdam le quotazioni sono in flessione dello 0,2%",
    "image": "",
    "date": "2026-12-30T17:45:02.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/30/roma-hermoso-rinnova-fino-al-2028_e136703c-c222-426c-952f-0566ce7b938d.html",
-   "title": "Roma: Hermoso rinnova fino al 2028",
-   "summary": "L'accordo col difensore spagnolo prevede anche un'opzione per un altro anno",
-   "detail": "L'accordo col difensore spagnolo prevede anche un'opzione per un altro anno",
-   "image": "",
-   "date": "2026-12-30T17:19:32.000Z"
   },
   {
    "topic": "Economia",
@@ -409,17 +519,6 @@
    "date": "2026-12-30T16:41:29.000Z"
   },
   {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/30/tamberi-e-battocletti-sono-gli-atleti-italiani-dellanno-fidal_80d7e5b0-9b64-458d-9acf-e5bfde494ec8.html",
-   "title": "Tamberi e Battocletti sono gli atleti italiani dell'anno Fidal",
-   "summary": "Premiati anche la 4x400 maschile, Kelly Doualla e Daniele Inzoli",
-   "detail": "Premiati anche la 4x400 maschile, Kelly Doualla e Daniele Inzoli",
-   "image": "",
-   "date": "2026-12-30T16:39:10.000Z"
-  },
-  {
    "topic": "Spazio",
    "type": "notizia",
    "source": "NASA",
@@ -451,17 +550,6 @@
    "detail": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4b1c/live/21cb61b0-046d-11f2-b462-6bbda1ac84cb.jpg",
    "date": "2026-12-30T16:27:31.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/30/ansadiogenes-morto-in-mare-per-calcio-del-brasile-un-altra-fine-danno_227de6e1-f6b9-473b-acd0-af89626626de.html",
-   "title": ">>>ANSA/Diogenes morto in mare, per calcio del Brasile un' altra fine d'anno tragica",
-   "summary": "Decedute col portiere del Santos madre, figlio e baby sitter. Dieci anni fa la Chapecoense",
-   "detail": "Decedute col portiere del Santos madre, figlio e baby sitter. Dieci anni fa la Chapecoense",
-   "image": "",
-   "date": "2026-12-30T16:14:30.000Z"
   },
   {
    "topic": "Spazio",
@@ -517,28 +605,6 @@
    "detail": "Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the search for living Martian microbes.",
    "image": "",
    "date": "2026-12-30T15:49:22.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/30/manovra-pella-fi-15-milioni-ai-cammini-del-benessere-traguardo-di-sport-e-salute_7cb45976-4128-4d6b-bd72-862335d24d45.html",
-   "title": "Manovra: Pella (FI), 1,5 milioni ai Cammini del Benessere, traguardo di sport e salute",
-   "summary": "Collaborazione consolidata tra Anci e Sport e Salute",
-   "detail": "Collaborazione consolidata tra Anci e Sport e Salute",
-   "image": "",
-   "date": "2026-12-30T15:40:05.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-   "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-   "summary": "The latest attacks have drawn condemnation from countries around the world.",
-   "detail": "The latest attacks have drawn condemnation from countries around the world.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6c55/live/e3aab9b0-0478-11f2-b462-6bbda1ac84cb.jpg",
-   "date": "2026-12-30T15:35:16.000Z"
   },
   {
    "topic": "Mondo",
@@ -616,17 +682,6 @@
    "detail": "Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its Sparc test reactor. If successful, it will be the first fusion reactor from a commercial company to reach this milestone. Meanwhile, the Chinese Academy of Sciences expects to go one step further and record the first self-sustaining ignition of its Experimental Advanced Superconducting Tokamak (EAST). Both Sparc and EAST are examples of tokamaks, a class of doughnut-shaped reactors that confine plasma with powerful magnets to mimic the nuclear-fusion…",
    "image": "https://assets.rbl.ms/68942351/origin.png",
    "date": "2026-12-30T15:00:03.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "ANSA Economia",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/borsa-leuropa-in-cauto-rialzo-con-wall-street-focus-su-verbali-fed_63ea9794-043f-463d-822c-fadeccafd286.html",
-   "title": "Borsa: l'Europa in cauto rialzo con Wall Street, focus su verbali Fed",
-   "summary": "Giù petrolio e gas. Spread a quota 108 punti, in recupero l'euro",
-   "detail": "Giù petrolio e gas. Spread a quota 108 punti, in recupero l'euro",
-   "image": "",
-   "date": "2026-12-30T14:46:11.000Z"
   },
   {
    "topic": "Scienza",
@@ -827,17 +882,6 @@
    "date": "2026-12-30T05:00:00.000Z"
   },
   {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/29/analog-robot-tracks-gathers-light/",
-   "title": "Analog Robot Tracks, Gathers Light",
-   "summary": "Microcontrollers have gotten extremely easy to program in use over the past few decades. What once took specialized equipment and knowledge in the past is now generally just a few …read more",
-   "detail": "Microcontrollers have gotten extremely easy to program in use over the past few decades. What once took specialized equipment and knowledge in the past is now generally just a few …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg",
-   "date": "2026-12-30T03:00:12.000Z"
-  },
-  {
    "topic": "Economia",
    "type": "notizia",
    "source": "BBC Business",
@@ -858,17 +902,6 @@
    "detail": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1ce4/live/97d80ec0-fe1a-11f1-857b-116d6e26972c.jpg",
    "date": "2026-12-30T01:03:49.000Z"
-  },
-  {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/29/40c3-key-knowledge-in-lockpicking/",
-   "title": "40c3: Key Knowledge in Lockpicking",
-   "summary": "[Cameron], [mh], and [Ray] took us on a three-stop tour of the current state of the art in lockpicking, and if you’re pick-curious, you should absolutely give this talk a …read more",
-   "detail": "[Cameron], [mh], and [Ray] took us on a three-stop tour of the current state of the art in lockpicking, and if you’re pick-curious, you should absolutely give this talk a …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png",
-   "date": "2026-12-30T00:00:03.000Z"
   },
   {
    "topic": "Scienza",
@@ -1201,17 +1234,6 @@
    "date": "2026-12-28T19:35:02.000Z"
   },
   {
-   "topic": "Tecnologia",
-   "type": "notizia",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
-   "title": "Why zombie-ant corpses linger longer",
-   "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
-   "detail": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/cordyceps1-1152x648.jpg",
-   "date": "2026-12-28T17:05:07.000Z"
-  },
-  {
    "topic": "Musica",
    "type": "notizia",
    "source": "Pitchfork",
@@ -1298,17 +1320,6 @@
    "detail": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
    "date": "2026-12-28T03:37:58.000Z"
-  },
-  {
-   "topic": "Economia",
-   "type": "notizia",
-   "source": "BBC Business",
-   "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-   "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-   "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-   "detail": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
-   "date": "2026-12-27T19:16:26.000Z"
   },
   {
    "topic": "Elettronica",
@@ -1518,17 +1529,6 @@
    "detail": "Emanuel Leutze's famous painting doesn't tell the full story of the Battle of Trenton. Far more was at stake than a little town in New Jersey. The success or failure of the American Revolution hung in the balance",
    "image": "https://th-thumbnailer.cdn-si-edu.com/SaJnhuAji2Y1Y4KcHN7uxWjz8A4=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/ad/99/ad99cdec-0506-458b-a8e2-8c102c780dd7/wash.png",
    "date": "2026-12-23T12:45:00.000Z"
-  },
-  {
-   "topic": "Musica",
-   "type": "notizia",
-   "source": "Pitchfork",
-   "url": "https://pitchfork.com/story/charli-xcx-rebukes-sky-ferreiras-destructive-claims-over-wuthering-heights-demos/",
-   "title": "Charli XCX Rebukes Sky Ferreira’s “Destructive” Claims Over Wuthering Heights Demo",
-   "summary": "After Ferreira claimed “Chains of Love” was her demo, Charli said co-writer Justin Raisen sent her the track two years before Ferreira’s involvement",
-   "detail": "After Ferreira claimed “Chains of Love” was her demo, Charli said co-writer Justin Raisen sent her the track two years before Ferreira’s involvement",
-   "image": "https://media.pitchfork.com/photos/6b2bbc35769d1c563997e7d9/master/pass/charli-xcx-sky-ferreira-demos-beef.jpg",
-   "date": "2026-12-23T12:25:25.000Z"
   },
   {
    "topic": "Salute",
