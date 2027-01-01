@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:44:25.185Z",
+ "updated": "2027-01-01T22:08:38.706Z",
  "items": [
   {
    "topic": "Storia",
@@ -10,7 +10,7 @@
    "summary": "L'Euro diventa moneta corrente in dodici paesi dell'Unione europea.",
    "detail": "L'Euro diventa moneta corrente in dodici paesi dell'Unione europea. — L'euro è la valuta ufficiale di 21 dei 27 Stati membri dell'Unione europea, che formano l'Unione economica e monetaria (UEM) e costituiscono la zona euro. \nIl complesso di questi Paesi, detto informalmente zona euro, conta una popolazione di oltre 352 milioni di abitanti; prendendo in considerazione anche quei Paesi terzi che utilizzano divise legate all'euro, la moneta unica interessa direttamente oltre 486 milioni di persone in tutto il mondo. \nIn aggiunta ai membri dell'eurozona, la moneta unica europea è utilizzata anche in altri sei Stati europei: quattro microstati hanno adottato l'euro in virtù delle preesistenti condizioni di unione monetaria con Paesi membri della UE, mentre l'adozione da parte del Montenegro e del Kosovo è stata unilaterale. L'euro è la moneta ufficiale anche di due territori d'oltremare britannici, delle collettività d'oltremare e delle Terre Australi e Antartiche Francesi. Infine, altre 200 milioni di persone all'incirca usano valute legate all'Euro al di fuori dell'Europa.",
    "image": "https://upload.wikimedia.org/wikipedia/it/0/06/1_%E2%82%AC_2007.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "date": "2027-01-01T15:44:22.532Z"
+   "date": "2027-01-01T22:08:23.624Z"
   },
   {
    "topic": "Storia",
@@ -21,7 +21,403 @@
    "summary": "Abraham Lincoln proclama l'abolizione della schiavitù.",
    "detail": "Abraham Lincoln proclama l'abolizione della schiavitù. — Abraham Lincoln, spesso italianizzato in Abramo Lincoln, è stato un politico, avvocato e militare statunitense.",
    "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "date": "2027-01-01T15:44:22.532Z"
+   "date": "2027-01-01T22:08:23.624Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2027/01/01/henon-a-cubesat-in-harms-way/",
+   "title": "HENON – A CubeSat In Harm’s Way",
+   "summary": "HENON’s xenon thruster under test \" data-large-file=\"https://hackaday.com/wp-content/uploads/2026/12/henon_engine_test.webp?w=800\" /> We usually see CubeSats as minimalist satellites that get taken…",
+   "detail": "HENON’s xenon thruster under test \" data-large-file=\"https://hackaday.com/wp-content/uploads/2026/12/henon_engine_test.webp?w=800\" /> We usually see CubeSats as minimalist satellites that get taken along for a ride, but the European Space Agency’s HENON is one that will strike out on its own. A …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/henon_engine_test.webp",
+   "date": "2027-01-01T21:00:20.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+   "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+   "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+   "detail": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/07c4/live/37e377f0-0619-11f2-9cac-438565e350c9.jpg",
+   "date": "2027-01-01T20:52:08.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+   "title": "Truck explosion in New York City injures eight people",
+   "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+   "detail": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg",
+   "date": "2027-01-01T20:38:39.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/simone-inzaghi-torna-dopo-loperazione-e-vince-il-big-match-di-saudi-pro_cbf2b73b-7228-433d-82f9-a4296a86623a.html",
+   "title": "Simone Inzaghi torna dopo l'operazione e vince il big match di Saudi Pro League",
+   "summary": "La squadra batte 1-0 l'Al Hilal di CR7 e allunga in vetta",
+   "detail": "La squadra batte 1-0 l'Al Hilal di CR7 e allunga in vetta",
+   "image": "",
+   "date": "2027-01-01T20:16:19.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/altra-tragedia-nel-calcio-muore-a-24-anni-il-brasiliano-sales_ea857e3d-cc6a-421e-8261-5034d5f043e4.html",
+   "title": "Altra tragedia nel calcio, muore a 24 anni il brasiliano Sales",
+   "summary": "La punta del Mamelodi aveva sfidato il Psg, poi lo scontro in allenamento risultato fatale",
+   "detail": "La punta del Mamelodi aveva sfidato il Psg, poi lo scontro in allenamento risultato fatale",
+   "image": "",
+   "date": "2027-01-01T20:16:07.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/2027/01/01/endrick-ko-cambia-i-piani-del-milan-il-real-chiama-mastantuono_764dc0b0-6600-40f7-bc74-1bd76b4b9abe.html",
+   "title": "Endrick ko cambia i piani del Milan, il Real chiama Mastantuono",
+   "summary": "Le merengues fanno firmare il 16enne talento Gabriel. Prosegue il caso Psg-Yildiz",
+   "detail": "Le merengues fanno firmare il 16enne talento Gabriel. Prosegue il caso Psg-Yildiz",
+   "image": "",
+   "date": "2027-01-01T20:15:17.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+   "detail": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+   "date": "2027-01-01T20:09:27.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2027/01/01/la-tragedia-di-capodanno-almeno-25-migranti-morti-al-largo-della-tunisia_699e3732-5cd6-4122-89e7-369e49f1fe41.html",
+   "title": "La tragedia di Capodanno, almeno 25 migranti morti al largo della Tunisia",
+   "summary": "Anche molti bambini. 'Il bilancio potrebbe aggravarsi'. Il gommone ha urtato una piattaforma",
+   "detail": "Anche molti bambini. 'Il bilancio potrebbe aggravarsi'. Il gommone ha urtato una piattaforma",
+   "image": "",
+   "date": "2027-01-01T20:07:27.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/tv/2027/01/01/floris-benvenuti-al-nuovo-tg-di-la7-raffronteremo-le-parole-ai-fatti_bf1e8ac9-ff30-4803-a298-7250c164cce6.html",
+   "title": "Floris, 'benvenuti al nuovo tg di La7, raffronteremo le parole ai fatti'",
+   "summary": "\"Esporremo e poi metteremo in dubbio, perché il giornalismo non può essere fazioso\"",
+   "detail": "\"Esporremo e poi metteremo in dubbio, perché il giornalismo non può essere fazioso\"",
+   "image": "",
+   "date": "2027-01-01T20:06:14.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2027/01/01/addio-a-damasio-il-neuroscienziato-che-riconcilio-ragione-ed-emozioni_d91ddf27-0398-4605-b9f9-84b465eeeb37.html",
+   "title": "Addio a Damásio, il neuroscienziato che riconciliò ragione ed emozioni",
+   "summary": "Autore de 'L'errore di Cartesio', presiedeva il Premio Nonino; aveva 82 anni",
+   "detail": "Autore de 'L'errore di Cartesio', presiedeva il Premio Nonino; aveva 82 anni",
+   "image": "",
+   "date": "2027-01-01T20:03:50.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/libri/2027/01/01/addio-a-damasio-il-neuroscienziato-che-riconcilio-ragione-ed-emozioni_0296ebfb-00f6-41ed-9222-5c83d5cc7af0.html",
+   "title": "Addio a Damásio, il neuroscienziato che riconciliò ragione ed emozioni",
+   "summary": "Autore de 'L'errore di Cartesio', presiedeva il Premio Nonino; aveva 82 anni",
+   "detail": "Autore de 'L'errore di Cartesio', presiedeva il Premio Nonino; aveva 82 anni",
+   "image": "",
+   "date": "2027-01-01T20:03:17.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+   "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+   "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+   "detail": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d297/live/04098230-05dd-11f2-8a05-a59d269f810f.jpg",
+   "date": "2027-01-01T19:52:32.000Z"
+  },
+  {
+   "topic": "Musica",
+   "type": "notizia",
+   "source": "Pitchfork",
+   "url": "https://pitchfork.com/story/tainy-releasing-new-album-bestia-next-week/",
+   "title": "Tainy Releasing New Album Bestia Next Week",
+   "summary": "Penélope Cruz narrates a trailer for the Data follow-up",
+   "detail": "Penélope Cruz narrates a trailer for the Data follow-up",
+   "image": "https://media.pitchfork.com/photos/6b38013f468fe81a92520f95/master/pass/tainy-new-album.jpg",
+   "date": "2027-01-01T19:42:22.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/musica/2027/01/01/in-duemila-alla-messa-per-la-pace-celebrata-nel-duomo-di-orvieto_17d34b52-6e8b-4ad3-a5ed-70ed37890fd3.html",
+   "title": "In duemila alla messa per la pace celebrata nel Duomo di Orvieto",
+   "summary": "Protagonisti i canti gospel nell'ambito della 33/a edizione di Umbria jazz winter",
+   "detail": "Protagonisti i canti gospel nell'ambito della 33/a edizione di Umbria jazz winter",
+   "image": "",
+   "date": "2027-01-01T19:18:33.000Z"
+  },
+  {
+   "topic": "Tecnologia",
+   "type": "notizia",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+   "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+   "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+   "detail": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-1152x648.jpg",
+   "date": "2027-01-01T19:01:50.000Z"
+  },
+  {
+   "topic": "Musica",
+   "type": "notizia",
+   "source": "Pitchfork",
+   "url": "https://pitchfork.com/story/louie-perez-guitarist-and-lyricist-of-los-lobos-dies-at-73/",
+   "title": "Louie Pérez, Guitarist and Lyricist of Los Lobos, Dies at 73",
+   "summary": "Initially a percussionist, Pérez co-founded the titanic Mexican American group alongside David Hidalgo",
+   "detail": "Initially a percussionist, Pérez co-founded the titanic Mexican American group alongside David Hidalgo",
+   "image": "https://media.pitchfork.com/photos/6b37f48fe6e89ac022906278/master/pass/los-lobos-loiue-perez.jpg",
+   "date": "2027-01-01T18:54:16.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/vite-calpestate-da-piedi-stolti-milano-ricorda-le-vittime-di-crans_4ef95038-d6dc-4784-9704-5cd4bf8b750d.html",
+   "title": "'Vite calpestate da piedi stolti', Milano ricorda le vittime di Crans",
+   "summary": "I 41 nomi scanditi in piazza Duomo. Il padre di una ferita: 'Comune svizzero si vergogni'",
+   "detail": "I 41 nomi scanditi in piazza Duomo. Il padre di una ferita: 'Comune svizzero si vergogni'",
+   "image": "",
+   "date": "2027-01-01T18:49:42.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/calcio-fiorentina-contestata-e-domani-arriva-la-capolista-lazio_ef09753b-cd18-4b72-9fdb-aa9e21407248.html",
+   "title": "Calcio: Fiorentina contestata e domani arriva la capolista Lazio",
+   "summary": "Protesta tifosi davanti a Viola Park, Commisso parla a squadra, Mastantuono ancora escluso",
+   "detail": "Protesta tifosi davanti a Viola Park, Commisso parla a squadra, Mastantuono ancora escluso",
+   "image": "",
+   "date": "2027-01-01T18:21:42.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+   "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+   "detail": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
+   "date": "2027-01-01T18:18:02.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/musica/2027/01/01/the-who-al-lavoro-su-un-nuovo-album-lannuncio-di-pete-townshend-sui-social_93b05e2a-cc16-4825-a10e-73ee8b3c817c.html",
+   "title": "The Who al lavoro su un nuovo album, l'annuncio di Pete Townshend sui social",
+   "summary": "Il primo lavoro in studio per la band britannica dopo otto anni",
+   "detail": "Il primo lavoro in studio per la band britannica dopo otto anni",
+   "image": "",
+   "date": "2027-01-01T18:05:35.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/musica/2027/01/01/lana-del-rey-annuncia-due-nuovi-album-stove-e-youve-got_4a9a3e80-fbaa-4d32-b886-3edabb379b5c.html",
+   "title": "Lana Del Rey annuncia due nuovi album, Stove e You've Got a Friend",
+   "summary": "Entrambi in uscita il 16 aprile",
+   "detail": "Entrambi in uscita il 16 aprile",
+   "image": "",
+   "date": "2027-01-01T18:05:12.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2027/01/01/usagi-electric-explains-how-scisat-1-does-spectroscopy-in-space/",
+   "title": "[Usagi Electric] Explains How SCISAT-1 Does Spectroscopy in Space",
+   "summary": "[Dave] over at Usagi Electric has been bitten hard by the physics bug. Specifically, spectroscopy. Even more specifically, FTIR, or Fourier transform infrared spectroscopy. He takes us from first…",
+   "detail": "[Dave] over at Usagi Electric has been bitten hard by the physics bug. Specifically, spectroscopy. Even more specifically, FTIR, or Fourier transform infrared spectroscopy. He takes us from first principles …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/cpwTqVl9fbs-HD.jpg",
+   "date": "2027-01-01T18:00:36.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+   "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+   "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+   "detail": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
+   "date": "2027-01-01T17:37:50.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+   "title": "Inside Havana shipyard targeted by US strikes",
+   "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+   "detail": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png",
+   "date": "2027-01-01T17:12:38.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/tv/2027/01/01/ammirati-la-fiction-rai-riparte-dalle-donne-tra-novita-e-ritorni_da087fcf-5247-44f4-8b0a-d9c37be4b270.html",
+   "title": "Ammirati, 'la fiction Rai riparte dalle donne, tra novità e ritorni'",
+   "summary": "Torna Chillemi, debutta Tutte per Una con Guaccero, Grimaudo, Angelozzi, Kicaj e Ruffino",
+   "detail": "Torna Chillemi, debutta Tutte per Una con Guaccero, Grimaudo, Angelozzi, Kicaj e Ruffino",
+   "image": "",
+   "date": "2027-01-01T17:05:39.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/libri/libro_in_piazza/2027/01/01/al-via-lanno-di-monreale-capitale-italiana-del-libro_1975e47c-f844-4029-ac70-7efc2c3c3bfe.html",
+   "title": "Al via l'anno di Monreale capitale italiana del libro",
+   "summary": "Ottanta eventi per portare la lettura nella vita quotidiana della comunità",
+   "detail": "Ottanta eventi per portare la lettura nella vita quotidiana della comunità",
+   "image": "",
+   "date": "2027-01-01T17:02:08.000Z"
+  },
+  {
+   "topic": "Tecnologia",
+   "type": "notizia",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+   "title": "Bacterial debris can reset cells' internal clocks",
+   "summary": "Different cells respond differently, and we don't know what mediates the effect.",
+   "detail": "Different cells respond differently, and we don't know what mediates the effect.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2189065780-1152x648.jpg",
+   "date": "2027-01-01T17:01:02.000Z"
+  },
+  {
+   "topic": "Arte e cultura",
+   "type": "notizia",
+   "source": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/libri/2027/01/01/al-via-lanno-di-monreale-capitale-italiana-del-libro_560085d2-6557-4b3a-8edd-8301af08bc75.html",
+   "title": "Al via l'anno di Monreale capitale italiana del libro",
+   "summary": "Ottanta eventi per portare la lettura nella vita quotidiana della comunità",
+   "detail": "Ottanta eventi per portare la lettura nella vita quotidiana della comunità",
+   "image": "",
+   "date": "2027-01-01T16:37:53.000Z"
+  },
+  {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "Space.com",
+   "url": "https://www.space.com/space-exploration/on-this-day-in-space-january-1-2027",
+   "title": "On this day in space! Jan. 1, 1801: Sicilian astronomer Giuseppe Piazzi discovers dwarf planet Ceres, the largest asteroid in the asteroid belt",
+   "summary": "On January 1, 1801, a Sicilian astronomer named Giuseppe Piazzi discovered the dwarf planet Ceres orbiting the sun between Mars and Jupiter. Here's why it mattered.",
+   "detail": "On January 1, 1801, a Sicilian astronomer named Giuseppe Piazzi discovered the dwarf planet Ceres orbiting the sun between Mars and Jupiter. Here's why it mattered.",
+   "image": "https://cdn.mos.cms.futurecdn.net/3zuqyZVTd8tag8YFLqJxXS-1920-80.jpg",
+   "date": "2027-01-01T16:33:36.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/kvaratskhelia-motivato-a-tornare-piu-forte_8fbf4e16-3fdb-4e9b-84e6-76400685dcc0.html",
+   "title": "Kvaratskhelia, 'motivato a tornare piu' forte'",
+   "summary": "Il georgiano del Psg a due mesi dall'operazione invia messaggi ai suoi tifosi",
+   "detail": "Il georgiano del Psg a due mesi dall'operazione invia messaggi ai suoi tifosi",
+   "image": "",
+   "date": "2027-01-01T16:33:00.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/calcio-zanetti-mancanza-continuita-e-stato-brutto-fantasma_16b78d90-43dc-4524-a06d-05b753150701.html",
+   "title": "Calcio: Zanetti, \"mancanza continuità è stato brutto fantasma\"",
+   "summary": "Dobbiamo dare continuità di prestazione, visto che affrontiamo squadre forti e di livello",
+   "detail": "Dobbiamo dare continuità di prestazione, visto che affrontiamo squadre forti e di livello",
+   "image": "",
+   "date": "2027-01-01T16:31:17.000Z"
+  },
+  {
+   "topic": "Tecnologia",
+   "type": "notizia",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+   "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+   "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
+   "detail": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/codequeensTOP-1152x648.jpg",
+   "date": "2027-01-01T16:21:15.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/pisacane-cagliari-ritrovi-identita-per-tornare-alla-vittoria_e39aef4a-b35f-4e6b-8a41-4c19dae13c6e.html",
+   "title": "Pisacane 'Cagliari ritrovi identità per tornare alla vittoria'",
+   "summary": "Il mister sfida Genoa, emergenze e crisi. Su Mina e Nzola dice 'programmazione del club'",
+   "detail": "Il mister sfida Genoa, emergenze e crisi. Su Mina e Nzola dice 'programmazione del club'",
+   "image": "",
+   "date": "2027-01-01T16:19:58.000Z"
+  },
+  {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "Space.com",
+   "url": "https://www.space.com/space-exploration/international-space-station/new-years-fireworks-from-space-space-photo-of-the-day-for-jan-1-2027",
+   "title": "New Year's fireworks from space | Space photo of the day for Jan. 1, 2027",
+   "summary": "Amid the shining night lights from cities across Europe, astronauts on the International Space Station could see the sparkle of fireworks in celebration of the New Year.",
+   "detail": "Amid the shining night lights from cities across Europe, astronauts on the International Space Station could see the sparkle of fireworks in celebration of the New Year.",
+   "image": "https://cdn.mos.cms.futurecdn.net/h6xdkwFDb7MN6HSzERU9A5-1920-80.jpg",
+   "date": "2027-01-01T16:07:40.000Z"
+  },
+  {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "Space.com",
+   "url": "https://www.space.com/stargazing/venus-mars-and-jupiter-put-on-a-show-this-january-heres-when-to-see-them",
+   "title": "Venus, Mars and Jupiter put on a show this January — here's when to see them",
+   "summary": "From a dazzling Venus in the morning sky to Mars and Jupiter brightening ahead of opposition, January is a rewarding month for planet watchers.",
+   "detail": "From a dazzling Venus in the morning sky to Mars and Jupiter brightening ahead of opposition, January is a rewarding month for planet watchers.",
+   "image": "https://cdn.mos.cms.futurecdn.net/4feiNjBo8P6V9gG2RPdLqi-1920-80.jpg",
+   "date": "2027-01-01T16:00:00.000Z"
+  },
+  {
+   "topic": "Spazio",
+   "type": "notizia",
+   "source": "Space.com",
+   "url": "https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027",
+   "title": "Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027",
+   "summary": "From NASA's next Artemis mission and a new generation of lunar landers to Mars exploration and asteroid hunting, 2027 is shaping up to be another big year for spaceflight.",
+   "detail": "From NASA's next Artemis mission and a new generation of lunar landers to Mars exploration and asteroid hunting, 2027 is shaping up to be another big year for spaceflight.",
+   "image": "https://cdn.mos.cms.futurecdn.net/Nu5bWDwZmhSzFr3qifWiqj-1920-80.jpg",
+   "date": "2027-01-01T16:00:00.000Z"
   },
   {
    "topic": "Sport",
@@ -38,44 +434,11 @@
    "topic": "Mondo",
    "type": "notizia",
    "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-   "title": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say",
-   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-   "detail": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
-   "date": "2027-01-01T15:39:51.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/amorim-il-milan-deve-vincere-un-titolo-nel-2027_6664ef66-db6f-4e84-b485-145d63d64862.html",
-   "title": "Calcio: Amorim, 'Il Milan deve vincere un titolo nel 2027'",
-   "summary": "'Scudetto, Europa o Coppa Italia, questa deve essere la mentalità'",
-   "detail": "'Scudetto, Europa o Coppa Italia, questa deve essere la mentalità'",
-   "image": "",
-   "date": "2027-01-01T15:33:08.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/2027/01/01/calcio-maresca-tra-donnarumma-e-rulli-tutti-e-due-in-lizza-devo-ancora_7a613dc2-1490-467a-b269-587eea488a13.html",
-   "title": "Calcio: Maresca tra Donnarumma e Rulli, 'tutti e due in lizza, devo ancora decidere'",
-   "summary": "Domenica il City ospita il Tottenham, resta aperta la questione portiere",
-   "detail": "Domenica il City ospita il Tottenham, resta aperta la questione portiere",
-   "image": "",
-   "date": "2027-01-01T15:29:17.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
    "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
    "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
    "detail": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3d90/live/c634cef0-05f6-11f2-b462-6bbda1ac84cb.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d1fd/live/ceec2ad0-05ff-11f2-9482-1fe8b740ebf2.jpg",
    "date": "2027-01-01T15:21:46.000Z"
   },
   {
@@ -123,17 +486,6 @@
    "date": "2027-01-01T15:09:05.000Z"
   },
   {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/tv/2027/01/01/ammirati-la-fiction-rai-riparte-dalle-donne-tra-novita-e-ritorni_da087fcf-5247-44f4-8b0a-d9c37be4b270.html",
-   "title": "Ammirati, 'la fiction Rai riparte dalle donne, tra novità e ritorni'",
-   "summary": "Torna Chillemi, debutta Tutte per Una con Guaccero, Grimaudo, Angelozzi, Kicaj e Ruffino",
-   "detail": "Torna Chillemi, debutta Tutte per Una con Guaccero, Grimaudo, Angelozzi, Kicaj e Ruffino",
-   "image": "",
-   "date": "2027-01-01T15:06:00.000Z"
-  },
-  {
    "topic": "Elettronica",
    "type": "notizia",
    "source": "Hackaday",
@@ -148,34 +500,12 @@
    "topic": "Mondo",
    "type": "notizia",
    "source": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/crans-montana-il-ricordo-un-anno-dopo.-il-padre-di-una-ferita-il-comune-si-vergogni_deff658f-e7f6-4f1a-9e63-556438928e87.html",
-   "title": "Crans-Montana, il ricordo un anno dopo. Il padre di una ferita: 'Il Comune si vergogni, si dimettano'",
-   "summary": "La veglia notturna alle 1.27, commemorazioni a Grône e Milano. Il presidente svizzero: 'Per i risarcimenti non aspettare i processi'. L'ambasciatore italiano: 'Spero nella sentenza entro il 2028'",
-   "detail": "La veglia notturna alle 1.27, commemorazioni a Grône e Milano. Il presidente svizzero: 'Per i risarcimenti non aspettare i processi'. L'ambasciatore italiano: 'Spero nella sentenza entro il 2028'",
-   "image": "",
-   "date": "2027-01-01T14:51:45.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
    "url": "https://www.ansa.it/canale_lifestyle/notizie/tempo_libero/2026/12/30/nel-segno-di-giove-gli-astri-2027-segno-per-segno_ac9e4baa-943c-44cc-ab16-a2c1f9d1ad72.html",
    "title": "Nel segno di Giove, gli astri 2027 segno per segno",
    "summary": "Barbanera interpreta i movimenti dei pianeti e delle loco influenze",
    "detail": "Barbanera interpreta i movimenti dei pianeti e delle loco influenze",
    "image": "",
    "date": "2027-01-01T14:46:32.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/2027/01/01/sci-il-2027-parte-con-la-sfida-gigante-odermatt-pinheiro_7bab7a75-354b-4561-8c28-d3cb13c5f45b.html",
-   "title": "Sci: il 2027 parte con la sfida gigante Odermatt-Pinheiro",
-   "summary": "A Kranjska Gora è previsto anche uno slalom, l'azzurro Vinatzer cerca la svolta",
-   "detail": "A Kranjska Gora è previsto anche uno slalom, l'azzurro Vinatzer cerca la svolta",
-   "image": "",
-   "date": "2027-01-01T14:35:38.000Z"
   },
   {
    "topic": "Arte e cultura",
@@ -189,28 +519,6 @@
    "date": "2027-01-01T14:33:19.000Z"
   },
   {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/il-real-madrid-prende-il-16enne-gabriel-realizzo-un-sogno_ed71725f-a6fe-4e0d-bb9e-f8a86e0ff770.html",
-   "title": "Il Real Madrid prende il 16enne Gabriel, 'realizzo un sogno'",
-   "summary": "Accordo chiuso col Manchester United per il talento inglese",
-   "detail": "Accordo chiuso col Manchester United per il talento inglese",
-   "image": "",
-   "date": "2027-01-01T14:33:04.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2027/01/01/hardwicke-pattinson-fantastico-007-gli-auguri-da-capri-hollywood_54cfd9da-c0ac-471d-a9ac-e58cb97590f6.html",
-   "title": "Hardwicke, 'Pattinson fantastico 007', gli auguri da Capri, Hollywood",
-   "summary": "La regista Usa che lo volle in Twilight premiata con il 'Visionary Director Award'",
-   "detail": "La regista Usa che lo volle in Twilight premiata con il 'Visionary Director Award'",
-   "image": "",
-   "date": "2027-01-01T14:32:30.000Z"
-  },
-  {
    "topic": "Musica",
    "type": "notizia",
    "source": "Pitchfork",
@@ -220,28 +528,6 @@
    "detail": "An ambient downtempo record is 2027’s new-year release from the NYC producer",
    "image": "https://media.pitchfork.com/photos/6b36645416aadd1c7d2f410f/master/pass/otto-b-press-pic.jpeg",
    "date": "2027-01-01T14:26:02.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/musica/2027/01/01/concerto-di-capodanno-a-vienna-il-trionfo-di-sokhiev-e-gli-auguri-di-pace-al-mondo_d4e9797a-3bf9-4ee7-8254-1b558bc2e66c.html",
-   "title": "Concerto di Capodanno a Vienna, il trionfo di Sokhiev e gli auguri di pace al mondo",
-   "summary": "Standing ovation al Musikverein dopo polemiche sul maestro russo. Nel 2028 dirige Nelsons",
-   "detail": "Standing ovation al Musikverein dopo polemiche sul maestro russo. Nel 2028 dirige Nelsons",
-   "image": "",
-   "date": "2027-01-01T14:24:35.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/moda/2027/01/01/allasta-da-christies-la-cartella-di-coccodrillo-di-jfk_353d69fa-99c3-4374-b910-4938916737ab.html",
-   "title": "All'asta da Christie's la cartella di coccodrillo di Jfk",
-   "summary": "Due milioni di dollari la stima, fu un regalo del padre al figlio studente a Harvard",
-   "detail": "Due milioni di dollari la stima, fu un regalo del padre al figlio studente a Harvard",
-   "image": "",
-   "date": "2027-01-01T14:19:56.000Z"
   },
   {
    "topic": "Tecnologia",
@@ -266,72 +552,6 @@
    "date": "2027-01-01T14:06:43.000Z"
   },
   {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/arte/2027/01/01/pordenone-primo-giorno-da-capitale-della-cultura_0c4e66aa-1d9b-4e4c-a0ca-4315f7173870.html",
-   "title": "Pordenone, primo giorno da Capitale della cultura",
-   "summary": "Il sindaco Basso: \"Un grande evento ha valore se intorno cresce tutta la città\"",
-   "detail": "Il sindaco Basso: \"Un grande evento ha valore se intorno cresce tutta la città\"",
-   "image": "",
-   "date": "2027-01-01T13:47:34.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/musica/2027/01/01/dischi-di-inizio-anno-da-tha-supreme-ad-alfa-passando-per-madame-e-diodato_17131fb4-49e6-42e4-a7ea-665e611249d2.html",
-   "title": "Dischi di inizio anno, da tha supreme ad Alfa, passando per Madame e Diodato",
-   "summary": "In arrivo anche i nuovi lavori di Chvrches e Blondie",
-   "detail": "In arrivo anche i nuovi lavori di Chvrches e Blondie",
-   "image": "",
-   "date": "2027-01-01T13:45:59.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2027/01/01/strage-di-migranti-al-largo-della-tunisia-donne-e-bambini-tra-i-25-morti_699e3732-5cd6-4122-89e7-369e49f1fe41.html",
-   "title": "Strage di migranti al largo della Tunisia, donne e bambini tra i 25 morti",
-   "summary": "Sea Watch: 'Il gommone ha urtato una piattaforma petrolifera dismessa, si teme un bilancio più grave'",
-   "detail": "Sea Watch: 'Il gommone ha urtato una piattaforma petrolifera dismessa, si teme un bilancio più grave'",
-   "image": "",
-   "date": "2027-01-01T13:42:49.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/musica/2027/01/01/dischi-di-inizio-anno-da-tha-supreme-ad-alfa-passando-per-madame-e-diodato_f3250236-d7d8-4dd4-a1cb-f2a7ba0faf04.html",
-   "title": "Dischi di inizio anno, da tha supreme ad Alfa, passando per Madame e Diodato",
-   "summary": "In arrivo anche i nuovi lavori di Chvrches e Blondie",
-   "detail": "In arrivo anche i nuovi lavori di Chvrches e Blondie",
-   "image": "",
-   "date": "2027-01-01T13:41:03.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/musica/2027/01/01/dalla-via-gluck-alla-luna-un-viaggio-immersivo-nelluniverso-di-celentano_c54a0211-ddd8-4265-868d-cf2e423544fe.html",
-   "title": "'Dalla via Gluck alla Luna', un viaggio immersivo nell'universo di Celentano",
-   "summary": "Dal 27 febbraio al 30 giugno alla Fabbrica del Vapore a Milano",
-   "detail": "Dal 27 febbraio al 30 giugno alla Fabbrica del Vapore a Milano",
-   "image": "",
-   "date": "2027-01-01T13:16:33.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/2027/01/01/consonni-cuore-a-parigi-e-mente-a-los-angeles-e-nel-2027-voglio-il-mondiale_ef8216b8-4d52-4271-bf71-063cf362ba95.html",
-   "title": "Consonni cuore a Parigi e mente a Los Angeles, 'e nel 2027 voglio il Mondiale'",
-   "summary": "La ciclista azzurra: 'Al mio 2026 do un 6,5. Los Angeles? Ci penso già'",
-   "detail": "La ciclista azzurra: 'Al mio 2026 do un 6,5. Los Angeles? Ci penso già'",
-   "image": "",
-   "date": "2027-01-01T13:11:11.000Z"
-  },
-  {
    "topic": "Mondo",
    "type": "notizia",
    "source": "ANSA",
@@ -341,17 +561,6 @@
    "detail": "Sospensione dal Cse per precauzione, clienti non possono fare bonifici e operazioni online",
    "image": "",
    "date": "2027-01-01T13:10:30.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-   "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
-   "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
-   "detail": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
-   "date": "2027-01-01T13:10:09.000Z"
   },
   {
    "topic": "Tecnologia",
@@ -374,39 +583,6 @@
    "detail": "From the Wolf Moon to the Cold Moon, discover the origins of each full moon's name and when to see them in 2027.",
    "image": "https://cdn.mos.cms.futurecdn.net/GuUbJmoDaLJaqrksiksJCH-1920-80.jpg",
    "date": "2027-01-01T13:00:00.000Z"
-  },
-  {
-   "topic": "Arte e cultura",
-   "type": "notizia",
-   "source": "ANSA Cultura",
-   "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2027/01/01/hollywood-frena-sullinclusione-nel-2026-solo-l11-per-cento-di-registe_a2866598-86c8-46af-b16f-d21fa5e1afe5.html",
-   "title": "Hollywood frena sull'inclusione, nel 2026 solo l'11 per cento di registe",
-   "summary": "Studio Annenberg, in calo anche i cineasti neri, solo il 17 per cento",
-   "detail": "Studio Annenberg, in calo anche i cineasti neri, solo il 17 per cento",
-   "image": "",
-   "date": "2027-01-01T12:59:52.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/calcio-lazio-gattuso-follia-parlare-di-scudetto-ma-con-noi-sara-dura_97fbef86-522f-40bf-82a9-afa77e4a5667.html",
-   "title": "Calcio: Lazio; Gattuso, 'follia parlare di scudetto ma con noi sarà dura per chiunque'",
-   "summary": "\"Battiamo ferro finchè è caldo. Mercato? Il mio obiettivo e' che rimangano tutti\"",
-   "detail": "\"Battiamo ferro finchè è caldo. Mercato? Il mio obiettivo e' che rimangano tutti\"",
-   "image": "",
-   "date": "2027-01-01T12:59:00.000Z"
-  },
-  {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/calcio-gattuso-sciopero-tifosi-sono-molto-arrabbiato-meglio-se-sto-zitto.._f9e00fff-bc3b-49e1-bec2-28dc9e532729.html",
-   "title": "Calcio: Gattuso, 'lo sciopero dei tifosi? Sono molto arrabbiato, meglio se sto zitto..'",
-   "summary": "Il tecnico della Lazio: 'con Atalanta e Roma valore aggiunto, che non siano allo stadio mi fa male'",
-   "detail": "Il tecnico della Lazio: 'con Atalanta e Roma valore aggiunto, che non siano allo stadio mi fa male'",
-   "image": "",
-   "date": "2027-01-01T12:56:45.000Z"
   },
   {
    "topic": "Economia",
@@ -519,17 +695,6 @@
    "date": "2027-01-01T10:43:50.000Z"
   },
   {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-   "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-   "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-   "detail": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/be1a/live/02394fe0-05fa-11f2-9482-1fe8b740ebf2.jpg",
-   "date": "2027-01-01T10:41:37.000Z"
-  },
-  {
    "topic": "Elettronica",
    "type": "notizia",
    "source": "Hackaday",
@@ -539,17 +704,6 @@
    "detail": "Running CAD on Android is one of those things that you don’t often do, and doesn’t sound entirely sane. However sometimes it’s very handy, which is where [Filip Polasik]’s free …read more",
    "image": "https://hackaday.com/wp-content/uploads/2026/12/blendy_montage.png",
    "date": "2027-01-01T09:00:28.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-   "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-   "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-   "detail": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg",
-   "date": "2027-01-01T06:13:43.000Z"
   },
   {
    "topic": "Elettronica",
@@ -618,17 +772,6 @@
    "date": "2027-01-01T03:00:27.000Z"
   },
   {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-   "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-   "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-   "detail": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg",
-   "date": "2027-01-01T02:52:11.000Z"
-  },
-  {
    "topic": "Salute",
    "type": "notizia",
    "source": "BBC Health",
@@ -638,17 +781,6 @@
    "detail": "Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat after a heavy night.",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6047/live/4a9a2dd0-051f-11f2-857b-116d6e26972c.jpg",
    "date": "2027-01-01T01:43:13.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-   "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-   "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
-   "detail": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2568/live/69dc1ab0-057d-11f2-bd70-b5ca13a48d89.jpg",
-   "date": "2027-01-01T01:08:55.000Z"
   },
   {
    "topic": "Salute",
@@ -662,28 +794,6 @@
    "date": "2027-01-01T00:03:29.000Z"
   },
   {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/31/a-look-inside-the-esp32-s3s-multi-die-package/",
-   "title": "A Look Inside the ESP32-S3’s Multi-Die Package",
-   "summary": "With Espressif’s ESP32-S3 MCU being one of the most cost-effective ways to add significant processing power as well as Wi-Fi and Bluetooth LE functionality to a project, it’s little wonder …read more",
-   "detail": "With Espressif’s ESP32-S3 MCU being one of the most cost-effective ways to add significant processing power as well as Wi-Fi and Bluetooth LE functionality to a project, it’s little wonder …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/esp32-s3_no_can_electronupdate_youtube.jpg",
-   "date": "2027-01-01T00:00:51.000Z"
-  },
-  {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/31/hey-claude-make-this-abandoned-hardware-useful-again/",
-   "title": "Hey Claude, Make This Abandoned Hardware Useful Again",
-   "summary": "It’s nice to see tools actually being put to a productive use, like AIs helping make old, abandoned IoT hardware run again. [Joe Rice-Jones] rounds up a bunch of examples …read more",
-   "detail": "It’s nice to see tools actually being put to a productive use, like AIs helping make old, abandoned IoT hardware run again. [Joe Rice-Jones] rounds up a bunch of examples …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg",
-   "date": "2026-12-31T21:00:40.000Z"
-  },
-  {
    "topic": "Natura",
    "type": "notizia",
    "source": "Smithsonian",
@@ -693,17 +803,6 @@
    "detail": "Most Americans likely won't get to directly observe a wild horse. The artists who take pictures of the equines reveal the splendor of these animals to the world and document the challenges they face",
    "image": "https://th-thumbnailer.cdn-si-edu.com/20FUakh2uGBOxhgBJnWAupExqYA=/420x240/filters:focal(746x377:747x378)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/e5/6e/e56ea337-8b25-465d-abf1-13aeb0e15e2b/jamiebaldanza_trnp31.jpg",
    "date": "2026-12-31T20:25:07.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-   "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
-   "detail": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
-   "date": "2026-12-31T20:15:31.000Z"
   },
   {
    "topic": "Musica",
@@ -1102,17 +1201,6 @@
    "date": "2026-12-30T19:07:59.000Z"
   },
   {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "Space.com",
-   "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-30-2026",
-   "title": "On this day in space! Dec. 30, 1930: US Army balloonist snaps 1st photo of the curvature of the Earth",
-   "summary": "On Dec. 30, 1930, the first-ever photo of the Earth's curvature was taken by a US Army Air Corps balloonist. Here's why it mattered.",
-   "detail": "On Dec. 30, 1930, the first-ever photo of the Earth's curvature was taken by a US Army Air Corps balloonist. Here's why it mattered.",
-   "image": "https://cdn.mos.cms.futurecdn.net/5JngwpvBr2Tfjqd39yHL4K-1920-80.jpg",
-   "date": "2026-12-30T16:44:32.000Z"
-  },
-  {
    "topic": "Natura",
    "type": "notizia",
    "source": "Smithsonian",
@@ -1135,17 +1223,6 @@
    "date": "2026-12-30T16:39:11.000Z"
   },
   {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "Space.com",
-   "url": "https://www.space.com/space-exploration/international-space-station/home-of-human-spaceflight-from-space-space-photo-of-the-day-for-dec-30-2026",
-   "title": "Home of human spaceflight... from space | Space photo of the day for Dec. 30, 2026",
-   "summary": "Houston, Texas, home of the U.S. human spaceflight program and Mission Control, is seen in a photo taken during a Dec. 27, 2026 spacewalk outside of the International Space Station.",
-   "detail": "Houston, Texas, home of the U.S. human spaceflight program and Mission Control, is seen in a photo taken during a Dec. 27, 2026 spacewalk outside of the International Space Station.",
-   "image": "https://cdn.mos.cms.futurecdn.net/UrWAMwnugYUNqFgZS6E88c-1920-80.jpg",
-   "date": "2026-12-30T16:12:32.000Z"
-  },
-  {
    "topic": "Mondo",
    "type": "notizia",
    "source": "ANSA",
@@ -1155,17 +1232,6 @@
    "detail": "Ai Capitolini opere tra Rinascimento e Novecento, a Venezia Alice Springs e Helmut Newton",
    "image": "",
    "date": "2026-12-30T16:04:51.000Z"
-  },
-  {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "Space.com",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/best-spaceflight-photos-of-2026-12-unforgettable-moments-from-artemis-ii-to-mars-and-beyond",
-   "title": "Best spaceflight photos of 2026: 12 unforgettable moments from Artemis II to Mars and beyond",
-   "summary": "As these 12 photos show, 2026 was a year of historic firsts, ambitious rocket demonstrations and breathtaking views of our planet and the worlds beyond.",
-   "detail": "As these 12 photos show, 2026 was a year of historic firsts, ambitious rocket demonstrations and breathtaking views of our planet and the worlds beyond.",
-   "image": "https://cdn.mos.cms.futurecdn.net/pv75rwN5NGxkasPgwDVAET-1920-80.png",
-   "date": "2026-12-30T16:00:00.000Z"
   },
   {
    "topic": "Scienza",
@@ -1212,17 +1278,6 @@
    "date": "2026-12-30T14:13:57.000Z"
   },
   {
-   "topic": "Spazio",
-   "type": "notizia",
-   "source": "Space.com",
-   "url": "https://www.space.com/entertainment/space-movies-shows/netflix-unwraps-a-brutal-battle-for-earth-in-3-body-problem-season-2-trailer-video",
-   "title": "Netflix unwraps a brutal battle for Earth in ‘3 Body Problem’ season 2 trailer (video)",
-   "summary": "“They’re afraid of what we’re doing, which means we’re doing something right.”",
-   "detail": "“They’re afraid of what we’re doing, which means we’re doing something right.”",
-   "image": "https://cdn.mos.cms.futurecdn.net/M6HyHigGBTAmverCifLT3m-1920-80.jpg",
-   "date": "2026-12-30T14:00:00.000Z"
-  },
-  {
    "topic": "Elettronica",
    "type": "notizia",
    "source": "IEEE Spectrum",
@@ -1245,17 +1300,6 @@
    "date": "2026-12-30T13:40:21.000Z"
   },
   {
-   "topic": "Tecnologia",
-   "type": "notizia",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
-   "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
-   "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
-   "detail": "Op-ed: A fridge should keep food cold, even without the latest software.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/PDP-AF105-Carousel-07-1152x648.webp",
-   "date": "2026-12-30T13:00:27.000Z"
-  },
-  {
    "topic": "Scienza",
    "type": "notizia",
    "source": "ScienceDaily",
@@ -1265,17 +1309,6 @@
    "detail": "A simple blood test accurately detected a hallmark of Alzheimer’s disease and pointed to the correct diagnosis in roughly three out of four cases that doctors initially got wrong. The FDA-cleared test could help patients get answers sooner, potentially opening the door to treatments when they are most effective.",
    "image": "",
    "date": "2026-12-30T12:56:44.000Z"
-  },
-  {
-   "topic": "Tecnologia",
-   "type": "notizia",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
-   "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
-   "summary": "One court after another rejects claim that sports event contracts aren't gambling.",
-   "detail": "One court after another rejects claim that sports event contracts aren't gambling.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/kalshi-ad-1152x648-1783536871.jpg",
-   "date": "2026-12-30T12:00:04.000Z"
   },
   {
    "topic": "Mondo",
@@ -1311,28 +1344,6 @@
    "date": "2026-12-29T23:09:36.000Z"
   },
   {
-   "topic": "Tecnologia",
-   "type": "notizia",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
-   "title": "Politics overrules personal experience: partisanship and antidepressants",
-   "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
-   "detail": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2301676134-1024x648.jpg",
-   "date": "2026-12-29T20:41:40.000Z"
-  },
-  {
-   "topic": "Musica",
-   "type": "notizia",
-   "source": "Pitchfork",
-   "url": "https://pitchfork.com/story/mazzy-stars-suki-ewers-dies-at-66/",
-   "title": "Mazzy Star’s Suki Ewers Dies at 66",
-   "summary": "The multi-instrumentalist’s death leaves Hope Sandoval as the dream-pop greats’ last surviving member",
-   "detail": "The multi-instrumentalist’s death leaves Hope Sandoval as the dream-pop greats’ last surviving member",
-   "image": "https://media.pitchfork.com/photos/6b33d4e1c4b4fe00a86b3931/master/pass/GettyImages-142884211.jpg",
-   "date": "2026-12-29T20:09:29.000Z"
-  },
-  {
    "topic": "Elettronica",
    "type": "notizia",
    "source": "IEEE Spectrum",
@@ -1342,17 +1353,6 @@
    "detail": "Seventh-grader Tejaswini Adivi stood in front of a crowded Stata Center room in October and presented a research paper she’d co-authored on axonal degeneration at the IEEE MIT Undergraduate Research Technology Conference . Her mentor and co-author, 10th-grader Diana Soltani, presented with her. The two met through Next in Research (NIR), a free, student-led program launched in April that matches middle school students with high school mentors in Virginia to conduct in-depth scientific research projects during the summer. Its goal is to show the younger students that advanced research is within their reach, regardless of experience or access to laboratory resources. IEEE honors high school…",
    "image": "https://spectrum.ieee.org/media-library/a-classroom-of-middle-school-students-working-on-origami-at-their-desks.jpg?id=69028399&width=980",
    "date": "2026-12-29T19:00:03.000Z"
-  },
-  {
-   "topic": "Musica",
-   "type": "notizia",
-   "source": "Pitchfork",
-   "url": "https://pitchfork.com/story/watch-sza-drag-race-through-a-new-low-video/",
-   "title": "Watch SZA and Travis Scott Drag Race Through a New “Low” Video",
-   "summary": "The SOS track has a new visual to close out 2026",
-   "detail": "The SOS track has a new visual to close out 2026",
-   "image": "https://media.pitchfork.com/photos/6b33f31fb69be957da1ec405/master/pass/IMG_2999.jpg",
-   "date": "2026-12-29T18:08:57.000Z"
   },
   {
    "topic": "Elettronica",
