@@ -1,27 +1,104 @@
 {
- "updated": "2027-01-01T22:08:38.706Z",
+ "updated": "2027-01-02T03:19:18.286Z",
  "items": [
   {
    "topic": "Storia",
    "type": "curiosità",
    "source": "Wikipedia · Accadde oggi",
-   "url": "https://it.wikipedia.org/wiki/Euro",
-   "title": "2002: L'Euro diventa moneta corrente in dodici paesi dell'Unione europea.",
-   "summary": "L'Euro diventa moneta corrente in dodici paesi dell'Unione europea.",
-   "detail": "L'Euro diventa moneta corrente in dodici paesi dell'Unione europea. — L'euro è la valuta ufficiale di 21 dei 27 Stati membri dell'Unione europea, che formano l'Unione economica e monetaria (UEM) e costituiscono la zona euro. \nIl complesso di questi Paesi, detto informalmente zona euro, conta una popolazione di oltre 352 milioni di abitanti; prendendo in considerazione anche quei Paesi terzi che utilizzano divise legate all'euro, la moneta unica interessa direttamente oltre 486 milioni di persone in tutto il mondo. \nIn aggiunta ai membri dell'eurozona, la moneta unica europea è utilizzata anche in altri sei Stati europei: quattro microstati hanno adottato l'euro in virtù delle preesistenti condizioni di unione monetaria con Paesi membri della UE, mentre l'adozione da parte del Montenegro e del Kosovo è stata unilaterale. L'euro è la moneta ufficiale anche di due territori d'oltremare britannici, delle collettività d'oltremare e delle Terre Australi e Antartiche Francesi. Infine, altre 200 milioni di persone all'incirca usano valute legate all'Euro al di fuori dell'Europa.",
-   "image": "https://upload.wikimedia.org/wikipedia/it/0/06/1_%E2%82%AC_2007.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "date": "2027-01-01T22:08:23.624Z"
+   "url": "https://it.wikipedia.org/wiki/Calcio_(sport)",
+   "title": "1971: Durante la partita di calcio fra Rangers e Celtic muoiono 66 persone. L'episodio passa…",
+   "summary": "Durante la partita di calcio fra Rangers e Celtic muoiono 66 persone. L'episodio passa alla storia come disastro dell'Ibrox.",
+   "detail": "Durante la partita di calcio fra Rangers e Celtic muoiono 66 persone. L'episodio passa alla storia come disastro dell'Ibrox. — Il calcio è una disciplina sportiva di squadra, in cui due squadre, composte da undici giocatori ciascuna, si affrontano con l'obiettivo di segnare un numero maggiore di reti rispetto agli avversari. I calciatori possono colpire e controllare il pallone con qualsiasi parte del corpo, eccetto mani e braccia, fatta eccezione per il portiere, al quale è consentito l’uso delle mani e delle braccia, ma esclusivamente all'interno dell’area di rigore. La vittoria è della squadra che realizza più gol al termine del tempo regolamentare.",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "date": "2027-01-02T03:19:13.497Z"
   },
   {
    "topic": "Storia",
    "type": "curiosità",
    "source": "Wikipedia · Accadde oggi",
-   "url": "https://it.wikipedia.org/wiki/Abraham_Lincoln",
-   "title": "1863: Abraham Lincoln proclama l'abolizione della schiavitù.",
-   "summary": "Abraham Lincoln proclama l'abolizione della schiavitù.",
-   "detail": "Abraham Lincoln proclama l'abolizione della schiavitù. — Abraham Lincoln, spesso italianizzato in Abramo Lincoln, è stato un politico, avvocato e militare statunitense.",
-   "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "date": "2027-01-01T22:08:23.624Z"
+   "url": "https://it.wikipedia.org/wiki/Granada",
+   "title": "1492: Granada, ultima roccaforte moresca in Spagna, si arrende ai cattolici.",
+   "summary": "Granada, ultima roccaforte moresca in Spagna, si arrende ai cattolici.",
+   "detail": "Granada, ultima roccaforte moresca in Spagna, si arrende ai cattolici. — Granada, o in italiano Granata, è una città spagnola, capoluogo dell'omonima provincia andalusa.",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Bandera_de_Granada_%28Granada%29.svg/langit-960px-Bandera_de_Granada_%28Granada%29.svg.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "date": "2027-01-02T03:19:13.497Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2027/01/01/passively-detecting-airplanes-with-weather-radar/",
+   "title": "Passively Detecting Airplanes with Weather Radar",
+   "summary": "The great thing about passive radar is its versatility: it can use almost any radio signal, from television broadcasts to cell stations to GPS signals, even, as in [Alex Beal]’s …read more",
+   "detail": "The great thing about passive radar is its versatility: it can use almost any radio signal, from television broadcasts to cell stations to GPS signals, even, as in [Alex Beal]’s …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2027/01/passive_radar.png",
+   "date": "2027-01-02T03:00:56.000Z"
+  },
+  {
+   "topic": "Musica",
+   "type": "notizia",
+   "source": "Pitchfork",
+   "url": "https://pitchfork.com/story/ninajirachi-cancels-us-tour-due-to-visa-issues/",
+   "title": "Ninajirachi Cancels U.S. Tour Due to Visa Issues",
+   "summary": "“This has been completely out of my control and I have literally tried everything within my power,” she wrote online",
+   "detail": "“This has been completely out of my control and I have literally tried everything within my power,” she wrote online",
+   "image": "https://media.pitchfork.com/photos/6b385e7ed437dbe6f509ab5b/master/pass/GettyImages-2272024458.jpg",
+   "date": "2027-01-02T02:21:22.000Z"
+  },
+  {
+   "topic": "Elettronica",
+   "type": "notizia",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2027/01/01/old-school-no-code-animated-led-sign/",
+   "title": "Old School No Code Animated LED Sign",
+   "summary": "Do you like soldering piles of through hole components? Do you scoff at using modern microcontrollers for every project? Do you like LEDs? If you answered yes to any of …read more",
+   "detail": "Do you like soldering piles of through hole components? Do you scoff at using modern microcontrollers for every project? Do you like LEDs? If you answered yes to any of …read more",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/NoCodeLEDSign-feature.png",
+   "date": "2027-01-02T00:00:21.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+   "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+   "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+   "detail": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg",
+   "date": "2027-01-01T23:42:46.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/trump-abbiamo-attaccato-liran.-nel-mirino-la-guida-suprema-mojtaba-khamenei_2b47a11f-84c8-426a-a446-0a3c81645f10.html",
+   "title": "Trump: 'Abbiamo attaccato l'Iran'. Nel mirino la guida suprema Mojtaba Khamenei",
+   "summary": "Diverse esplosioni sono state udite a Teheran secondo i residenti. Sirene di allerta anti-missili sono state udite a Tel Aviv",
+   "detail": "Diverse esplosioni sono state udite a Teheran secondo i residenti. Sirene di allerta anti-missili sono state udite a Tel Aviv",
+   "image": "",
+   "date": "2027-01-01T23:30:16.000Z"
+  },
+  {
+   "topic": "Mondo",
+   "type": "notizia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+   "detail": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+   "date": "2027-01-01T22:20:53.000Z"
+  },
+  {
+   "topic": "Sport",
+   "type": "notizia",
+   "source": "ANSA Sport",
+   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/premier-il-leeds-batte-leverton-e-va-al-quarto-posto_dded6528-2581-4d4e-9d25-ea5c66b2d6cf.html",
+   "title": "Premier: il Leeds batte l'Everton e va al quarto posto",
+   "summary": "Si impone 3-1 nell'anticipo della 19ma giornata",
+   "detail": "Si impone 3-1 nell'anticipo della 19ma giornata",
+   "image": "",
+   "date": "2027-01-01T22:17:21.000Z"
   },
   {
    "topic": "Elettronica",
@@ -33,17 +110,6 @@
    "detail": "HENON’s xenon thruster under test \" data-large-file=\"https://hackaday.com/wp-content/uploads/2026/12/henon_engine_test.webp?w=800\" /> We usually see CubeSats as minimalist satellites that get taken along for a ride, but the European Space Agency’s HENON is one that will strike out on its own. A …read more",
    "image": "https://hackaday.com/wp-content/uploads/2026/12/henon_engine_test.webp",
    "date": "2027-01-01T21:00:20.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-   "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-   "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
-   "detail": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/07c4/live/37e377f0-0619-11f2-9cac-438565e350c9.jpg",
-   "date": "2027-01-01T20:52:08.000Z"
   },
   {
    "topic": "Mondo",
@@ -88,28 +154,6 @@
    "detail": "Le merengues fanno firmare il 16enne talento Gabriel. Prosegue il caso Psg-Yildiz",
    "image": "",
    "date": "2027-01-01T20:15:17.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-   "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-   "detail": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
-   "date": "2027-01-01T20:09:27.000Z"
-  },
-  {
-   "topic": "Mondo",
-   "type": "notizia",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/sito/notizie/mondo/2027/01/01/la-tragedia-di-capodanno-almeno-25-migranti-morti-al-largo-della-tunisia_699e3732-5cd6-4122-89e7-369e49f1fe41.html",
-   "title": "La tragedia di Capodanno, almeno 25 migranti morti al largo della Tunisia",
-   "summary": "Anche molti bambini. 'Il bilancio potrebbe aggravarsi'. Il gommone ha urtato una piattaforma",
-   "detail": "Anche molti bambini. 'Il bilancio potrebbe aggravarsi'. Il gommone ha urtato una piattaforma",
-   "image": "",
-   "date": "2027-01-01T20:07:27.000Z"
   },
   {
    "topic": "Arte e cultura",
@@ -475,17 +519,6 @@
    "date": "2027-01-01T15:12:34.000Z"
   },
   {
-   "topic": "Sport",
-   "type": "notizia",
-   "source": "ANSA Sport",
-   "url": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/mistero-robinio-vaz-lallenatore-dellhull-non-so-dove-sia_378ba6cd-e6ab-4e42-8936-b2dcbcc764a4.html",
-   "title": "Mistero Robinio Vaz, l'allenatore dell'Hull \"non so dove sia\"",
-   "summary": "L'attaccante della Roma era in prestito, sembra conclusa la sua avventura in Premier",
-   "detail": "L'attaccante della Roma era in prestito, sembra conclusa la sua avventura in Premier",
-   "image": "",
-   "date": "2027-01-01T15:09:05.000Z"
-  },
-  {
    "topic": "Elettronica",
    "type": "notizia",
    "source": "Hackaday",
@@ -706,17 +739,6 @@
    "date": "2027-01-01T09:00:28.000Z"
   },
   {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/31/diy-e-paper-clamshell-typer/",
-   "title": "DIY E-Paper Clamshell Typer",
-   "summary": "What has a 4.26 inch e-paper display, ESP32-S3 brain, 40 key mechanical keyboard and a 3D printed clamshell design? This Tiny E-Ink Typer that [HVT Lab] designed and built. What …read more",
-   "detail": "What has a 4.26 inch e-paper display, ESP32-S3 brain, 40 key mechanical keyboard and a 3D printed clamshell design? This Tiny E-Ink Typer that [HVT Lab] designed and built. What …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/e-inktyper-feature_fe7566.png",
-   "date": "2027-01-01T06:00:44.000Z"
-  },
-  {
    "topic": "Spazio",
    "type": "notizia",
    "source": "NASA",
@@ -759,17 +781,6 @@
    "detail": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leadership in space exploration, science, aeronautics, and space technology, and directly supports national space policy priorities, including returning American astronauts […]",
    "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080",
    "date": "2027-01-01T03:02:03.000Z"
-  },
-  {
-   "topic": "Elettronica",
-   "type": "notizia",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/31/nanobots-on-the-brain/",
-   "title": "Nanobots On The Brain",
-   "summary": "Normally our brains do not want bits of the outside world wandering into them. For this reason brains are wrapped in a sturdy shell of bone, thickness dependent on the …read more",
-   "detail": "Normally our brains do not want bits of the outside world wandering into them. For this reason brains are wrapped in a sturdy shell of bone, thickness dependent on the …read more",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/Gao_Wei-SEM-of-BrainBots-WEB.88ed8b8f.width-450.jpg",
-   "date": "2027-01-01T03:00:27.000Z"
   },
   {
    "topic": "Salute",
@@ -1133,17 +1144,6 @@
    "detail": "Questions are being raised about Britain's energy security and the system's increasing cost.",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/41e2/live/2e0bedd0-fdf3-11f1-83aa-1be806eb3ef7.jpg",
    "date": "2026-12-31T00:07:05.000Z"
-  },
-  {
-   "topic": "Musica",
-   "type": "notizia",
-   "source": "Pitchfork",
-   "url": "https://pitchfork.com/story/watch-tinashe-make-popstar-in-new-mini-documentary/",
-   "title": "Watch Tinashe Make Popstar in New Mini-Documentary",
-   "summary": "“The longer you’re in the game, the more the pressure builds to compete with what you’ve done, to beat your old shit, to do something new”",
-   "detail": "“The longer you’re in the game, the more the pressure builds to compete with what you’ve done, to beat your old shit, to do something new”",
-   "image": "https://media.pitchfork.com/photos/6b357184d0f1a84f5ab56628/master/pass/tinashemakingvideo.png",
-   "date": "2026-12-30T21:27:25.000Z"
   },
   {
    "topic": "Tecnologia",
